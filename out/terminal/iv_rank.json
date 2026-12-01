@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "out/history/iv",
-  "pulled_utc": "2026-11-28 05:12",
+  "pulled_utc": "2026-12-01 12:17",
   "notes": [
    "iv_rank = percentile of today's 30-day at-the-money iv in the ticker's own snapshots; needs 60 observations"
   ]
@@ -772,10 +772,10 @@
   },
   {
    "ticker": "BYD",
-   "date": "2026-11-26",
-   "iv_atm_30d": 0.4303,
-   "n_obs": 2,
-   "status": "building, 2 days"
+   "date": "2026-12-01",
+   "iv_atm_30d": 0.6375,
+   "n_obs": 3,
+   "status": "building, 3 days"
   },
   {
    "ticker": "C",
@@ -2143,6 +2143,13 @@
    "status": "building, 3 days"
   },
   {
+   "ticker": "GLPI",
+   "date": "2026-12-01",
+   "iv_atm_30d": 0.6372,
+   "n_obs": 1,
+   "status": "building, 1 days"
+  },
+  {
    "ticker": "GLW",
    "date": "2026-11-28",
    "iv_atm_30d": 0.7198,
@@ -2398,6 +2405,13 @@
    "ticker": "HSIC",
    "date": "2026-11-20",
    "iv_atm_30d": 0.4612,
+   "n_obs": 1,
+   "status": "building, 1 days"
+  },
+  {
+   "ticker": "HST",
+   "date": "2026-12-01",
+   "iv_atm_30d": 0.3066,
    "n_obs": 1,
    "status": "building, 1 days"
   },

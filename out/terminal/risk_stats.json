@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "Yahoo daily closes",
-  "pulled_utc": "2026-11-28 05:07",
+  "pulled_utc": "2026-12-01 12:13",
   "notes": [
    "Betas and correlations on daily log returns. downside_beta_500 = beta on sessions where SPY fell 1% or more, last 500 sessions.",
    "spy_down_3pct_days = the stock's return on the last 3 sessions SPY fell 3% or more."
@@ -11,18 +11,18 @@
   {
    "ticker": "ANF",
    "sector_etf": "XLY",
-   "beta_60": 1.016,
-   "beta_250": 0.933,
+   "beta_60": 0.975,
+   "beta_250": 0.942,
    "downside_beta_500": 1.0,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -2.49,
-   "corr_SPY_60": 0.34,
-   "corr_SPY_250": 0.22,
-   "corr_QQQ_60": 0.21,
+   "corr_SPY_60": 0.33,
+   "corr_SPY_250": 0.23,
+   "corr_QQQ_60": 0.2,
    "corr_QQQ_250": 0.13,
    "corr_SMH_60": 0.05,
    "corr_SMH_250": 0.02,
-   "corr_XLY_60": 0.52,
+   "corr_XLY_60": 0.51,
    "corr_XLY_250": 0.36,
    "spy_down_3pct_days": [
     {
@@ -45,19 +45,19 @@
   {
    "ticker": "DKS",
    "sector_etf": "XLY",
-   "beta_60": 0.848,
-   "beta_250": 0.83,
+   "beta_60": 0.769,
+   "beta_250": 0.808,
    "downside_beta_500": 1.165,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -2.11,
-   "corr_SPY_60": 0.32,
+   "corr_SPY_60": 0.27,
    "corr_SPY_250": 0.22,
-   "corr_QQQ_60": 0.17,
-   "corr_QQQ_250": 0.13,
-   "corr_SMH_60": -0.0,
-   "corr_SMH_250": 0.06,
-   "corr_XLY_60": 0.52,
-   "corr_XLY_250": 0.33,
+   "corr_QQQ_60": 0.13,
+   "corr_QQQ_250": 0.12,
+   "corr_SMH_60": -0.03,
+   "corr_SMH_250": 0.05,
+   "corr_XLY_60": 0.49,
+   "corr_XLY_250": 0.32,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
@@ -77,53 +77,19 @@
    ]
   },
   {
-   "ticker": "GAP",
-   "sector_etf": "XLY",
-   "beta_60": 0.73,
-   "beta_250": 0.836,
-   "downside_beta_500": 0.371,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -2.5,
-   "corr_SPY_60": 0.3,
-   "corr_SPY_250": 0.26,
-   "corr_QQQ_60": 0.19,
-   "corr_QQQ_250": 0.15,
-   "corr_SMH_60": 0.07,
-   "corr_SMH_250": 0.07,
-   "corr_XLY_60": 0.45,
-   "corr_XLY_250": 0.45,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -6.36
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -5.64
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": 11.44
-    }
-   ]
-  },
-  {
    "ticker": "WSM",
    "sector_etf": "XLY",
-   "beta_60": 1.072,
-   "beta_250": 1.181,
+   "beta_60": 1.053,
+   "beta_250": 1.175,
    "downside_beta_500": 1.225,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -2.55,
-   "corr_SPY_60": 0.45,
+   "corr_SPY_60": 0.44,
    "corr_SPY_250": 0.47,
-   "corr_QQQ_60": 0.35,
+   "corr_QQQ_60": 0.33,
    "corr_QQQ_250": 0.35,
-   "corr_SMH_60": 0.22,
-   "corr_SMH_250": 0.27,
+   "corr_SMH_60": 0.2,
+   "corr_SMH_250": 0.26,
    "corr_XLY_60": 0.63,
    "corr_XLY_250": 0.56,
    "spy_down_3pct_days": [
@@ -145,55 +111,21 @@
    ]
   },
   {
-   "ticker": "LHX",
-   "sector_etf": "XLI",
-   "beta_60": 0.241,
-   "beta_250": 0.244,
-   "downside_beta_500": 0.704,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -0.26,
-   "corr_SPY_60": 0.16,
-   "corr_SPY_250": 0.12,
-   "corr_QQQ_60": 0.08,
-   "corr_QQQ_250": 0.01,
-   "corr_SMH_60": 0.14,
-   "corr_SMH_250": 0.01,
-   "corr_XLI_60": 0.44,
-   "corr_XLI_250": 0.39,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -0.39
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -0.63
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -2.59
-    }
-   ]
-  },
-  {
    "ticker": "ELF",
    "sector_etf": "XLP",
-   "beta_60": 1.065,
-   "beta_250": 1.214,
+   "beta_60": 1.092,
+   "beta_250": 1.22,
    "downside_beta_500": 0.515,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -3.75,
-   "corr_SPY_60": 0.52,
+   "corr_SPY_60": 0.53,
    "corr_SPY_250": 0.33,
-   "corr_QQQ_60": 0.48,
-   "corr_QQQ_250": 0.27,
+   "corr_QQQ_60": 0.49,
+   "corr_QQQ_250": 0.28,
    "corr_SMH_60": 0.41,
    "corr_SMH_250": 0.19,
-   "corr_XLP_60": 0.18,
-   "corr_XLP_250": 0.18,
+   "corr_XLP_60": 0.15,
+   "corr_XLP_250": 0.17,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
@@ -215,8 +147,8 @@
   {
    "ticker": "HAE",
    "sector_etf": "XLV",
-   "beta_60": 0.265,
-   "beta_250": 0.232,
+   "beta_60": 0.267,
+   "beta_250": 0.23,
    "downside_beta_500": 0.849,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -0.44,
@@ -247,44 +179,10 @@
    ]
   },
   {
-   "ticker": "CVLT",
-   "sector_etf": "XLK",
-   "beta_60": 1.059,
-   "beta_250": 0.953,
-   "downside_beta_500": 1.251,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -2.38,
-   "corr_SPY_60": 0.44,
-   "corr_SPY_250": 0.23,
-   "corr_QQQ_60": 0.45,
-   "corr_QQQ_250": 0.23,
-   "corr_SMH_60": 0.34,
-   "corr_SMH_250": 0.15,
-   "corr_XLK_60": 0.45,
-   "corr_XLK_250": 0.24,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -4.01
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -2.97
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -4.25
-    }
-   ]
-  },
-  {
    "ticker": "MCK",
    "sector_etf": "XLV",
-   "beta_60": 0.013,
-   "beta_250": -0.183,
+   "beta_60": 0.02,
+   "beta_250": -0.189,
    "downside_beta_500": 0.224,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": 0.35,
@@ -315,54 +213,156 @@
    ]
   },
   {
-   "ticker": "EXLS",
-   "sector_etf": "XLI",
-   "beta_60": 0.098,
-   "beta_250": 0.003,
-   "downside_beta_500": 0.826,
+   "ticker": "OKTA",
+   "sector_etf": "XLK",
+   "beta_60": 1.814,
+   "beta_250": 1.54,
+   "downside_beta_500": 1.454,
    "down_days_500": 59,
-   "avg_return_spy_down_1pct": -0.68,
-   "corr_SPY_60": 0.07,
-   "corr_SPY_250": 0.0,
-   "corr_QQQ_60": -0.11,
-   "corr_QQQ_250": -0.12,
-   "corr_SMH_60": -0.21,
-   "corr_SMH_250": -0.26,
-   "corr_XLI_60": 0.11,
-   "corr_XLI_250": -0.12,
+   "avg_return_spy_down_1pct": -2.26,
+   "corr_SPY_60": 0.5,
+   "corr_SPY_250": 0.33,
+   "corr_QQQ_60": 0.58,
+   "corr_QQQ_250": 0.37,
+   "corr_SMH_60": 0.52,
+   "corr_SMH_250": 0.26,
+   "corr_XLK_60": 0.61,
+   "corr_XLK_250": 0.43,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
      "spy_pct": -4.38,
-     "stock_pct": -2.11
+     "stock_pct": -0.1
     },
     {
      "date": "2026-11-05",
      "spy_pct": -4.41,
-     "stock_pct": 1.14
+     "stock_pct": -10.41
     },
     {
      "date": "2026-11-20",
      "spy_pct": -3.64,
-     "stock_pct": 1.34
+     "stock_pct": -7.44
+    }
+   ]
+  },
+  {
+   "ticker": "MANH",
+   "sector_etf": "XLK",
+   "beta_60": 0.193,
+   "beta_250": 0.226,
+   "downside_beta_500": 1.161,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -1.44,
+   "corr_SPY_60": 0.13,
+   "corr_SPY_250": 0.07,
+   "corr_QQQ_60": -0.01,
+   "corr_QQQ_250": -0.0,
+   "corr_SMH_60": -0.15,
+   "corr_SMH_250": -0.18,
+   "corr_XLK_60": -0.07,
+   "corr_XLK_250": -0.01,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -5.18
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -2.01
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -0.8
+    }
+   ]
+  },
+  {
+   "ticker": "DAR",
+   "sector_etf": "XLP",
+   "beta_60": 0.439,
+   "beta_250": 0.262,
+   "downside_beta_500": 1.239,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -1.39,
+   "corr_SPY_60": 0.24,
+   "corr_SPY_250": 0.12,
+   "corr_QQQ_60": 0.27,
+   "corr_QQQ_250": 0.13,
+   "corr_SMH_60": 0.35,
+   "corr_SMH_250": 0.19,
+   "corr_XLP_60": -0.17,
+   "corr_XLP_250": -0.06,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -4.94
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -3.06
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -2.67
+    }
+   ]
+  },
+  {
+   "ticker": "FTNT",
+   "sector_etf": "XLK",
+   "beta_60": 1.233,
+   "beta_250": 1.074,
+   "downside_beta_500": 1.159,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -2.2,
+   "corr_SPY_60": 0.38,
+   "corr_SPY_250": 0.32,
+   "corr_QQQ_60": 0.45,
+   "corr_QQQ_250": 0.38,
+   "corr_SMH_60": 0.33,
+   "corr_SMH_250": 0.23,
+   "corr_XLK_60": 0.43,
+   "corr_XLK_250": 0.38,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -3.61
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -5.32
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -5.25
     }
    ]
   },
   {
    "ticker": "EXPE",
    "sector_etf": "XLY",
-   "beta_60": 1.157,
-   "beta_250": 1.03,
+   "beta_60": 1.189,
+   "beta_250": 1.034,
    "downside_beta_500": 1.77,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -2.15,
-   "corr_SPY_60": 0.42,
+   "corr_SPY_60": 0.43,
    "corr_SPY_250": 0.3,
-   "corr_QQQ_60": 0.26,
+   "corr_QQQ_60": 0.27,
    "corr_QQQ_250": 0.18,
    "corr_SMH_60": 0.11,
    "corr_SMH_250": 0.03,
-   "corr_XLY_60": 0.61,
+   "corr_XLY_60": 0.62,
    "corr_XLY_250": 0.48,
    "spy_down_3pct_days": [
     {
@@ -383,44 +383,44 @@
    ]
   },
   {
-   "ticker": "DAR",
-   "sector_etf": "XLP",
-   "beta_60": 0.405,
-   "beta_250": 0.262,
-   "downside_beta_500": 1.239,
+   "ticker": "GOOG",
+   "sector_etf": "XLC",
+   "beta_60": 1.06,
+   "beta_250": 1.222,
+   "downside_beta_500": 0.52,
    "down_days_500": 59,
-   "avg_return_spy_down_1pct": -1.39,
-   "corr_SPY_60": 0.22,
-   "corr_SPY_250": 0.12,
-   "corr_QQQ_60": 0.26,
-   "corr_QQQ_250": 0.13,
-   "corr_SMH_60": 0.34,
-   "corr_SMH_250": 0.19,
-   "corr_XLP_60": -0.16,
-   "corr_XLP_250": -0.07,
+   "avg_return_spy_down_1pct": -1.89,
+   "corr_SPY_60": 0.53,
+   "corr_SPY_250": 0.54,
+   "corr_QQQ_60": 0.54,
+   "corr_QQQ_250": 0.5,
+   "corr_SMH_60": 0.42,
+   "corr_SMH_250": 0.33,
+   "corr_XLC_60": 0.61,
+   "corr_XLC_250": 0.65,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
      "spy_pct": -4.38,
-     "stock_pct": -4.94
+     "stock_pct": -3.53
     },
     {
      "date": "2026-11-05",
      "spy_pct": -4.41,
-     "stock_pct": -3.06
+     "stock_pct": -1.94
     },
     {
      "date": "2026-11-20",
      "spy_pct": -3.64,
-     "stock_pct": -2.67
+     "stock_pct": -2.59
     }
    ]
   },
   {
    "ticker": "AAON",
    "sector_etf": "XLI",
-   "beta_60": 1.473,
-   "beta_250": 1.853,
+   "beta_60": 1.471,
+   "beta_250": 1.862,
    "downside_beta_500": 0.408,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -3.9,
@@ -451,78 +451,44 @@
    ]
   },
   {
-   "ticker": "HWM",
-   "sector_etf": "XLI",
-   "beta_60": 1.11,
-   "beta_250": 1.084,
-   "downside_beta_500": 1.448,
+   "ticker": "VLY",
+   "sector_etf": "XLF",
+   "beta_60": 0.363,
+   "beta_250": 0.552,
+   "downside_beta_500": 1.041,
    "down_days_500": 59,
-   "avg_return_spy_down_1pct": -1.91,
-   "corr_SPY_60": 0.45,
-   "corr_SPY_250": 0.42,
-   "corr_QQQ_60": 0.46,
-   "corr_QQQ_250": 0.37,
-   "corr_SMH_60": 0.48,
-   "corr_SMH_250": 0.39,
-   "corr_XLI_60": 0.68,
-   "corr_XLI_250": 0.64,
+   "avg_return_spy_down_1pct": -1.59,
+   "corr_SPY_60": 0.31,
+   "corr_SPY_250": 0.34,
+   "corr_QQQ_60": 0.18,
+   "corr_QQQ_250": 0.2,
+   "corr_SMH_60": 0.1,
+   "corr_SMH_250": 0.16,
+   "corr_XLF_60": 0.65,
+   "corr_XLF_250": 0.58,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
      "spy_pct": -4.38,
-     "stock_pct": -3.04
+     "stock_pct": -6.18
     },
     {
      "date": "2026-11-05",
      "spy_pct": -4.41,
-     "stock_pct": -5.93
+     "stock_pct": -2.97
     },
     {
      "date": "2026-11-20",
      "spy_pct": -3.64,
-     "stock_pct": -4.13
-    }
-   ]
-  },
-  {
-   "ticker": "MANH",
-   "sector_etf": "XLK",
-   "beta_60": 0.233,
-   "beta_250": 0.232,
-   "downside_beta_500": 1.161,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -1.44,
-   "corr_SPY_60": 0.15,
-   "corr_SPY_250": 0.08,
-   "corr_QQQ_60": 0.01,
-   "corr_QQQ_250": -0.0,
-   "corr_SMH_60": -0.13,
-   "corr_SMH_250": -0.18,
-   "corr_XLK_60": -0.05,
-   "corr_XLK_250": -0.01,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -5.18
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -2.01
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -0.8
+     "stock_pct": -1.37
     }
    ]
   },
   {
    "ticker": "ODFL",
    "sector_etf": "XLI",
-   "beta_60": 0.614,
-   "beta_250": 0.896,
+   "beta_60": 0.63,
+   "beta_250": 0.902,
    "downside_beta_500": 1.001,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -2.0,
@@ -533,7 +499,7 @@
    "corr_SMH_60": 0.24,
    "corr_SMH_250": 0.21,
    "corr_XLI_60": 0.47,
-   "corr_XLI_250": 0.47,
+   "corr_XLI_250": 0.48,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
@@ -555,18 +521,18 @@
   {
    "ticker": "BROS",
    "sector_etf": "XLY",
-   "beta_60": 1.761,
-   "beta_250": 1.521,
+   "beta_60": 1.833,
+   "beta_250": 1.528,
    "downside_beta_500": 2.359,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -2.86,
-   "corr_SPY_60": 0.55,
-   "corr_SPY_250": 0.4,
-   "corr_QQQ_60": 0.48,
+   "corr_SPY_60": 0.57,
+   "corr_SPY_250": 0.41,
+   "corr_QQQ_60": 0.5,
    "corr_QQQ_250": 0.35,
-   "corr_SMH_60": 0.43,
+   "corr_SMH_60": 0.44,
    "corr_SMH_250": 0.29,
-   "corr_XLY_60": 0.57,
+   "corr_XLY_60": 0.59,
    "corr_XLY_250": 0.42,
    "spy_down_3pct_days": [
     {
@@ -589,16 +555,16 @@
   {
    "ticker": "UNH",
    "sector_etf": "XLV",
-   "beta_60": 0.243,
-   "beta_250": 0.275,
+   "beta_60": 0.249,
+   "beta_250": 0.273,
    "downside_beta_500": -0.152,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -0.79,
    "corr_SPY_60": 0.14,
    "corr_SPY_250": 0.11,
-   "corr_QQQ_60": 0.01,
+   "corr_QQQ_60": 0.02,
    "corr_QQQ_250": 0.03,
-   "corr_SMH_60": -0.08,
+   "corr_SMH_60": -0.07,
    "corr_SMH_250": -0.01,
    "corr_XLV_60": 0.62,
    "corr_XLV_250": 0.41,
@@ -621,54 +587,20 @@
    ]
   },
   {
-   "ticker": "TKO",
-   "sector_etf": "XLC",
-   "beta_60": 0.669,
-   "beta_250": 0.539,
-   "downside_beta_500": 0.876,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -1.54,
-   "corr_SPY_60": 0.44,
-   "corr_SPY_250": 0.25,
-   "corr_QQQ_60": 0.34,
-   "corr_QQQ_250": 0.14,
-   "corr_SMH_60": 0.23,
-   "corr_SMH_250": 0.04,
-   "corr_XLC_60": 0.56,
-   "corr_XLC_250": 0.4,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -2.32
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -2.24
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -1.92
-    }
-   ]
-  },
-  {
    "ticker": "THC",
    "sector_etf": "XLV",
-   "beta_60": 0.651,
-   "beta_250": 0.495,
+   "beta_60": 0.623,
+   "beta_250": 0.488,
    "downside_beta_500": 1.11,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -1.31,
-   "corr_SPY_60": 0.39,
+   "corr_SPY_60": 0.37,
    "corr_SPY_250": 0.18,
-   "corr_QQQ_60": 0.26,
+   "corr_QQQ_60": 0.24,
    "corr_QQQ_250": 0.06,
-   "corr_SMH_60": 0.12,
+   "corr_SMH_60": 0.11,
    "corr_SMH_250": -0.01,
-   "corr_XLV_60": 0.6,
+   "corr_XLV_60": 0.61,
    "corr_XLV_250": 0.36,
    "spy_down_3pct_days": [
     {
@@ -689,16 +621,118 @@
    ]
   },
   {
+   "ticker": "FN",
+   "sector_etf": "XLK",
+   "beta_60": 3.177,
+   "beta_250": 3.092,
+   "downside_beta_500": 1.592,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -4.46,
+   "corr_SPY_60": 0.66,
+   "corr_SPY_250": 0.55,
+   "corr_QQQ_60": 0.77,
+   "corr_QQQ_250": 0.63,
+   "corr_SMH_60": 0.84,
+   "corr_SMH_250": 0.72,
+   "corr_XLK_60": 0.81,
+   "corr_XLK_250": 0.67,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -9.46
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -14.25
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -8.56
+    }
+   ]
+  },
+  {
+   "ticker": "BYD",
+   "sector_etf": "XLY",
+   "beta_60": 0.288,
+   "beta_250": 0.444,
+   "downside_beta_500": 0.747,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -1.41,
+   "corr_SPY_60": 0.23,
+   "corr_SPY_250": 0.25,
+   "corr_QQQ_60": 0.09,
+   "corr_QQQ_250": 0.12,
+   "corr_SMH_60": -0.03,
+   "corr_SMH_250": 0.05,
+   "corr_XLY_60": 0.53,
+   "corr_XLY_250": 0.37,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -4.81
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -0.81
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -1.84
+    }
+   ]
+  },
+  {
+   "ticker": "META",
+   "sector_etf": "XLC",
+   "beta_60": 1.385,
+   "beta_250": 1.392,
+   "downside_beta_500": 1.03,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -2.94,
+   "corr_SPY_60": 0.58,
+   "corr_SPY_250": 0.49,
+   "corr_QQQ_60": 0.59,
+   "corr_QQQ_250": 0.44,
+   "corr_SMH_60": 0.52,
+   "corr_SMH_250": 0.31,
+   "corr_XLC_60": 0.69,
+   "corr_XLC_250": 0.68,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -6.74
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -3.96
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -5.93
+    }
+   ]
+  },
+  {
    "ticker": "CBRE",
    "sector_etf": "XLRE",
-   "beta_60": 0.739,
-   "beta_250": 0.805,
+   "beta_60": 0.68,
+   "beta_250": 0.798,
    "downside_beta_500": 0.822,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -1.9,
-   "corr_SPY_60": 0.41,
+   "corr_SPY_60": 0.39,
    "corr_SPY_250": 0.34,
-   "corr_QQQ_60": 0.25,
+   "corr_QQQ_60": 0.23,
    "corr_QQQ_250": 0.18,
    "corr_SMH_60": 0.11,
    "corr_SMH_250": 0.04,
@@ -723,88 +757,88 @@
    ]
   },
   {
-   "ticker": "PINS",
-   "sector_etf": "XLC",
-   "beta_60": 1.16,
-   "beta_250": 0.99,
-   "downside_beta_500": 1.588,
+   "ticker": "VRSN",
+   "sector_etf": "XLK",
+   "beta_60": 0.398,
+   "beta_250": 0.097,
+   "downside_beta_500": 0.535,
    "down_days_500": 59,
-   "avg_return_spy_down_1pct": -2.66,
-   "corr_SPY_60": 0.43,
-   "corr_SPY_250": 0.29,
+   "avg_return_spy_down_1pct": -0.42,
+   "corr_SPY_60": 0.39,
+   "corr_SPY_250": 0.05,
    "corr_QQQ_60": 0.31,
-   "corr_QQQ_250": 0.21,
-   "corr_SMH_60": 0.14,
-   "corr_SMH_250": 0.04,
-   "corr_XLC_60": 0.58,
-   "corr_XLC_250": 0.44,
+   "corr_QQQ_250": -0.02,
+   "corr_SMH_60": 0.19,
+   "corr_SMH_250": -0.14,
+   "corr_XLK_60": 0.26,
+   "corr_XLK_250": -0.06,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
      "spy_pct": -4.38,
-     "stock_pct": -6.79
+     "stock_pct": -0.72
     },
     {
      "date": "2026-11-05",
      "spy_pct": -4.41,
-     "stock_pct": -6.74
+     "stock_pct": -1.88
     },
     {
      "date": "2026-11-20",
      "spy_pct": -3.64,
-     "stock_pct": -3.32
+     "stock_pct": 0.14
     }
    ]
   },
   {
-   "ticker": "RBA",
-   "sector_etf": "XLI",
-   "beta_60": 0.32,
-   "beta_250": 0.617,
-   "downside_beta_500": 0.384,
+   "ticker": "ISRG",
+   "sector_etf": "XLV",
+   "beta_60": 0.808,
+   "beta_250": 0.872,
+   "downside_beta_500": 1.077,
    "down_days_500": 59,
-   "avg_return_spy_down_1pct": -1.39,
-   "corr_SPY_60": 0.22,
-   "corr_SPY_250": 0.27,
-   "corr_QQQ_60": 0.06,
-   "corr_QQQ_250": 0.18,
-   "corr_SMH_60": -0.02,
-   "corr_SMH_250": 0.09,
-   "corr_XLI_60": 0.33,
-   "corr_XLI_250": 0.28,
+   "avg_return_spy_down_1pct": -1.97,
+   "corr_SPY_60": 0.44,
+   "corr_SPY_250": 0.36,
+   "corr_QQQ_60": 0.3,
+   "corr_QQQ_250": 0.23,
+   "corr_SMH_60": 0.12,
+   "corr_SMH_250": 0.05,
+   "corr_XLV_60": 0.66,
+   "corr_XLV_250": 0.5,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
      "spy_pct": -4.38,
-     "stock_pct": -1.36
+     "stock_pct": -6.39
     },
     {
      "date": "2026-11-05",
      "spy_pct": -4.41,
-     "stock_pct": -0.33
+     "stock_pct": -2.82
     },
     {
      "date": "2026-11-20",
      "spy_pct": -3.64,
-     "stock_pct": -0.42
+     "stock_pct": -2.01
     }
    ]
   },
   {
    "ticker": "GWRE",
    "sector_etf": "XLK",
-   "beta_60": 0.942,
-   "beta_250": 0.704,
+   "beta_60": 0.882,
+   "beta_250": 0.698,
    "downside_beta_500": 0.59,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -1.52,
-   "corr_SPY_60": 0.26,
-   "corr_SPY_250": 0.17,
-   "corr_QQQ_60": 0.13,
+   "corr_SPY_60": 0.25,
+   "corr_SPY_250": 0.16,
+   "corr_QQQ_60": 0.12,
    "corr_QQQ_250": 0.08,
-   "corr_SMH_60": -0.05,
+   "corr_SMH_60": -0.06,
    "corr_SMH_250": -0.13,
-   "corr_XLK_60": 0.07,
+   "corr_XLK_60": 0.06,
    "corr_XLK_250": 0.06,
    "spy_down_3pct_days": [
     {
@@ -825,120 +859,86 @@
    ]
   },
   {
-   "ticker": "OC",
-   "sector_etf": "XLI",
-   "beta_60": 0.758,
-   "beta_250": 1.266,
-   "downside_beta_500": 0.603,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -2.16,
-   "corr_SPY_60": 0.34,
-   "corr_SPY_250": 0.45,
-   "corr_QQQ_60": 0.2,
-   "corr_QQQ_250": 0.32,
-   "corr_SMH_60": 0.12,
-   "corr_SMH_250": 0.27,
-   "corr_XLI_60": 0.43,
-   "corr_XLI_250": 0.55,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -4.84
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -2.77
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -1.35
-    }
-   ]
-  },
-  {
-   "ticker": "PNR",
-   "sector_etf": "XLI",
-   "beta_60": 0.411,
-   "beta_250": 0.732,
-   "downside_beta_500": 0.839,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -1.63,
-   "corr_SPY_60": 0.22,
-   "corr_SPY_250": 0.29,
-   "corr_QQQ_60": 0.13,
-   "corr_QQQ_250": 0.19,
-   "corr_SMH_60": 0.08,
-   "corr_SMH_250": 0.17,
-   "corr_XLI_60": 0.34,
-   "corr_XLI_250": 0.39,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -3.8
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -3.14
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -0.07
-    }
-   ]
-  },
-  {
-   "ticker": "CRM",
+   "ticker": "LSCC",
    "sector_etf": "XLK",
-   "beta_60": 0.565,
-   "beta_250": 0.447,
-   "downside_beta_500": 0.772,
+   "beta_60": 3.089,
+   "beta_250": 3.072,
+   "downside_beta_500": 2.213,
    "down_days_500": 59,
-   "avg_return_spy_down_1pct": -1.79,
-   "corr_SPY_60": 0.29,
-   "corr_SPY_250": 0.14,
-   "corr_QQQ_60": 0.15,
-   "corr_QQQ_250": 0.06,
-   "corr_SMH_60": -0.03,
-   "corr_SMH_250": -0.13,
-   "corr_XLK_60": 0.1,
-   "corr_XLK_250": 0.08,
+   "avg_return_spy_down_1pct": -4.35,
+   "corr_SPY_60": 0.72,
+   "corr_SPY_250": 0.67,
+   "corr_QQQ_60": 0.81,
+   "corr_QQQ_250": 0.76,
+   "corr_SMH_60": 0.87,
+   "corr_SMH_250": 0.83,
+   "corr_XLK_60": 0.83,
+   "corr_XLK_250": 0.77,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
      "spy_pct": -4.38,
-     "stock_pct": -3.79
+     "stock_pct": -9.17
     },
     {
      "date": "2026-11-05",
      "spy_pct": -4.41,
-     "stock_pct": -2.07
+     "stock_pct": -8.6
     },
     {
      "date": "2026-11-20",
      "spy_pct": -3.64,
-     "stock_pct": -1.47
+     "stock_pct": -11.37
+    }
+   ]
+  },
+  {
+   "ticker": "QCOM",
+   "sector_etf": "XLK",
+   "beta_60": 2.199,
+   "beta_250": 2.106,
+   "downside_beta_500": 1.797,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -3.15,
+   "corr_SPY_60": 0.72,
+   "corr_SPY_250": 0.55,
+   "corr_QQQ_60": 0.72,
+   "corr_QQQ_250": 0.6,
+   "corr_SMH_60": 0.68,
+   "corr_SMH_250": 0.58,
+   "corr_XLK_60": 0.72,
+   "corr_XLK_250": 0.58,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -6.4
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -9.49
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -7.45
     }
    ]
   },
   {
    "ticker": "TEX",
    "sector_etf": "XLI",
-   "beta_60": 1.403,
-   "beta_250": 1.677,
+   "beta_60": 1.393,
+   "beta_250": 1.672,
    "downside_beta_500": 1.111,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -3.0,
    "corr_SPY_60": 0.58,
    "corr_SPY_250": 0.52,
-   "corr_QQQ_60": 0.52,
+   "corr_QQQ_60": 0.51,
    "corr_QQQ_250": 0.46,
-   "corr_SMH_60": 0.49,
+   "corr_SMH_60": 0.48,
    "corr_SMH_250": 0.5,
    "corr_XLI_60": 0.67,
    "corr_XLI_250": 0.7,
@@ -963,8 +963,8 @@
   {
    "ticker": "GNRC",
    "sector_etf": "XLI",
-   "beta_60": 1.909,
-   "beta_250": 1.939,
+   "beta_60": 1.912,
+   "beta_250": 1.934,
    "downside_beta_500": 0.887,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -3.26,
@@ -972,7 +972,7 @@
    "corr_SPY_250": 0.49,
    "corr_QQQ_60": 0.62,
    "corr_QQQ_250": 0.55,
-   "corr_SMH_60": 0.67,
+   "corr_SMH_60": 0.66,
    "corr_SMH_250": 0.62,
    "corr_XLI_60": 0.64,
    "corr_XLI_250": 0.59,
@@ -995,118 +995,118 @@
    ]
   },
   {
-   "ticker": "CYTK",
-   "sector_etf": "XLV",
-   "beta_60": 1.198,
-   "beta_250": 0.97,
-   "downside_beta_500": 0.924,
+   "ticker": "IBM",
+   "sector_etf": "XLK",
+   "beta_60": 0.642,
+   "beta_250": 0.755,
+   "downside_beta_500": 0.694,
    "down_days_500": 59,
-   "avg_return_spy_down_1pct": -1.4,
-   "corr_SPY_60": 0.49,
-   "corr_SPY_250": 0.32,
-   "corr_QQQ_60": 0.39,
-   "corr_QQQ_250": 0.27,
-   "corr_SMH_60": 0.3,
-   "corr_SMH_250": 0.22,
-   "corr_XLV_60": 0.5,
-   "corr_XLV_250": 0.32,
+   "avg_return_spy_down_1pct": -1.56,
+   "corr_SPY_60": 0.41,
+   "corr_SPY_250": 0.22,
+   "corr_QQQ_60": 0.3,
+   "corr_QQQ_250": 0.12,
+   "corr_SMH_60": 0.21,
+   "corr_SMH_250": 0.0,
+   "corr_XLK_60": 0.3,
+   "corr_XLK_250": 0.15,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
      "spy_pct": -4.38,
-     "stock_pct": 1.42
+     "stock_pct": -2.45
     },
     {
      "date": "2026-11-05",
      "spy_pct": -4.41,
-     "stock_pct": -12.66
+     "stock_pct": -2.84
     },
     {
      "date": "2026-11-20",
      "spy_pct": -3.64,
-     "stock_pct": -1.32
+     "stock_pct": 0.25
     }
    ]
   },
   {
-   "ticker": "ARWR",
-   "sector_etf": "XLV",
-   "beta_60": 0.99,
-   "beta_250": 1.23,
-   "downside_beta_500": 1.564,
+   "ticker": "THG",
+   "sector_etf": "XLF",
+   "beta_60": -0.131,
+   "beta_250": -0.159,
+   "downside_beta_500": 0.911,
    "down_days_500": 59,
-   "avg_return_spy_down_1pct": -2.77,
-   "corr_SPY_60": 0.31,
-   "corr_SPY_250": 0.32,
-   "corr_QQQ_60": 0.26,
-   "corr_QQQ_250": 0.27,
-   "corr_SMH_60": 0.19,
-   "corr_SMH_250": 0.26,
-   "corr_XLV_60": 0.25,
-   "corr_XLV_250": 0.21,
+   "avg_return_spy_down_1pct": 0.12,
+   "corr_SPY_60": -0.13,
+   "corr_SPY_250": -0.11,
+   "corr_QQQ_60": -0.33,
+   "corr_QQQ_250": -0.26,
+   "corr_SMH_60": -0.4,
+   "corr_SMH_250": -0.32,
+   "corr_XLF_60": 0.45,
+   "corr_XLF_250": 0.34,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
      "spy_pct": -4.38,
-     "stock_pct": -5.85
+     "stock_pct": -0.47
     },
     {
      "date": "2026-11-05",
      "spy_pct": -4.41,
-     "stock_pct": -6.8
+     "stock_pct": -0.27
     },
     {
      "date": "2026-11-20",
      "spy_pct": -3.64,
-     "stock_pct": -5.22
+     "stock_pct": 0.08
     }
    ]
   },
   {
-   "ticker": "INVH",
-   "sector_etf": "XLRE",
-   "beta_60": 0.092,
-   "beta_250": 0.096,
-   "downside_beta_500": 0.48,
+   "ticker": "RDDT",
+   "sector_etf": "XLC",
+   "beta_60": 2.216,
+   "beta_250": 1.945,
+   "downside_beta_500": 1.77,
    "down_days_500": 59,
-   "avg_return_spy_down_1pct": -0.31,
-   "corr_SPY_60": 0.1,
-   "corr_SPY_250": 0.07,
-   "corr_QQQ_60": -0.09,
-   "corr_QQQ_250": -0.1,
-   "corr_SMH_60": -0.21,
-   "corr_SMH_250": -0.18,
-   "corr_XLRE_60": 0.65,
-   "corr_XLRE_250": 0.66,
+   "avg_return_spy_down_1pct": -4.69,
+   "corr_SPY_60": 0.5,
+   "corr_SPY_250": 0.38,
+   "corr_QQQ_60": 0.5,
+   "corr_QQQ_250": 0.38,
+   "corr_SMH_60": 0.42,
+   "corr_SMH_250": 0.25,
+   "corr_XLC_60": 0.52,
+   "corr_XLC_250": 0.43,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
      "spy_pct": -4.38,
-     "stock_pct": -1.95
+     "stock_pct": -7.98
     },
     {
      "date": "2026-11-05",
      "spy_pct": -4.41,
-     "stock_pct": -0.04
+     "stock_pct": -7.93
     },
     {
      "date": "2026-11-20",
      "spy_pct": -3.64,
-     "stock_pct": 0.54
+     "stock_pct": -5.06
     }
    ]
   },
   {
    "ticker": "DTE",
    "sector_etf": "XLU",
-   "beta_60": 0.243,
-   "beta_250": 0.059,
+   "beta_60": 0.234,
+   "beta_250": 0.052,
    "downside_beta_500": 0.45,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -0.31,
-   "corr_SPY_60": 0.27,
-   "corr_SPY_250": 0.05,
-   "corr_QQQ_60": 0.11,
+   "corr_SPY_60": 0.26,
+   "corr_SPY_250": 0.04,
+   "corr_QQQ_60": 0.1,
    "corr_QQQ_250": -0.08,
    "corr_SMH_60": 0.04,
    "corr_SMH_250": -0.08,
@@ -1131,248 +1131,44 @@
    ]
   },
   {
-   "ticker": "BG",
-   "sector_etf": "XLP",
-   "beta_60": 0.186,
-   "beta_250": 0.051,
-   "downside_beta_500": 0.466,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -0.38,
-   "corr_SPY_60": 0.1,
-   "corr_SPY_250": 0.02,
-   "corr_QQQ_60": 0.09,
-   "corr_QQQ_250": 0.01,
-   "corr_SMH_60": 0.12,
-   "corr_SMH_250": 0.07,
-   "corr_XLP_60": 0.09,
-   "corr_XLP_250": 0.14,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -1.43
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": 1.58
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -0.93
-    }
-   ]
-  },
-  {
-   "ticker": "DASH",
-   "sector_etf": "XLY",
-   "beta_60": 1.329,
-   "beta_250": 1.304,
-   "downside_beta_500": 0.96,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -3.08,
-   "corr_SPY_60": 0.5,
-   "corr_SPY_250": 0.41,
-   "corr_QQQ_60": 0.38,
-   "corr_QQQ_250": 0.31,
-   "corr_SMH_60": 0.25,
-   "corr_SMH_250": 0.12,
-   "corr_XLY_60": 0.72,
-   "corr_XLY_250": 0.52,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -5.33
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -9.4
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -2.88
-    }
-   ]
-  },
-  {
-   "ticker": "SW",
-   "sector_etf": "XLB",
-   "beta_60": 0.748,
-   "beta_250": 1.21,
-   "downside_beta_500": 0.789,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -2.6,
-   "corr_SPY_60": 0.42,
-   "corr_SPY_250": 0.42,
-   "corr_QQQ_60": 0.3,
-   "corr_QQQ_250": 0.3,
-   "corr_SMH_60": 0.2,
-   "corr_SMH_250": 0.25,
-   "corr_XLB_60": 0.66,
-   "corr_XLB_250": 0.69,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -5.65
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -1.5
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -2.41
-    }
-   ]
-  },
-  {
-   "ticker": "CORT",
+   "ticker": "MTD",
    "sector_etf": "XLV",
-   "beta_60": 1.521,
-   "beta_250": 1.754,
-   "downside_beta_500": 1.425,
+   "beta_60": 0.756,
+   "beta_250": 0.774,
+   "downside_beta_500": 1.183,
    "down_days_500": 59,
-   "avg_return_spy_down_1pct": -2.66,
-   "corr_SPY_60": 0.48,
-   "corr_SPY_250": 0.27,
-   "corr_QQQ_60": 0.47,
+   "avg_return_spy_down_1pct": -1.64,
+   "corr_SPY_60": 0.56,
+   "corr_SPY_250": 0.36,
+   "corr_QQQ_60": 0.55,
    "corr_QQQ_250": 0.26,
-   "corr_SMH_60": 0.42,
-   "corr_SMH_250": 0.23,
-   "corr_XLV_60": 0.27,
-   "corr_XLV_250": 0.18,
+   "corr_SMH_60": 0.5,
+   "corr_SMH_250": 0.2,
+   "corr_XLV_60": 0.36,
+   "corr_XLV_250": 0.39,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
      "spy_pct": -4.38,
-     "stock_pct": -7.18
+     "stock_pct": -6.03
     },
     {
      "date": "2026-11-05",
      "spy_pct": -4.41,
-     "stock_pct": -9.58
+     "stock_pct": -2.56
     },
     {
      "date": "2026-11-20",
      "spy_pct": -3.64,
-     "stock_pct": -2.09
-    }
-   ]
-  },
-  {
-   "ticker": "FRT",
-   "sector_etf": "XLRE",
-   "beta_60": 0.129,
-   "beta_250": 0.144,
-   "downside_beta_500": 0.73,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -0.87,
-   "corr_SPY_60": 0.16,
-   "corr_SPY_250": 0.13,
-   "corr_QQQ_60": -0.02,
-   "corr_QQQ_250": -0.02,
-   "corr_SMH_60": -0.13,
-   "corr_SMH_250": -0.1,
-   "corr_XLRE_60": 0.77,
-   "corr_XLRE_250": 0.66,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -1.57
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -1.21
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -0.14
-    }
-   ]
-  },
-  {
-   "ticker": "DUOL",
-   "sector_etf": "XLY",
-   "beta_60": 0.99,
-   "beta_250": 0.617,
-   "downside_beta_500": 0.665,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -2.95,
-   "corr_SPY_60": 0.28,
-   "corr_SPY_250": 0.15,
-   "corr_QQQ_60": 0.17,
-   "corr_QQQ_250": 0.06,
-   "corr_SMH_60": -0.01,
-   "corr_SMH_250": -0.1,
-   "corr_XLY_60": 0.47,
-   "corr_XLY_250": 0.24,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -6.06
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -2.64
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -2.92
-    }
-   ]
-  },
-  {
-   "ticker": "BWA",
-   "sector_etf": "XLY",
-   "beta_60": 1.386,
-   "beta_250": 1.378,
-   "downside_beta_500": 1.174,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -1.69,
-   "corr_SPY_60": 0.7,
-   "corr_SPY_250": 0.49,
-   "corr_QQQ_60": 0.72,
-   "corr_QQQ_250": 0.5,
-   "corr_SMH_60": 0.72,
-   "corr_SMH_250": 0.56,
-   "corr_XLY_60": 0.52,
-   "corr_XLY_250": 0.33,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -4.54
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -5.69
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -4.86
+     "stock_pct": -2.27
     }
    ]
   },
   {
    "ticker": "HPE",
    "sector_etf": "XLK",
-   "beta_60": 2.938,
-   "beta_250": 2.399,
+   "beta_60": 2.935,
+   "beta_250": 2.409,
    "downside_beta_500": 1.984,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -3.59,
@@ -1403,18 +1199,188 @@
    ]
   },
   {
+   "ticker": "BG",
+   "sector_etf": "XLP",
+   "beta_60": 0.196,
+   "beta_250": 0.046,
+   "downside_beta_500": 0.466,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -0.38,
+   "corr_SPY_60": 0.11,
+   "corr_SPY_250": 0.02,
+   "corr_QQQ_60": 0.09,
+   "corr_QQQ_250": 0.0,
+   "corr_SMH_60": 0.11,
+   "corr_SMH_250": 0.06,
+   "corr_XLP_60": 0.11,
+   "corr_XLP_250": 0.15,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -1.43
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": 1.58
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -0.93
+    }
+   ]
+  },
+  {
+   "ticker": "PEG",
+   "sector_etf": "XLU",
+   "beta_60": 0.162,
+   "beta_250": 0.096,
+   "downside_beta_500": 0.536,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -0.64,
+   "corr_SPY_60": 0.16,
+   "corr_SPY_250": 0.08,
+   "corr_QQQ_60": 0.04,
+   "corr_QQQ_250": -0.03,
+   "corr_SMH_60": -0.0,
+   "corr_SMH_250": -0.01,
+   "corr_XLU_60": 0.86,
+   "corr_XLU_250": 0.86,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -0.73
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -0.16
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -0.28
+    }
+   ]
+  },
+  {
+   "ticker": "COHR",
+   "sector_etf": "XLK",
+   "beta_60": 3.7,
+   "beta_250": 3.543,
+   "downside_beta_500": 2.58,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -5.3,
+   "corr_SPY_60": 0.66,
+   "corr_SPY_250": 0.57,
+   "corr_QQQ_60": 0.79,
+   "corr_QQQ_250": 0.68,
+   "corr_SMH_60": 0.86,
+   "corr_SMH_250": 0.77,
+   "corr_XLK_60": 0.83,
+   "corr_XLK_250": 0.72,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -12.06
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -12.98
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -12.9
+    }
+   ]
+  },
+  {
+   "ticker": "DASH",
+   "sector_etf": "XLY",
+   "beta_60": 1.361,
+   "beta_250": 1.311,
+   "downside_beta_500": 0.96,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -3.08,
+   "corr_SPY_60": 0.51,
+   "corr_SPY_250": 0.42,
+   "corr_QQQ_60": 0.39,
+   "corr_QQQ_250": 0.32,
+   "corr_SMH_60": 0.25,
+   "corr_SMH_250": 0.12,
+   "corr_XLY_60": 0.73,
+   "corr_XLY_250": 0.52,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -5.33
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -9.4
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -2.88
+    }
+   ]
+  },
+  {
+   "ticker": "NFLX",
+   "sector_etf": "XLC",
+   "beta_60": 0.566,
+   "beta_250": 0.349,
+   "downside_beta_500": 0.684,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -1.25,
+   "corr_SPY_60": 0.33,
+   "corr_SPY_250": 0.15,
+   "corr_QQQ_60": 0.18,
+   "corr_QQQ_250": 0.06,
+   "corr_SMH_60": -0.01,
+   "corr_SMH_250": -0.12,
+   "corr_XLC_60": 0.7,
+   "corr_XLC_250": 0.46,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -2.57
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -1.25
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -2.96
+    }
+   ]
+  },
+  {
    "ticker": "HUM",
    "sector_etf": "XLV",
-   "beta_60": 0.152,
-   "beta_250": 0.331,
+   "beta_60": 0.151,
+   "beta_250": 0.332,
    "downside_beta_500": 0.121,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -0.8,
    "corr_SPY_60": 0.06,
    "corr_SPY_250": 0.1,
-   "corr_QQQ_60": -0.02,
+   "corr_QQQ_60": -0.01,
    "corr_QQQ_250": 0.05,
-   "corr_SMH_60": -0.07,
+   "corr_SMH_60": -0.06,
    "corr_SMH_250": 0.02,
    "corr_XLV_60": 0.4,
    "corr_XLV_250": 0.27,
@@ -1437,78 +1403,214 @@
    ]
   },
   {
-   "ticker": "ULS",
-   "sector_etf": "XLI",
-   "beta_60": 0.927,
-   "beta_250": 0.751,
-   "downside_beta_500": 0.805,
+   "ticker": "SW",
+   "sector_etf": "XLB",
+   "beta_60": 0.751,
+   "beta_250": 1.206,
+   "downside_beta_500": 0.789,
    "down_days_500": 59,
-   "avg_return_spy_down_1pct": -1.06,
-   "corr_SPY_60": 0.52,
-   "corr_SPY_250": 0.26,
-   "corr_QQQ_60": 0.47,
-   "corr_QQQ_250": 0.21,
-   "corr_SMH_60": 0.43,
-   "corr_SMH_250": 0.18,
-   "corr_XLI_60": 0.58,
-   "corr_XLI_250": 0.28,
+   "avg_return_spy_down_1pct": -2.6,
+   "corr_SPY_60": 0.42,
+   "corr_SPY_250": 0.42,
+   "corr_QQQ_60": 0.3,
+   "corr_QQQ_250": 0.3,
+   "corr_SMH_60": 0.2,
+   "corr_SMH_250": 0.25,
+   "corr_XLB_60": 0.67,
+   "corr_XLB_250": 0.69,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
      "spy_pct": -4.38,
-     "stock_pct": -0.44
+     "stock_pct": -5.65
     },
     {
      "date": "2026-11-05",
      "spy_pct": -4.41,
-     "stock_pct": -4.49
+     "stock_pct": -1.5
     },
     {
      "date": "2026-11-20",
      "spy_pct": -3.64,
-     "stock_pct": -2.99
+     "stock_pct": -2.41
     }
    ]
   },
   {
-   "ticker": "PCTY",
-   "sector_etf": "XLI",
-   "beta_60": 0.05,
-   "beta_250": -0.124,
-   "downside_beta_500": 0.582,
+   "ticker": "FRT",
+   "sector_etf": "XLRE",
+   "beta_60": 0.126,
+   "beta_250": 0.139,
+   "downside_beta_500": 0.73,
    "down_days_500": 59,
-   "avg_return_spy_down_1pct": -1.01,
-   "corr_SPY_60": 0.03,
-   "corr_SPY_250": -0.05,
-   "corr_QQQ_60": -0.09,
-   "corr_QQQ_250": -0.13,
-   "corr_SMH_60": -0.21,
-   "corr_SMH_250": -0.3,
-   "corr_XLI_60": 0.04,
-   "corr_XLI_250": -0.24,
+   "avg_return_spy_down_1pct": -0.87,
+   "corr_SPY_60": 0.15,
+   "corr_SPY_250": 0.12,
+   "corr_QQQ_60": -0.03,
+   "corr_QQQ_250": -0.03,
+   "corr_SMH_60": -0.14,
+   "corr_SMH_250": -0.1,
+   "corr_XLRE_60": 0.79,
+   "corr_XLRE_250": 0.67,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
      "spy_pct": -4.38,
-     "stock_pct": -2.11
+     "stock_pct": -1.57
     },
     {
      "date": "2026-11-05",
      "spy_pct": -4.41,
-     "stock_pct": -0.81
+     "stock_pct": -1.21
     },
     {
      "date": "2026-11-20",
      "spy_pct": -3.64,
-     "stock_pct": 0.2
+     "stock_pct": -0.14
+    }
+   ]
+  },
+  {
+   "ticker": "REGN",
+   "sector_etf": "XLV",
+   "beta_60": 0.178,
+   "beta_250": 0.392,
+   "downside_beta_500": 0.888,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -0.32,
+   "corr_SPY_60": 0.09,
+   "corr_SPY_250": 0.18,
+   "corr_QQQ_60": 0.01,
+   "corr_QQQ_250": 0.07,
+   "corr_SMH_60": -0.06,
+   "corr_SMH_250": 0.01,
+   "corr_XLV_60": 0.39,
+   "corr_XLV_250": 0.49,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -5.26
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -2.98
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -0.29
+    }
+   ]
+  },
+  {
+   "ticker": "BWA",
+   "sector_etf": "XLY",
+   "beta_60": 1.384,
+   "beta_250": 1.375,
+   "downside_beta_500": 1.174,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -1.69,
+   "corr_SPY_60": 0.69,
+   "corr_SPY_250": 0.49,
+   "corr_QQQ_60": 0.71,
+   "corr_QQQ_250": 0.5,
+   "corr_SMH_60": 0.72,
+   "corr_SMH_250": 0.56,
+   "corr_XLY_60": 0.52,
+   "corr_XLY_250": 0.33,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -4.54
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -5.69
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -4.86
+    }
+   ]
+  },
+  {
+   "ticker": "ADM",
+   "sector_etf": "XLP",
+   "beta_60": 0.147,
+   "beta_250": 0.08,
+   "downside_beta_500": 0.767,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -0.3,
+   "corr_SPY_60": 0.1,
+   "corr_SPY_250": 0.04,
+   "corr_QQQ_60": 0.05,
+   "corr_QQQ_250": 0.01,
+   "corr_SMH_60": 0.04,
+   "corr_SMH_250": 0.04,
+   "corr_XLP_60": 0.27,
+   "corr_XLP_250": 0.18,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": 0.23
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -0.52
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -0.27
+    }
+   ]
+  },
+  {
+   "ticker": "BKNG",
+   "sector_etf": "XLY",
+   "beta_60": 0.504,
+   "beta_250": 0.702,
+   "downside_beta_500": 0.536,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -1.77,
+   "corr_SPY_60": 0.26,
+   "corr_SPY_250": 0.27,
+   "corr_QQQ_60": 0.08,
+   "corr_QQQ_250": 0.13,
+   "corr_SMH_60": -0.1,
+   "corr_SMH_250": -0.03,
+   "corr_XLY_60": 0.53,
+   "corr_XLY_250": 0.51,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -2.64
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -1.32
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -1.64
     }
    ]
   },
   {
    "ticker": "NTNX",
    "sector_etf": "XLK",
-   "beta_60": 1.414,
-   "beta_250": 1.049,
+   "beta_60": 1.406,
+   "beta_250": 1.047,
    "downside_beta_500": 1.844,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -2.27,
@@ -1539,154 +1641,86 @@
    ]
   },
   {
-   "ticker": "ARE",
-   "sector_etf": "XLRE",
-   "beta_60": 0.827,
-   "beta_250": 0.72,
-   "downside_beta_500": 1.073,
+   "ticker": "PCTY",
+   "sector_etf": "XLI",
+   "beta_60": 0.043,
+   "beta_250": -0.129,
+   "downside_beta_500": 0.582,
    "down_days_500": 59,
-   "avg_return_spy_down_1pct": -1.75,
-   "corr_SPY_60": 0.39,
-   "corr_SPY_250": 0.24,
-   "corr_QQQ_60": 0.26,
-   "corr_QQQ_250": 0.14,
-   "corr_SMH_60": 0.14,
-   "corr_SMH_250": 0.07,
-   "corr_XLRE_60": 0.7,
-   "corr_XLRE_250": 0.48,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -7.73
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -1.8
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -3.76
-    }
-   ]
-  },
-  {
-   "ticker": "ADM",
-   "sector_etf": "XLP",
-   "beta_60": 0.143,
-   "beta_250": 0.084,
-   "downside_beta_500": 0.767,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -0.3,
-   "corr_SPY_60": 0.1,
-   "corr_SPY_250": 0.04,
-   "corr_QQQ_60": 0.05,
-   "corr_QQQ_250": 0.01,
-   "corr_SMH_60": 0.05,
-   "corr_SMH_250": 0.04,
-   "corr_XLP_60": 0.27,
-   "corr_XLP_250": 0.17,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": 0.23
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -0.52
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -0.27
-    }
-   ]
-  },
-  {
-   "ticker": "INGR",
-   "sector_etf": "XLP",
-   "beta_60": 0.008,
-   "beta_250": 0.035,
-   "downside_beta_500": 0.041,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -0.5,
-   "corr_SPY_60": 0.01,
-   "corr_SPY_250": 0.03,
-   "corr_QQQ_60": -0.16,
-   "corr_QQQ_250": -0.12,
+   "avg_return_spy_down_1pct": -1.01,
+   "corr_SPY_60": 0.03,
+   "corr_SPY_250": -0.05,
+   "corr_QQQ_60": -0.1,
+   "corr_QQQ_250": -0.13,
    "corr_SMH_60": -0.21,
-   "corr_SMH_250": -0.19,
-   "corr_XLP_60": 0.6,
-   "corr_XLP_250": 0.54,
+   "corr_SMH_250": -0.3,
+   "corr_XLI_60": 0.03,
+   "corr_XLI_250": -0.25,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
      "spy_pct": -4.38,
-     "stock_pct": -0.46
+     "stock_pct": -2.11
     },
     {
      "date": "2026-11-05",
      "spy_pct": -4.41,
-     "stock_pct": 0.06
+     "stock_pct": -0.81
     },
     {
      "date": "2026-11-20",
      "spy_pct": -3.64,
-     "stock_pct": 0.75
+     "stock_pct": 0.2
     }
    ]
   },
   {
-   "ticker": "HPQ",
-   "sector_etf": "XLK",
-   "beta_60": 0.651,
-   "beta_250": 0.601,
-   "downside_beta_500": 1.357,
+   "ticker": "DHR",
+   "sector_etf": "XLV",
+   "beta_60": 0.735,
+   "beta_250": 0.576,
+   "downside_beta_500": 1.194,
    "down_days_500": 59,
-   "avg_return_spy_down_1pct": -1.89,
-   "corr_SPY_60": 0.24,
-   "corr_SPY_250": 0.19,
-   "corr_QQQ_60": 0.19,
-   "corr_QQQ_250": 0.13,
-   "corr_SMH_60": 0.18,
-   "corr_SMH_250": 0.06,
-   "corr_XLK_60": 0.22,
-   "corr_XLK_250": 0.15,
+   "avg_return_spy_down_1pct": -1.27,
+   "corr_SPY_60": 0.53,
+   "corr_SPY_250": 0.28,
+   "corr_QQQ_60": 0.5,
+   "corr_QQQ_250": 0.17,
+   "corr_SMH_60": 0.4,
+   "corr_SMH_250": 0.1,
+   "corr_XLV_60": 0.49,
+   "corr_XLV_250": 0.47,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
      "spy_pct": -4.38,
-     "stock_pct": -5.81
+     "stock_pct": -5.8
     },
     {
      "date": "2026-11-05",
      "spy_pct": -4.41,
-     "stock_pct": -1.64
+     "stock_pct": -3.66
     },
     {
      "date": "2026-11-20",
      "spy_pct": -3.64,
-     "stock_pct": 0.5
+     "stock_pct": -3.16
     }
    ]
   },
   {
    "ticker": "UGI",
    "sector_etf": "XLU",
-   "beta_60": 0.138,
-   "beta_250": 0.015,
+   "beta_60": 0.127,
+   "beta_250": 0.009,
    "downside_beta_500": 0.625,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -0.6,
-   "corr_SPY_60": 0.12,
+   "corr_SPY_60": 0.11,
    "corr_SPY_250": 0.01,
-   "corr_QQQ_60": 0.03,
+   "corr_QQQ_60": 0.02,
    "corr_QQQ_250": -0.08,
-   "corr_SMH_60": -0.01,
+   "corr_SMH_60": -0.03,
    "corr_SMH_250": -0.09,
    "corr_XLU_60": 0.43,
    "corr_XLU_250": 0.37,
@@ -1709,10 +1743,44 @@
    ]
   },
   {
+   "ticker": "INGR",
+   "sector_etf": "XLP",
+   "beta_60": -0.007,
+   "beta_250": 0.028,
+   "downside_beta_500": 0.041,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -0.5,
+   "corr_SPY_60": -0.01,
+   "corr_SPY_250": 0.02,
+   "corr_QQQ_60": -0.17,
+   "corr_QQQ_250": -0.12,
+   "corr_SMH_60": -0.23,
+   "corr_SMH_250": -0.19,
+   "corr_XLP_60": 0.62,
+   "corr_XLP_250": 0.55,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -0.46
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": 0.06
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": 0.75
+    }
+   ]
+  },
+  {
    "ticker": "CART",
    "sector_etf": "XLP",
-   "beta_60": 0.372,
-   "beta_250": 0.328,
+   "beta_60": 0.363,
+   "beta_250": 0.329,
    "downside_beta_500": 0.483,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -1.38,
@@ -1722,8 +1790,8 @@
    "corr_QQQ_250": 0.09,
    "corr_SMH_60": 0.04,
    "corr_SMH_250": -0.04,
-   "corr_XLP_60": 0.09,
-   "corr_XLP_250": 0.05,
+   "corr_XLP_60": 0.1,
+   "corr_XLP_250": 0.06,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
@@ -1743,10 +1811,44 @@
    ]
   },
   {
+   "ticker": "HPQ",
+   "sector_etf": "XLK",
+   "beta_60": 0.623,
+   "beta_250": 0.587,
+   "downside_beta_500": 1.357,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -1.89,
+   "corr_SPY_60": 0.23,
+   "corr_SPY_250": 0.18,
+   "corr_QQQ_60": 0.17,
+   "corr_QQQ_250": 0.13,
+   "corr_SMH_60": 0.16,
+   "corr_SMH_250": 0.06,
+   "corr_XLK_60": 0.2,
+   "corr_XLK_250": 0.15,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -5.81
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -1.64
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": 0.5
+    }
+   ]
+  },
+  {
    "ticker": "ALLE",
    "sector_etf": "XLI",
-   "beta_60": 0.397,
-   "beta_250": 0.47,
+   "beta_60": 0.396,
+   "beta_250": 0.467,
    "downside_beta_500": 0.685,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -0.72,
@@ -1756,7 +1858,7 @@
    "corr_QQQ_250": 0.12,
    "corr_SMH_60": 0.07,
    "corr_SMH_250": 0.11,
-   "corr_XLI_60": 0.4,
+   "corr_XLI_60": 0.39,
    "corr_XLI_250": 0.46,
    "spy_down_3pct_days": [
     {
@@ -1777,52 +1879,52 @@
    ]
   },
   {
-   "ticker": "VLTO",
-   "sector_etf": "XLI",
-   "beta_60": -0.036,
-   "beta_250": 0.123,
-   "downside_beta_500": 0.748,
+   "ticker": "SKYD",
+   "sector_etf": "XLC",
+   "beta_60": 1.119,
+   "beta_250": 0.887,
+   "downside_beta_500": 0.181,
    "down_days_500": 59,
-   "avg_return_spy_down_1pct": -0.57,
-   "corr_SPY_60": -0.03,
-   "corr_SPY_250": 0.08,
-   "corr_QQQ_60": -0.19,
-   "corr_QQQ_250": -0.06,
-   "corr_SMH_60": -0.29,
-   "corr_SMH_250": -0.16,
-   "corr_XLI_60": 0.08,
-   "corr_XLI_250": 0.13,
+   "avg_return_spy_down_1pct": -1.95,
+   "corr_SPY_60": 0.28,
+   "corr_SPY_250": 0.23,
+   "corr_QQQ_60": 0.24,
+   "corr_QQQ_250": 0.19,
+   "corr_SMH_60": 0.17,
+   "corr_SMH_250": 0.1,
+   "corr_XLC_60": 0.33,
+   "corr_XLC_250": 0.3,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
      "spy_pct": -4.38,
-     "stock_pct": -2.67
+     "stock_pct": -1.97
     },
     {
      "date": "2026-11-05",
      "spy_pct": -4.41,
-     "stock_pct": -0.4
+     "stock_pct": -2.86
     },
     {
      "date": "2026-11-20",
      "spy_pct": -3.64,
-     "stock_pct": 0.47
+     "stock_pct": -2.21
     }
    ]
   },
   {
    "ticker": "BDX",
    "sector_etf": "XLV",
-   "beta_60": 0.153,
-   "beta_250": 0.235,
+   "beta_60": 0.146,
+   "beta_250": 0.229,
    "downside_beta_500": 0.653,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -0.66,
-   "corr_SPY_60": 0.13,
-   "corr_SPY_250": 0.14,
-   "corr_QQQ_60": -0.05,
+   "corr_SPY_60": 0.12,
+   "corr_SPY_250": 0.13,
+   "corr_QQQ_60": -0.06,
    "corr_QQQ_250": -0.06,
-   "corr_SMH_60": -0.22,
+   "corr_SMH_60": -0.23,
    "corr_SMH_250": -0.17,
    "corr_XLV_60": 0.6,
    "corr_XLV_250": 0.57,
@@ -1845,44 +1947,44 @@
    ]
   },
   {
-   "ticker": "SAIC",
-   "sector_etf": "XLI",
-   "beta_60": 0.307,
-   "beta_250": 0.226,
-   "downside_beta_500": 0.548,
+   "ticker": "BBY",
+   "sector_etf": "XLY",
+   "beta_60": 0.547,
+   "beta_250": 0.469,
+   "downside_beta_500": 1.194,
    "down_days_500": 59,
-   "avg_return_spy_down_1pct": -0.29,
-   "corr_SPY_60": 0.23,
-   "corr_SPY_250": 0.09,
-   "corr_QQQ_60": 0.13,
-   "corr_QQQ_250": 0.01,
-   "corr_SMH_60": 0.06,
-   "corr_SMH_250": -0.07,
-   "corr_XLI_60": 0.34,
-   "corr_XLI_250": 0.1,
+   "avg_return_spy_down_1pct": -2.01,
+   "corr_SPY_60": 0.27,
+   "corr_SPY_250": 0.18,
+   "corr_QQQ_60": 0.15,
+   "corr_QQQ_250": 0.09,
+   "corr_SMH_60": -0.0,
+   "corr_SMH_250": -0.03,
+   "corr_XLY_60": 0.45,
+   "corr_XLY_250": 0.31,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
      "spy_pct": -4.38,
-     "stock_pct": 0.04
+     "stock_pct": -6.13
     },
     {
      "date": "2026-11-05",
      "spy_pct": -4.41,
-     "stock_pct": -2.39
+     "stock_pct": -1.93
     },
     {
      "date": "2026-11-20",
      "spy_pct": -3.64,
-     "stock_pct": -0.74
+     "stock_pct": -1.33
     }
    ]
   },
   {
    "ticker": "CRWD",
    "sector_etf": "XLK",
-   "beta_60": 0.778,
-   "beta_250": 1.208,
+   "beta_60": 0.779,
+   "beta_250": 1.225,
    "downside_beta_500": 1.313,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -2.85,
@@ -1890,8 +1992,8 @@
    "corr_SPY_250": 0.31,
    "corr_QQQ_60": 0.32,
    "corr_QQQ_250": 0.37,
-   "corr_SMH_60": 0.21,
-   "corr_SMH_250": 0.23,
+   "corr_SMH_60": 0.22,
+   "corr_SMH_250": 0.24,
    "corr_XLK_60": 0.32,
    "corr_XLK_250": 0.41,
    "spy_down_3pct_days": [
@@ -1913,44 +2015,10 @@
    ]
   },
   {
-   "ticker": "BKNG",
-   "sector_etf": "XLY",
-   "beta_60": 0.478,
-   "beta_250": 0.704,
-   "downside_beta_500": 0.536,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -1.77,
-   "corr_SPY_60": 0.25,
-   "corr_SPY_250": 0.27,
-   "corr_QQQ_60": 0.07,
-   "corr_QQQ_250": 0.13,
-   "corr_SMH_60": -0.1,
-   "corr_SMH_250": -0.03,
-   "corr_XLY_60": 0.51,
-   "corr_XLY_250": 0.51,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -2.64
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -1.32
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -1.64
-    }
-   ]
-  },
-  {
    "ticker": "NVDA",
    "sector_etf": "XLK",
-   "beta_60": 2.852,
-   "beta_250": 2.342,
+   "beta_60": 2.861,
+   "beta_250": 2.348,
    "downside_beta_500": 1.518,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -3.94,
@@ -1983,14 +2051,14 @@
   {
    "ticker": "NU",
    "sector_etf": null,
-   "beta_60": 1.183,
-   "beta_250": 1.304,
+   "beta_60": 1.173,
+   "beta_250": 1.306,
    "downside_beta_500": 0.931,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -2.78,
    "corr_SPY_60": 0.35,
    "corr_SPY_250": 0.4,
-   "corr_QQQ_60": 0.31,
+   "corr_QQQ_60": 0.3,
    "corr_QQQ_250": 0.34,
    "corr_SMH_60": 0.21,
    "corr_SMH_250": 0.25,
@@ -2015,8 +2083,8 @@
   {
    "ticker": "CVS",
    "sector_etf": "XLV",
-   "beta_60": -0.267,
-   "beta_250": -0.046,
+   "beta_60": -0.271,
+   "beta_250": -0.05,
    "downside_beta_500": 0.315,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -0.27,
@@ -2027,7 +2095,7 @@
    "corr_SMH_60": -0.06,
    "corr_SMH_250": -0.01,
    "corr_XLV_60": 0.07,
-   "corr_XLV_250": 0.19,
+   "corr_XLV_250": 0.18,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
@@ -2049,18 +2117,18 @@
   {
    "ticker": "GM",
    "sector_etf": "XLY",
-   "beta_60": 0.853,
-   "beta_250": 1.052,
+   "beta_60": 0.821,
+   "beta_250": 1.047,
    "downside_beta_500": 0.58,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -1.68,
-   "corr_SPY_60": 0.42,
+   "corr_SPY_60": 0.41,
    "corr_SPY_250": 0.46,
-   "corr_QQQ_60": 0.3,
+   "corr_QQQ_60": 0.28,
    "corr_QQQ_250": 0.35,
-   "corr_SMH_60": 0.2,
+   "corr_SMH_60": 0.19,
    "corr_SMH_250": 0.26,
-   "corr_XLY_60": 0.5,
+   "corr_XLY_60": 0.49,
    "corr_XLY_250": 0.54,
    "spy_down_3pct_days": [
     {
@@ -2083,14 +2151,14 @@
   {
    "ticker": "UBER",
    "sector_etf": "XLI",
-   "beta_60": 0.598,
-   "beta_250": 0.692,
+   "beta_60": 0.6,
+   "beta_250": 0.686,
    "downside_beta_500": 0.893,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -1.83,
    "corr_SPY_60": 0.42,
    "corr_SPY_250": 0.3,
-   "corr_QQQ_60": 0.27,
+   "corr_QQQ_60": 0.26,
    "corr_QQQ_250": 0.2,
    "corr_SMH_60": 0.09,
    "corr_SMH_250": 0.07,
@@ -2117,18 +2185,18 @@
   {
    "ticker": "DAL",
    "sector_etf": "XLI",
-   "beta_60": 1.276,
-   "beta_250": 1.523,
+   "beta_60": 1.269,
+   "beta_250": 1.518,
    "downside_beta_500": 1.259,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -2.65,
-   "corr_SPY_60": 0.67,
+   "corr_SPY_60": 0.66,
    "corr_SPY_250": 0.59,
    "corr_QQQ_60": 0.59,
    "corr_QQQ_250": 0.49,
-   "corr_SMH_60": 0.49,
+   "corr_SMH_60": 0.48,
    "corr_SMH_250": 0.41,
-   "corr_XLI_60": 0.6,
+   "corr_XLI_60": 0.59,
    "corr_XLI_250": 0.59,
    "spy_down_3pct_days": [
     {
@@ -2152,17 +2220,17 @@
    "ticker": "UAL",
    "sector_etf": "XLI",
    "beta_60": 1.567,
-   "beta_250": 1.939,
+   "beta_250": 1.932,
    "downside_beta_500": 1.434,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -3.21,
-   "corr_SPY_60": 0.66,
+   "corr_SPY_60": 0.65,
    "corr_SPY_250": 0.59,
    "corr_QQQ_60": 0.6,
    "corr_QQQ_250": 0.51,
-   "corr_SMH_60": 0.51,
+   "corr_SMH_60": 0.5,
    "corr_SMH_250": 0.44,
-   "corr_XLI_60": 0.59,
+   "corr_XLI_60": 0.58,
    "corr_XLI_250": 0.59,
    "spy_down_3pct_days": [
     {
@@ -2185,18 +2253,18 @@
   {
    "ticker": "AAL",
    "sector_etf": "XLI",
-   "beta_60": 1.515,
-   "beta_250": 1.777,
+   "beta_60": 1.541,
+   "beta_250": 1.776,
    "downside_beta_500": 1.108,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -2.92,
-   "corr_SPY_60": 0.68,
+   "corr_SPY_60": 0.69,
    "corr_SPY_250": 0.56,
    "corr_QQQ_60": 0.61,
    "corr_QQQ_250": 0.48,
    "corr_SMH_60": 0.5,
    "corr_SMH_250": 0.38,
-   "corr_XLI_60": 0.62,
+   "corr_XLI_60": 0.63,
    "corr_XLI_250": 0.52,
    "spy_down_3pct_days": [
     {
@@ -2219,18 +2287,18 @@
   {
    "ticker": "NOW",
    "sector_etf": "XLK",
-   "beta_60": 1.128,
-   "beta_250": 0.81,
+   "beta_60": 1.043,
+   "beta_250": 0.807,
    "downside_beta_500": 1.252,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -2.18,
-   "corr_SPY_60": 0.29,
+   "corr_SPY_60": 0.27,
    "corr_SPY_250": 0.18,
-   "corr_QQQ_60": 0.29,
+   "corr_QQQ_60": 0.28,
    "corr_QQQ_250": 0.15,
-   "corr_SMH_60": 0.16,
-   "corr_SMH_250": -0.05,
-   "corr_XLK_60": 0.25,
+   "corr_SMH_60": 0.15,
+   "corr_SMH_250": -0.06,
+   "corr_XLK_60": 0.23,
    "corr_XLK_250": 0.15,
    "spy_down_3pct_days": [
     {
@@ -2251,20 +2319,54 @@
    ]
   },
   {
+   "ticker": "CRM",
+   "sector_etf": "XLK",
+   "beta_60": 0.516,
+   "beta_250": 0.443,
+   "downside_beta_500": 0.772,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -1.79,
+   "corr_SPY_60": 0.26,
+   "corr_SPY_250": 0.14,
+   "corr_QQQ_60": 0.13,
+   "corr_QQQ_250": 0.06,
+   "corr_SMH_60": -0.04,
+   "corr_SMH_250": -0.13,
+   "corr_XLK_60": 0.08,
+   "corr_XLK_250": 0.08,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -3.79
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -2.07
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -1.47
+    }
+   ]
+  },
+  {
    "ticker": "MSFT",
    "sector_etf": "XLK",
-   "beta_60": 0.899,
-   "beta_250": 0.924,
+   "beta_60": 0.866,
+   "beta_250": 0.918,
    "downside_beta_500": 0.486,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -1.76,
-   "corr_SPY_60": 0.64,
+   "corr_SPY_60": 0.63,
    "corr_SPY_250": 0.41,
-   "corr_QQQ_60": 0.56,
-   "corr_QQQ_250": 0.36,
+   "corr_QQQ_60": 0.54,
+   "corr_QQQ_250": 0.35,
    "corr_SMH_60": 0.35,
    "corr_SMH_250": 0.13,
-   "corr_XLK_60": 0.51,
+   "corr_XLK_60": 0.5,
    "corr_XLK_250": 0.36,
    "spy_down_3pct_days": [
     {
@@ -2287,14 +2389,14 @@
   {
    "ticker": "GOOGL",
    "sector_etf": "XLC",
-   "beta_60": 1.09,
-   "beta_250": 1.247,
+   "beta_60": 1.131,
+   "beta_250": 1.262,
    "downside_beta_500": 0.563,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -1.92,
-   "corr_SPY_60": 0.55,
+   "corr_SPY_60": 0.54,
    "corr_SPY_250": 0.55,
-   "corr_QQQ_60": 0.57,
+   "corr_QQQ_60": 0.55,
    "corr_QQQ_250": 0.5,
    "corr_SMH_60": 0.43,
    "corr_SMH_250": 0.33,
@@ -2321,8 +2423,8 @@
   {
    "ticker": "AMZN",
    "sector_etf": "XLY",
-   "beta_60": 1.155,
-   "beta_250": 1.248,
+   "beta_60": 1.159,
+   "beta_250": 1.253,
    "downside_beta_500": 0.878,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -2.73,
@@ -2330,9 +2432,9 @@
    "corr_SPY_250": 0.55,
    "corr_QQQ_60": 0.65,
    "corr_QQQ_250": 0.5,
-   "corr_SMH_60": 0.51,
-   "corr_SMH_250": 0.31,
-   "corr_XLY_60": 0.75,
+   "corr_SMH_60": 0.52,
+   "corr_SMH_250": 0.32,
+   "corr_XLY_60": 0.74,
    "corr_XLY_250": 0.73,
    "spy_down_3pct_days": [
     {
@@ -2353,52 +2455,18 @@
    ]
   },
   {
-   "ticker": "META",
-   "sector_etf": "XLC",
-   "beta_60": 1.403,
-   "beta_250": 1.393,
-   "downside_beta_500": 1.03,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -2.94,
-   "corr_SPY_60": 0.58,
-   "corr_SPY_250": 0.49,
-   "corr_QQQ_60": 0.59,
-   "corr_QQQ_250": 0.44,
-   "corr_SMH_60": 0.52,
-   "corr_SMH_250": 0.31,
-   "corr_XLC_60": 0.69,
-   "corr_XLC_250": 0.68,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -6.74
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -3.96
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -5.93
-    }
-   ]
-  },
-  {
    "ticker": "ORCL",
    "sector_etf": "XLK",
-   "beta_60": 2.392,
-   "beta_250": 2.304,
+   "beta_60": 2.367,
+   "beta_250": 2.311,
    "downside_beta_500": 0.767,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -3.97,
    "corr_SPY_60": 0.7,
-   "corr_SPY_250": 0.56,
+   "corr_SPY_250": 0.57,
    "corr_QQQ_60": 0.75,
    "corr_QQQ_250": 0.59,
-   "corr_SMH_60": 0.75,
+   "corr_SMH_60": 0.76,
    "corr_SMH_250": 0.51,
    "corr_XLK_60": 0.78,
    "corr_XLK_250": 0.64,
@@ -2423,13 +2491,13 @@
   {
    "ticker": "CRWV",
    "sector_etf": null,
-   "beta_60": 3.6,
-   "beta_250": 3.574,
+   "beta_60": 3.634,
+   "beta_250": 3.607,
    "downside_beta_500": 1.67,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -6.08,
    "corr_SPY_60": 0.63,
-   "corr_SPY_250": 0.52,
+   "corr_SPY_250": 0.53,
    "corr_QQQ_60": 0.74,
    "corr_QQQ_250": 0.59,
    "corr_SMH_60": 0.81,
@@ -2455,19 +2523,19 @@
   {
    "ticker": "VRT",
    "sector_etf": "XLI",
-   "beta_60": 2.773,
-   "beta_250": 2.781,
+   "beta_60": 2.775,
+   "beta_250": 2.792,
    "downside_beta_500": 1.879,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -5.42,
    "corr_SPY_60": 0.65,
-   "corr_SPY_250": 0.57,
+   "corr_SPY_250": 0.58,
    "corr_QQQ_60": 0.73,
    "corr_QQQ_250": 0.64,
-   "corr_SMH_60": 0.81,
+   "corr_SMH_60": 0.82,
    "corr_SMH_250": 0.74,
    "corr_XLI_60": 0.76,
-   "corr_XLI_250": 0.65,
+   "corr_XLI_250": 0.66,
    "spy_down_3pct_days": [
     {
      "date": "2025-04-10",
@@ -2489,18 +2557,18 @@
   {
    "ticker": "SYF",
    "sector_etf": "XLF",
-   "beta_60": 0.378,
-   "beta_250": 0.86,
+   "beta_60": 0.341,
+   "beta_250": 0.855,
    "downside_beta_500": 1.487,
    "down_days_500": 59,
    "avg_return_spy_down_1pct": -2.41,
-   "corr_SPY_60": 0.34,
+   "corr_SPY_60": 0.3,
    "corr_SPY_250": 0.41,
-   "corr_QQQ_60": 0.23,
+   "corr_QQQ_60": 0.2,
    "corr_QQQ_250": 0.29,
-   "corr_SMH_60": 0.18,
+   "corr_SMH_60": 0.16,
    "corr_SMH_250": 0.2,
-   "corr_XLF_60": 0.6,
+   "corr_XLF_60": 0.59,
    "corr_XLF_250": 0.66,
    "spy_down_3pct_days": [
     {
