@@ -2,11 +2,11 @@
  "meta": {
   "source": "US Census Bureau C30, private construction, data center (https://www.census.gov/construction/c30/xlsx/privsatime.xlsx)",
   "notes": [
-   "tie-out ok within 3%: 2026-09 96,462, 2025-09 50,700",
+   "tie-out ok within 3%: 2026-09 97,392, 2025-09 50,700",
    "not seasonally adjusted series not available (HTTPError)",
    "$ millions. saar_musd = seasonally adjusted annual rate; nsa_musd = monthly value, not seasonally adjusted, where published."
   ],
-  "pulled_utc": "2026-12-01 12:11"
+  "pulled_utc": "2026-12-02 18:35"
  },
  "rows": [
   {
@@ -615,11 +615,15 @@
   },
   {
    "month": "2026-08",
-   "saar_musd": 88815.0
+   "saar_musd": 89744.0
   },
   {
    "month": "2026-09",
-   "saar_musd": 96462.0
+   "saar_musd": 97392.0
+  },
+  {
+   "month": "2026-10",
+   "saar_musd": 105186.0
   }
  ]
 }

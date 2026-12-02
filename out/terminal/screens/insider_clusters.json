@@ -1,30 +1,14 @@
 {
  "meta": {
   "rule": "Open-market purchases (Form 4, transaction code P) by 3 or more distinct insiders in the last 30 days totalling $500,000 or more.",
-  "asof": "2026-11-30",
-  "generated_utc": "2026-12-01 12:20",
+  "asof": "2026-12-02",
+  "generated_utc": "2026-12-02 18:44",
   "caveats": [
    "Scope: the ranked names, lens candidates and terminal_watch.txt only, not the whole universe, to stay inside the SEC call budget.",
    "Route: the SEC submissions API per company (one call each) plus each new Form 4 XML once; parsed filings are cached in out/cache/form4.json."
   ],
-  "names_scanned": 125,
-  "form4_fetched_this_run": 119
+  "names_scanned": 136,
+  "form4_fetched_this_run": 136
  },
- "rows": [
-  {
-   "ticker": "COHR",
-   "insiders": [
-    "ANDERSON JAMES ROBERT",
-    "Digirolomo Enrico",
-    "PAGLIUCA STEPHEN G"
-   ],
-   "n_insiders": 3,
-   "total_usd": 53293152.0,
-   "first_date": "2026-11-09",
-   "last_date": "2026-11-25",
-   "avg_price": 198.0,
-   "last": 242.64,
-   "avg_price_vs_last_pct": -18.4
-  }
- ]
+ "rows": []
 }

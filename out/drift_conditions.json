@@ -1,23 +1,23 @@
 {
- "n_events": 368,
+ "n_events": 367,
  "n_discovery": 174,
- "n_confirmation": 194,
- "all_events_mean_6m_vs_spy": 1.08,
+ "n_confirmation": 193,
+ "all_events_mean_6m_vs_spy": 1.19,
  "conditions": {
   "held5": {
    "label": "reaction held: close 5 sessions later at or above the reaction-day close",
    "full": {
-    "gap": -2.69,
-    "t": -0.89,
-    "n_yes": 220,
+    "gap": -2.49,
+    "t": -0.83,
+    "n_yes": 219,
     "n_no": 148,
-    "yes_mean": -0.03,
+    "yes_mean": 0.17,
     "no_mean": 2.66,
     "yes_beat": 47,
     "no_beat": 47
    },
    "discovery": {
-    "gap": -6.04,
+    "gap": -6.05,
     "t": -1.64,
     "n_yes": 100,
     "n_no": 74,
@@ -27,13 +27,13 @@
     "no_beat": 49
    },
    "confirmation": {
-    "gap": 0.08,
-    "t": 0.02,
-    "n_yes": 120,
+    "gap": 0.47,
+    "t": 0.1,
+    "n_yes": 119,
     "n_no": 74,
-    "yes_mean": 2.86,
+    "yes_mean": 3.25,
     "no_mean": 2.78,
-    "yes_beat": 49,
+    "yes_beat": 50,
     "no_beat": 46
    },
    "sp500_point_in_time": {
@@ -51,12 +51,12 @@
   "big_reaction": {
    "label": "reaction day up 10% or more (vs 5 to 10%)",
    "full": {
-    "gap": -0.03,
-    "t": -0.01,
+    "gap": -0.29,
+    "t": -0.1,
     "n_yes": 208,
-    "n_no": 160,
-    "yes_mean": 1.07,
-    "no_mean": 1.1,
+    "n_no": 159,
+    "yes_mean": 1.06,
+    "no_mean": 1.36,
     "yes_beat": 49,
     "no_beat": 47
    },
@@ -71,14 +71,14 @@
     "no_beat": 43
    },
    "confirmation": {
-    "gap": -2.21,
-    "t": -0.5,
+    "gap": -2.8,
+    "t": -0.63,
     "n_yes": 118,
-    "n_no": 76,
+    "n_no": 75,
     "yes_mean": 1.86,
-    "no_mean": 4.07,
+    "no_mean": 4.66,
     "yes_beat": 49,
-    "no_beat": 51
+    "no_beat": 52
    },
    "sp500_point_in_time": {
     "gap": -5.83,
@@ -95,12 +95,12 @@
   "heavy_volume": {
    "label": "reaction volume 4x or more (vs 2 to 4x)",
    "full": {
-    "gap": 0.49,
-    "t": 0.16,
+    "gap": 0.33,
+    "t": 0.1,
     "n_yes": 121,
-    "n_no": 247,
+    "n_no": 246,
     "yes_mean": 1.41,
-    "no_mean": 0.92,
+    "no_mean": 1.09,
     "yes_beat": 46,
     "no_beat": 49
    },
@@ -115,12 +115,12 @@
     "no_beat": 46
    },
    "confirmation": {
-    "gap": 0.8,
-    "t": 0.15,
+    "gap": 0.5,
+    "t": 0.1,
     "n_yes": 54,
-    "n_no": 140,
+    "n_no": 139,
     "yes_mean": 3.31,
-    "no_mean": 2.51,
+    "no_mean": 2.81,
     "yes_beat": 48,
     "no_beat": 51
    },
@@ -139,11 +139,11 @@
   "small_cap": {
    "label": "market value under $10B at the reaction",
    "full": {
-    "gap": 6.08,
-    "t": 2.1,
-    "n_yes": 160,
+    "gap": 6.36,
+    "t": 2.19,
+    "n_yes": 159,
     "n_no": 208,
-    "yes_mean": 4.52,
+    "yes_mean": 4.8,
     "no_mean": -1.56,
     "yes_beat": 56,
     "no_beat": 42
@@ -159,13 +159,13 @@
     "no_beat": 40
    },
    "confirmation": {
-    "gap": 7.2,
-    "t": 1.58,
-    "n_yes": 72,
+    "gap": 7.87,
+    "t": 1.73,
+    "n_yes": 71,
     "n_no": 122,
-    "yes_mean": 7.26,
+    "yes_mean": 7.93,
     "no_mean": 0.06,
-    "yes_beat": 61,
+    "yes_beat": 62,
     "no_beat": 43
    },
    "sp500_point_in_time": null,
@@ -174,11 +174,11 @@
   "market_up": {
    "label": "SPY above its 200-day at entry",
    "full": {
-    "gap": -2.42,
-    "t": -0.73,
-    "n_yes": 289,
+    "gap": -2.27,
+    "t": -0.69,
+    "n_yes": 288,
     "n_no": 79,
-    "yes_mean": 0.56,
+    "yes_mean": 0.7,
     "no_mean": 2.98,
     "yes_beat": 47,
     "no_beat": 51
@@ -194,13 +194,13 @@
     "no_beat": 40
    },
    "confirmation": {
-    "gap": -1.79,
-    "t": -0.41,
-    "n_yes": 130,
+    "gap": -1.46,
+    "t": -0.33,
+    "n_yes": 129,
     "n_no": 64,
-    "yes_mean": 2.14,
+    "yes_mean": 2.47,
     "no_mean": 3.93,
-    "yes_beat": 48,
+    "yes_beat": 49,
     "no_beat": 53
    },
    "sp500_point_in_time": {
@@ -218,43 +218,43 @@
   "ran_up_before": {
    "label": "3-month return before the print above the median event",
    "full": {
-    "gap": -0.36,
-    "t": -0.12,
-    "n_yes": 184,
+    "gap": -0.43,
+    "t": -0.15,
+    "n_yes": 183,
     "n_no": 184,
-    "yes_mean": 0.9,
-    "no_mean": 1.26,
+    "yes_mean": 0.98,
+    "no_mean": 1.4,
     "yes_beat": 48,
     "no_beat": 48
    },
    "discovery": {
-    "gap": -1.88,
-    "t": -0.53,
-    "n_yes": 87,
-    "n_no": 87,
-    "yes_mean": -1.7,
-    "no_mean": 0.18,
-    "yes_beat": 46,
-    "no_beat": 45
+    "gap": -1.6,
+    "t": -0.45,
+    "n_yes": 86,
+    "n_no": 88,
+    "yes_mean": -1.57,
+    "no_mean": 0.03,
+    "yes_beat": 47,
+    "no_beat": 44
    },
    "confirmation": {
-    "gap": 1.01,
-    "t": 0.23,
+    "gap": 0.57,
+    "t": 0.13,
     "n_yes": 97,
-    "n_no": 97,
+    "n_no": 96,
     "yes_mean": 3.24,
-    "no_mean": 2.22,
+    "no_mean": 2.66,
     "yes_beat": 49,
     "no_beat": 51
    },
    "sp500_point_in_time": {
-    "gap": -0.59,
-    "t": -0.14,
-    "n_yes": 55,
-    "n_no": 67,
-    "yes_mean": 0.3,
-    "no_mean": 0.89,
-    "yes_beat": 42,
+    "gap": -0.13,
+    "t": -0.03,
+    "n_yes": 54,
+    "n_no": 68,
+    "yes_mean": 0.55,
+    "no_mean": 0.69,
+    "yes_beat": 43,
     "no_beat": 46
    },
    "verdict": "NO EFFECT"
@@ -262,14 +262,14 @@
   "near_high": {
    "label": "within 10% of the 52-week high after the reaction",
    "full": {
-    "gap": 0.35,
-    "t": 0.1,
+    "gap": -0.08,
+    "t": -0.02,
     "n_yes": 271,
-    "n_no": 97,
+    "n_no": 96,
     "yes_mean": 1.17,
-    "no_mean": 0.83,
+    "no_mean": 1.25,
     "yes_beat": 48,
-    "no_beat": 47
+    "no_beat": 48
    },
    "discovery": {
     "gap": 3.55,
@@ -282,14 +282,14 @@
     "no_beat": 36
    },
    "confirmation": {
-    "gap": 0.08,
-    "t": 0.02,
+    "gap": -0.55,
+    "t": -0.12,
     "n_yes": 125,
-    "n_no": 69,
+    "n_no": 68,
     "yes_mean": 2.76,
-    "no_mean": 2.68,
+    "no_mean": 3.31,
     "yes_beat": 49,
-    "no_beat": 52
+    "no_beat": 53
    },
    "sp500_point_in_time": {
     "gap": -0.52,
@@ -306,12 +306,12 @@
   "cheap_sales": {
    "label": "price-to-sales below the median event",
    "full": {
-    "gap": 6.91,
-    "t": 2.39,
+    "gap": 6.75,
+    "t": 2.33,
     "n_yes": 130,
-    "n_no": 238,
+    "n_no": 237,
     "yes_mean": 5.55,
-    "no_mean": -1.36,
+    "no_mean": -1.2,
     "yes_beat": 55,
     "no_beat": 44
    },
@@ -326,12 +326,12 @@
     "no_beat": 41
    },
    "confirmation": {
-    "gap": 6.69,
-    "t": 1.54,
+    "gap": 6.4,
+    "t": 1.47,
     "n_yes": 53,
-    "n_no": 141,
+    "n_no": 140,
     "yes_mean": 7.59,
-    "no_mean": 0.9,
+    "no_mean": 1.19,
     "yes_beat": 60,
     "no_beat": 46
    },
@@ -341,7 +341,7 @@
     "n_yes": 40,
     "n_no": 82,
     "yes_mean": 4.71,
-    "no_mean": -1.37,
+    "no_mean": -1.36,
     "yes_beat": 48,
     "no_beat": 43
    },
@@ -360,7 +360,7 @@
     "no_beat": 47
    },
    "discovery": {
-    "gap": 9.9,
+    "gap": 9.91,
     "t": 2.49,
     "n_yes": 113,
     "n_no": 46,
@@ -384,7 +384,7 @@
     "t": -0.03,
     "n_yes": 63,
     "n_no": 26,
-    "yes_mean": 1.54,
+    "yes_mean": 1.55,
     "no_mean": 1.71,
     "yes_beat": 48,
     "no_beat": 50

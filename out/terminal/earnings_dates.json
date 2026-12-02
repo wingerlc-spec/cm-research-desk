@@ -2,24 +2,19 @@
  "meta": {
   "source": "Yahoo via yfinance",
   "notes": [
-   "76 of 76 names have a next date; ranked names from screen_output.json plus terminal_watch.txt"
+   "85 of 85 names have a next date; ranked names from screen_output.json plus terminal_watch.txt"
   ],
-  "pulled_utc": "2026-12-01 12:11"
+  "pulled_utc": "2026-12-02 18:35"
  },
  "rows": [
   {
-   "sym": "ANF",
-   "next_earnings": "2027-03-03",
-   "source": "yahoo calendar"
-  },
-  {
-   "sym": "DKS",
-   "next_earnings": "2027-03-09",
-   "source": "yahoo calendar"
-  },
-  {
    "sym": "WSM",
    "next_earnings": "2027-03-17",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "GNRC",
+   "next_earnings": "2027-02-10",
    "source": "yahoo calendar"
   },
   {
@@ -33,28 +28,38 @@
    "source": "yahoo calendar"
   },
   {
-   "sym": "MCK",
-   "next_earnings": "2027-02-03",
+   "sym": "FN",
+   "next_earnings": "2027-02-01",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "CRL",
+   "next_earnings": "2027-02-17",
    "source": "yahoo calendar"
   },
   {
    "sym": "OKTA",
-   "next_earnings": "2026-12-01",
+   "next_earnings": "2027-03-03",
    "source": "yahoo calendar"
   },
   {
-   "sym": "MANH",
-   "next_earnings": "2027-02-02",
+   "sym": "IESC",
+   "next_earnings": "2027-01-29",
    "source": "yahoo calendar"
   },
   {
-   "sym": "DAR",
+   "sym": "EXLS",
+   "next_earnings": "2027-02-23",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "ONTO",
    "next_earnings": "2027-02-18",
    "source": "yahoo calendar"
   },
   {
-   "sym": "FTNT",
-   "next_earnings": "2027-02-04",
+   "sym": "FIX",
+   "next_earnings": "2027-02-18",
    "source": "yahoo calendar"
   },
   {
@@ -63,13 +68,23 @@
    "source": "yahoo calendar"
   },
   {
-   "sym": "GOOG",
-   "next_earnings": "2027-02-03",
+   "sym": "EME",
+   "next_earnings": "2027-02-25",
    "source": "yahoo calendar"
   },
   {
-   "sym": "AAON",
-   "next_earnings": "2027-03-01",
+   "sym": "HIG",
+   "next_earnings": "2027-01-28",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "MKSI",
+   "next_earnings": "2027-02-16",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "MANH",
+   "next_earnings": "2027-02-02",
    "source": "yahoo calendar"
   },
   {
@@ -78,8 +93,13 @@
    "source": "yahoo calendar"
   },
   {
-   "sym": "ODFL",
-   "next_earnings": "2027-02-03",
+   "sym": "AIG",
+   "next_earnings": "2027-02-10",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "AAON",
+   "next_earnings": "2027-03-01",
    "source": "yahoo calendar"
   },
   {
@@ -88,73 +108,73 @@
    "source": "yahoo calendar"
   },
   {
+   "sym": "MTD",
+   "next_earnings": "2027-02-04",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "VIAV",
+   "next_earnings": "2027-02-03",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "P",
+   "next_earnings": "2027-02-24",
+   "source": "yahoo calendar"
+  },
+  {
    "sym": "UNH",
    "next_earnings": "2027-01-12",
    "source": "yahoo calendar"
   },
   {
-   "sym": "THC",
+   "sym": "AEIS",
    "next_earnings": "2027-02-10",
    "source": "yahoo calendar"
   },
   {
-   "sym": "FN",
-   "next_earnings": "2027-02-01",
+   "sym": "UTHR",
+   "next_earnings": "2027-02-24",
    "source": "yahoo calendar"
   },
   {
-   "sym": "BYD",
-   "next_earnings": "2027-02-04",
+   "sym": "DELL",
+   "next_earnings": "2027-02-25",
    "source": "yahoo calendar"
   },
   {
-   "sym": "META",
-   "next_earnings": "2027-01-27",
+   "sym": "TDG",
+   "next_earnings": "2027-02-02",
    "source": "yahoo calendar"
   },
   {
-   "sym": "CBRE",
+   "sym": "SNX",
+   "next_earnings": "2027-01-07",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "WCC",
    "next_earnings": "2027-02-11",
    "source": "yahoo calendar"
   },
   {
-   "sym": "VRSN",
-   "next_earnings": "2027-02-04",
+   "sym": "WMB",
+   "next_earnings": "2027-02-09",
    "source": "yahoo calendar"
   },
   {
-   "sym": "ISRG",
-   "next_earnings": "2027-01-21",
-   "source": "yahoo calendar"
-  },
-  {
-   "sym": "GWRE",
-   "next_earnings": "2026-12-03",
-   "source": "yahoo calendar"
-  },
-  {
-   "sym": "LSCC",
-   "next_earnings": "2027-02-08",
-   "source": "yahoo calendar"
-  },
-  {
-   "sym": "QCOM",
+   "sym": "PFGC",
    "next_earnings": "2027-02-03",
    "source": "yahoo calendar"
   },
   {
-   "sym": "TEX",
-   "next_earnings": "2027-02-10",
+   "sym": "WEC",
+   "next_earnings": "2027-02-02",
    "source": "yahoo calendar"
   },
   {
-   "sym": "GNRC",
-   "next_earnings": "2027-02-10",
-   "source": "yahoo calendar"
-  },
-  {
-   "sym": "IBM",
-   "next_earnings": "2027-01-27",
+   "sym": "KEX",
+   "next_earnings": "2027-01-28",
    "source": "yahoo calendar"
   },
   {
@@ -163,43 +183,23 @@
    "source": "yahoo calendar"
   },
   {
+   "sym": "DGX",
+   "next_earnings": "2027-02-09",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "SITM",
+   "next_earnings": "2027-02-03",
+   "source": "yahoo calendar"
+  },
+  {
    "sym": "RDDT",
    "next_earnings": "2027-02-04",
    "source": "yahoo calendar"
   },
   {
-   "sym": "DTE",
-   "next_earnings": "2027-02-16",
-   "source": "yahoo calendar"
-  },
-  {
-   "sym": "MTD",
-   "next_earnings": "2027-02-04",
-   "source": "yahoo calendar"
-  },
-  {
-   "sym": "HPE",
-   "next_earnings": "2027-03-02",
-   "source": "yahoo calendar"
-  },
-  {
-   "sym": "BG",
-   "next_earnings": "2027-02-03",
-   "source": "yahoo calendar"
-  },
-  {
-   "sym": "PEG",
-   "next_earnings": "2027-02-25",
-   "source": "yahoo calendar"
-  },
-  {
-   "sym": "COHR",
-   "next_earnings": "2027-02-03",
-   "source": "yahoo calendar"
-  },
-  {
-   "sym": "DASH",
-   "next_earnings": "2027-02-17",
+   "sym": "KIM",
+   "next_earnings": "2027-02-11",
    "source": "yahoo calendar"
   },
   {
@@ -208,12 +208,47 @@
    "source": "yahoo calendar"
   },
   {
-   "sym": "HUM",
+   "sym": "HPE",
+   "next_earnings": "2027-03-02",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "DTE",
+   "next_earnings": "2027-02-16",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "MTSI",
+   "next_earnings": "2027-02-04",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "BKNG",
+   "next_earnings": "2027-02-24",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "TMO",
+   "next_earnings": "2027-01-28",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "DASH",
+   "next_earnings": "2027-02-17",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "BWA",
    "next_earnings": "2027-02-10",
    "source": "yahoo calendar"
   },
   {
-   "sym": "SW",
+   "sym": "PCTY",
+   "next_earnings": "2027-02-04",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "LAD",
    "next_earnings": "2027-02-10",
    "source": "yahoo calendar"
   },
@@ -223,38 +258,23 @@
    "source": "yahoo calendar"
   },
   {
-   "sym": "REGN",
-   "next_earnings": "2027-01-28",
-   "source": "yahoo calendar"
-  },
-  {
-   "sym": "BWA",
-   "next_earnings": "2027-02-10",
-   "source": "yahoo calendar"
-  },
-  {
-   "sym": "ADM",
-   "next_earnings": "2027-02-02",
-   "source": "yahoo calendar"
-  },
-  {
-   "sym": "BKNG",
-   "next_earnings": "2027-02-24",
-   "source": "yahoo calendar"
-  },
-  {
    "sym": "NTNX",
    "next_earnings": "2027-02-24",
    "source": "yahoo calendar"
   },
   {
-   "sym": "PCTY",
-   "next_earnings": "2027-02-04",
+   "sym": "MDLZ",
+   "next_earnings": "2027-02-02",
    "source": "yahoo calendar"
   },
   {
-   "sym": "DHR",
-   "next_earnings": "2027-01-27",
+   "sym": "HUM",
+   "next_earnings": "2027-02-10",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "M",
+   "next_earnings": "2026-12-02",
    "source": "yahoo calendar"
   },
   {
@@ -263,13 +283,8 @@
    "source": "yahoo calendar"
   },
   {
-   "sym": "INGR",
-   "next_earnings": "2027-02-02",
-   "source": "yahoo calendar"
-  },
-  {
-   "sym": "CART",
-   "next_earnings": "2027-02-04",
+   "sym": "LVS",
+   "next_earnings": "2027-01-27",
    "source": "yahoo calendar"
   },
   {
@@ -278,13 +293,28 @@
    "source": "yahoo calendar"
   },
   {
+   "sym": "SKYD",
+   "next_earnings": "2027-02-24",
+   "source": "yahoo calendar"
+  },
+  {
    "sym": "ALLE",
    "next_earnings": "2027-02-16",
    "source": "yahoo calendar"
   },
   {
-   "sym": "SKYD",
-   "next_earnings": "2027-02-24",
+   "sym": "DHR",
+   "next_earnings": "2027-01-27",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "LEA",
+   "next_earnings": "2027-02-04",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "CHWY",
+   "next_earnings": "2026-12-09",
    "source": "yahoo calendar"
   },
   {
@@ -300,6 +330,16 @@
   {
    "sym": "CRWD",
    "next_earnings": "2027-03-02",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "Q",
+   "next_earnings": "2027-02-25",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "SOLS",
+   "next_earnings": "2027-02-10",
    "source": "yahoo calendar"
   },
   {
@@ -365,6 +405,11 @@
   {
    "sym": "AMZN",
    "next_earnings": "2027-02-04",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "META",
+   "next_earnings": "2027-01-27",
    "source": "yahoo calendar"
   },
   {
