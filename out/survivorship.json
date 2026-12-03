@@ -1,51 +1,51 @@
 {
- "former_members_in_window": 190,
- "former_members_with_prices": 76,
+ "former_members_in_window": 189,
+ "former_members_with_prices": 75,
  "A_current_members": {
   "test": "today's S&P 500 members, any date (original, biased)",
-  "n": 462,
+  "n": 463,
   "stocks": 147,
   "months": 86,
-  "edge120": 14.72,
+  "edge120": 14.66,
   "t_clustered": 5.1,
-  "median": 7.47,
-  "baseline_median": -1.28,
+  "median": 7.46,
+  "baseline_median": -1.3,
   "pct_beat_spy": 60.0,
   "baseline_pct_beat_spy": 47.0
  },
  "B_point_in_time": {
   "test": "only signals while the stock was in the S&P 500",
-  "n": 283,
+  "n": 284,
   "stocks": 120,
   "months": 64,
-  "edge120": 6.14,
+  "edge120": 6.03,
   "t_clustered": 1.6,
-  "median": 1.7,
-  "baseline_median": -1.97,
+  "median": 1.65,
+  "baseline_median": -2.0,
   "pct_beat_spy": 53.0,
   "baseline_pct_beat_spy": 45.0
  },
  "C_with_dropouts": {
   "test": "B plus former members Yahoo still has",
-  "n": 313,
+  "n": 314,
   "stocks": 138,
   "months": 67,
-  "edge120": 5.61,
+  "edge120": 5.52,
   "t_clustered": 1.1,
   "median": 1.54,
-  "baseline_median": -2.39,
+  "baseline_median": -2.43,
   "pct_beat_spy": 53.0,
   "baseline_pct_beat_spy": 44.0
  },
  "D_ex_2020_21": {
   "test": "C without Mar 2020 to Dec 2021",
-  "n": 192,
+  "n": 193,
   "stocks": 92,
   "months": 54,
-  "edge120": 3.45,
+  "edge120": 3.4,
   "t_clustered": 1.4,
-  "median": -0.68,
-  "baseline_median": -2.86,
+  "median": -1.12,
+  "baseline_median": -2.92,
   "pct_beat_spy": 49.0,
   "baseline_pct_beat_spy": 43.0
  },
@@ -54,45 +54,45 @@
   "n": 612,
   "stocks": 184,
   "months": 93,
-  "edge120": 6.7,
+  "edge120": 6.76,
   "t_clustered": 2.6,
   "median": 1.64,
-  "baseline_median": -2.16,
+  "baseline_median": -2.17,
   "pct_beat_spy": 52.0,
   "baseline_pct_beat_spy": 45.0
  },
  "C_by_year": {
   "2019": {
    "n": 11,
-   "edge120": 8.29
+   "edge120": 8.43
   },
   "2020": {
    "n": 45,
-   "edge120": 10.32
+   "edge120": 10.1
   },
   "2021": {
    "n": 76,
-   "edge120": 6.1
+   "edge120": 6.15
   },
   "2022": {
    "n": 43,
-   "edge120": -4.47
+   "edge120": -4.38
   },
   "2023": {
    "n": 15,
-   "edge120": 1.66
+   "edge120": 1.56
   },
   "2024": {
    "n": 17,
-   "edge120": -5.27
+   "edge120": -5.23
   },
   "2025": {
    "n": 44,
-   "edge120": 42.84
+   "edge120": 42.78
   },
   "2026": {
-   "n": 54,
-   "edge120": 15.46
+   "n": 55,
+   "edge120": 15.01
   }
  },
  "_read": "If the edge in B and C is close to A, survivorship was not driving it. If it shrinks toward zero in B or C, it was. C is still incomplete: former members Yahoo no longer carries are missing, and those are disproportionately the failures."
