@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "Yahoo daily closes",
-  "pulled_utc": "2026-12-03 22:33",
+  "pulled_utc": "2026-12-04 11:51",
   "notes": [
    "Betas and correlations on daily log returns. downside_beta_500 = beta on sessions where SPY fell 1% or more, last 500 sessions.",
    "spy_down_3pct_days = the stock's return on the last 3 sessions SPY fell 3% or more."
@@ -379,6 +379,40 @@
      "date": "2026-11-20",
      "spy_pct": -3.64,
      "stock_pct": 1.34
+    }
+   ]
+  },
+  {
+   "ticker": "CRS",
+   "sector_etf": "XLI",
+   "beta_60": 1.789,
+   "beta_250": 1.679,
+   "downside_beta_500": 1.371,
+   "down_days_500": 59,
+   "avg_return_spy_down_1pct": -2.83,
+   "corr_SPY_60": 0.52,
+   "corr_SPY_250": 0.48,
+   "corr_QQQ_60": 0.58,
+   "corr_QQQ_250": 0.48,
+   "corr_SMH_60": 0.62,
+   "corr_SMH_250": 0.52,
+   "corr_XLI_60": 0.61,
+   "corr_XLI_250": 0.59,
+   "spy_down_3pct_days": [
+    {
+     "date": "2025-04-10",
+     "spy_pct": -4.38,
+     "stock_pct": -4.15
+    },
+    {
+     "date": "2026-11-05",
+     "spy_pct": -4.41,
+     "stock_pct": -4.53
+    },
+    {
+     "date": "2026-11-20",
+     "spy_pct": -3.64,
+     "stock_pct": -5.17
     }
    ]
   },
@@ -1161,40 +1195,6 @@
      "date": "2026-11-20",
      "spy_pct": -3.64,
      "stock_pct": -9.69
-    }
-   ]
-  },
-  {
-   "ticker": "ODFL",
-   "sector_etf": "XLI",
-   "beta_60": 0.659,
-   "beta_250": 0.903,
-   "downside_beta_500": 1.001,
-   "down_days_500": 59,
-   "avg_return_spy_down_1pct": -2.0,
-   "corr_SPY_60": 0.41,
-   "corr_SPY_250": 0.36,
-   "corr_QQQ_60": 0.34,
-   "corr_QQQ_250": 0.27,
-   "corr_SMH_60": 0.27,
-   "corr_SMH_250": 0.22,
-   "corr_XLI_60": 0.49,
-   "corr_XLI_250": 0.48,
-   "spy_down_3pct_days": [
-    {
-     "date": "2025-04-10",
-     "spy_pct": -4.38,
-     "stock_pct": -5.28
-    },
-    {
-     "date": "2026-11-05",
-     "spy_pct": -4.41,
-     "stock_pct": -4.92
-    },
-    {
-     "date": "2026-11-20",
-     "spy_pct": -3.64,
-     "stock_pct": -3.3
     }
    ]
   },

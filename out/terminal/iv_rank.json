@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "out/history/iv",
-  "pulled_utc": "2026-12-03 22:39",
+  "pulled_utc": "2026-12-04 11:57",
   "notes": [
    "iv_rank = percentile of today's 30-day at-the-money iv in the ticker's own snapshots; needs 60 observations"
   ]
@@ -128,10 +128,10 @@
   },
   {
    "ticker": "ADSK",
-   "date": "2026-11-20",
-   "iv_atm_30d": 0.5417,
-   "n_obs": 1,
-   "status": "building, 1 days"
+   "date": "2026-12-04",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 2,
+   "status": "building, 2 days"
   },
   {
    "ticker": "AEE",
@@ -506,10 +506,10 @@
   },
   {
    "ticker": "AVY",
-   "date": "2026-11-20",
-   "iv_atm_30d": 0.351,
-   "n_obs": 1,
-   "status": "building, 1 days"
+   "date": "2026-12-04",
+   "iv_atm_30d": 0.5021,
+   "n_obs": 2,
+   "status": "building, 2 days"
   },
   {
    "ticker": "AWK",
@@ -2956,10 +2956,10 @@
   },
   {
    "ticker": "LVS",
-   "date": "2026-12-03",
-   "iv_atm_30d": 0.4431,
-   "n_obs": 3,
-   "status": "building, 3 days"
+   "date": "2026-12-04",
+   "iv_atm_30d": 0.125,
+   "n_obs": 4,
+   "status": "building, 4 days"
   },
   {
    "ticker": "LYB",
@@ -3082,10 +3082,10 @@
   },
   {
    "ticker": "MIDD",
-   "date": "2026-12-03",
-   "iv_atm_30d": 0.4148,
-   "n_obs": 3,
-   "status": "building, 3 days"
+   "date": "2026-12-04",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 4,
+   "status": "building, 4 days"
   },
   {
    "ticker": "MKC",
@@ -3558,10 +3558,10 @@
   },
   {
    "ticker": "PEG",
-   "date": "2026-12-03",
-   "iv_atm_30d": 0.383,
-   "n_obs": 1,
-   "status": "building, 1 days"
+   "date": "2026-12-04",
+   "iv_atm_30d": 0.5969,
+   "n_obs": 2,
+   "status": "building, 2 days"
   },
   {
    "ticker": "PEP",

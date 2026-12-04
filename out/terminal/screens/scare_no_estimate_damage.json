@@ -2,26 +2,13 @@
  "meta": {
   "rule": "One-day drop of 10 percent or more on at least 2.5 times the prior 20-day volume in the last 15 sessions, $5B+ names, where next-year EPS estimates have fallen less than 2 percent since the day before the drop.",
   "asof": "2026-12-03",
-  "generated_utc": "2026-12-03 22:41",
+  "generated_utc": "2026-12-04 11:58",
   "caveats": [
    "Until estimate snapshots cover the drop date, the estimate change uses Yahoo's 7 or 30 day trend fields and is flagged 'estimate history building'.",
    "gap_left_pct = how far the pre-drop close is above today's price."
   ]
  },
  "rows": [
-  {
-   "ticker": "SNDK",
-   "name": "Sandisk",
-   "drop_date": "2026-11-05",
-   "drop_pct": -22.3,
-   "volume_multiple": 3.4,
-   "est_change_pct": -1.19,
-   "est_basis": "Yahoo trend vs 30daysAgo; estimate history building",
-   "last": 101.12,
-   "pre_drop_close": 129.68,
-   "gap_left_pct": 28.2,
-   "next_earnings": "2027-02-15"
-  },
   {
    "ticker": "HPE",
    "name": "Hewlett Packard Enterprise",
@@ -54,7 +41,7 @@
    "drop_date": "2026-12-02",
    "drop_pct": -15.4,
    "volume_multiple": 4.7,
-   "est_change_pct": -1.29,
+   "est_change_pct": -1.06,
    "est_basis": "estimate snapshots",
    "last": 20.44,
    "pre_drop_close": 24.78,
@@ -93,7 +80,7 @@
    "drop_date": "2026-11-18",
    "drop_pct": -13.0,
    "volume_multiple": 2.7,
-   "est_change_pct": 0.9,
+   "est_change_pct": 1.1,
    "est_basis": "estimate snapshots",
    "last": 431.75,
    "pre_drop_close": 443.34,
@@ -137,7 +124,7 @@
    "last": 19.51,
    "pre_drop_close": 22.07,
    "gap_left_pct": 13.1,
-   "next_earnings": "2026-12-03"
+   "next_earnings": null
   },
   {
    "ticker": "SMCI",

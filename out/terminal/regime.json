@@ -1,7 +1,7 @@
 {
  "meta": {
   "asof": "2026-12-03",
-  "generated_utc": "2026-12-03 22:33",
+  "generated_utc": "2026-12-04 11:51",
   "thresholds": {
    "trend": "stress below the 200-day; caution below the 50-day or 7%+ off the 52-week high",
    "breadth": "caution under 50% above the 200-day, stress under 35%",
@@ -49,10 +49,10 @@
   "breadth": {
    "state": "ok",
    "value": {
-    "pct_above_200d": 55.5,
-    "pct_above_50d": 61.9,
-    "change_20d_200d_pts": -6.7,
-    "change_20d_50d_pts": -7.7
+    "pct_above_200d": 55.4,
+    "pct_above_50d": 61.8,
+    "change_20d_200d_pts": -6.8,
+    "change_20d_50d_pts": -7.8
    },
    "reading": "55% of the universe above its 200-day (-7 pts in 20 sessions), 62% above its 50-day"
   },

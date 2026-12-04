@@ -4,7 +4,7 @@
   "notes": [
    "87 of 87 names have a next date; ranked names from screen_output.json plus terminal_watch.txt"
   ],
-  "pulled_utc": "2026-12-03 22:31"
+  "pulled_utc": "2026-12-04 11:50"
  },
  "rows": [
   {
@@ -60,6 +60,11 @@
   {
    "sym": "EXLS",
    "next_earnings": "2027-02-23",
+   "source": "yahoo calendar"
+  },
+  {
+   "sym": "CRS",
+   "next_earnings": "2027-01-28",
    "source": "yahoo calendar"
   },
   {
@@ -124,7 +129,7 @@
   },
   {
    "sym": "DOCU",
-   "next_earnings": "2026-12-03",
+   "next_earnings": "2027-03-16",
    "source": "yahoo calendar"
   },
   {
@@ -178,11 +183,6 @@
    "source": "yahoo calendar"
   },
   {
-   "sym": "ODFL",
-   "next_earnings": "2027-02-03",
-   "source": "yahoo calendar"
-  },
-  {
    "sym": "SITM",
    "next_earnings": "2027-02-03",
    "source": "yahoo calendar"
@@ -219,7 +219,7 @@
   },
   {
    "sym": "SAIC",
-   "next_earnings": "2026-12-03",
+   "next_earnings": "2027-03-15",
    "source": "yahoo calendar"
   },
   {
