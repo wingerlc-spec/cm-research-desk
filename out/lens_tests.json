@@ -28,14 +28,14 @@
  "_coverage": {
   "rev": 3647,
   "ni": 4845,
-  "gp": 1978,
-  "oi": 3885,
+  "gp": 1979,
+  "oi": 3886,
   "shares": 3387,
   "inv": 2439,
   "cwl": 1302,
   "cwln": 578,
-  "ltd": 2495,
-  "assets": 6012,
+  "ltd": 2496,
+  "assets": 6013,
   "ni_fy": 5796,
   "cfo_fy": 5867
  },
@@ -43,7 +43,7 @@
  "_drift_stats": {
   "qualified": 2055,
   "no_date": 69,
-  "failed_reaction": 1485,
+  "failed_reaction": 1486,
   "events": 492
  },
  "EARNINGS_DRIFT": {

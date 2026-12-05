@@ -1,8 +1,8 @@
 {
  "meta": {
   "rule": "One-day drop of 10 percent or more on at least 2.5 times the prior 20-day volume in the last 15 sessions, $5B+ names, where next-year EPS estimates have fallen less than 2 percent since the day before the drop.",
-  "asof": "2026-12-03",
-  "generated_utc": "2026-12-04 11:58",
+  "asof": "2026-12-04",
+  "generated_utc": "2026-12-05 04:58",
   "caveats": [
    "Until estimate snapshots cover the drop date, the estimate change uses Yahoo's 7 or 30 day trend fields and is flagged 'estimate history building'.",
    "gap_left_pct = how far the pre-drop close is above today's price."
@@ -17,9 +17,9 @@
    "volume_multiple": 2.8,
    "est_change_pct": 25.28,
    "est_basis": "estimate snapshots",
-   "last": 48.01,
+   "last": 46.22,
    "pre_drop_close": 48.02,
-   "gap_left_pct": 0.0,
+   "gap_left_pct": 3.9,
    "next_earnings": "2027-03-02"
   },
   {
@@ -28,11 +28,11 @@
    "drop_date": "2026-12-03",
    "drop_pct": -15.9,
    "volume_multiple": 4.6,
-   "est_change_pct": 0.0,
+   "est_change_pct": 0.01,
    "est_basis": "estimate snapshots",
-   "last": 71.54,
+   "last": 72.52,
    "pre_drop_close": 85.09,
-   "gap_left_pct": 18.9,
+   "gap_left_pct": 17.3,
    "next_earnings": "2027-02-11"
   },
   {
@@ -43,9 +43,9 @@
    "volume_multiple": 4.7,
    "est_change_pct": -1.06,
    "est_basis": "estimate snapshots",
-   "last": 20.44,
+   "last": 20.38,
    "pre_drop_close": 24.78,
-   "gap_left_pct": 21.2,
+   "gap_left_pct": 21.6,
    "next_earnings": "2027-03-17"
   },
   {
@@ -56,9 +56,9 @@
    "volume_multiple": 4.5,
    "est_change_pct": -0.69,
    "est_basis": "Yahoo trend vs 30daysAgo; estimate history building",
-   "last": 192.95,
+   "last": 193.32,
    "pre_drop_close": 260.09,
-   "gap_left_pct": 34.8,
+   "gap_left_pct": 34.5,
    "next_earnings": "2027-03-17"
   },
   {
@@ -69,9 +69,9 @@
    "volume_multiple": 5.4,
    "est_change_pct": 0.93,
    "est_basis": "estimate snapshots",
-   "last": 47.58,
+   "last": 48.07,
    "pre_drop_close": 54.59,
-   "gap_left_pct": 14.7,
+   "gap_left_pct": 13.6,
    "next_earnings": "2027-02-24"
   },
   {
@@ -82,23 +82,10 @@
    "volume_multiple": 2.7,
    "est_change_pct": 1.1,
    "est_basis": "estimate snapshots",
-   "last": 431.75,
+   "last": 429.61,
    "pre_drop_close": 443.34,
-   "gap_left_pct": 2.7,
+   "gap_left_pct": 3.2,
    "next_earnings": "2027-02-10"
-  },
-  {
-   "ticker": "GPN",
-   "name": "Global Payments",
-   "drop_date": "2026-11-12",
-   "drop_pct": -12.0,
-   "volume_multiple": 2.8,
-   "est_change_pct": 0.7,
-   "est_basis": "Yahoo trend vs 30daysAgo; estimate history building",
-   "last": 95.59,
-   "pre_drop_close": 100.23,
-   "gap_left_pct": 4.9,
-   "next_earnings": "2027-02-17"
   },
   {
    "ticker": "DELL",
@@ -108,9 +95,9 @@
    "volume_multiple": 2.6,
    "est_change_pct": 7.04,
    "est_basis": "estimate snapshots",
-   "last": 376.18,
+   "last": 355.17,
    "pre_drop_close": 334.91,
-   "gap_left_pct": -11.0,
+   "gap_left_pct": -5.7,
    "next_earnings": "2027-02-25"
   },
   {
@@ -121,23 +108,10 @@
    "volume_multiple": 4.2,
    "est_change_pct": 0.0,
    "est_basis": "estimate snapshots",
-   "last": 19.51,
+   "last": 20.3,
    "pre_drop_close": 22.07,
-   "gap_left_pct": 13.1,
+   "gap_left_pct": 8.7,
    "next_earnings": null
-  },
-  {
-   "ticker": "SMCI",
-   "name": "Supermicro",
-   "drop_date": "2026-11-12",
-   "drop_pct": -11.3,
-   "volume_multiple": 2.6,
-   "est_change_pct": 24.29,
-   "est_basis": "Yahoo trend vs 30daysAgo; estimate history building",
-   "last": 25.93,
-   "pre_drop_close": 30.43,
-   "gap_left_pct": 17.4,
-   "next_earnings": "2027-02-02"
   },
   {
    "ticker": "UNH",
@@ -147,9 +121,9 @@
    "volume_multiple": 3.5,
    "est_change_pct": 0.78,
    "est_basis": "Yahoo trend vs 30daysAgo; estimate history building",
-   "last": 362.97,
+   "last": 362.16,
    "pre_drop_close": 389.68,
-   "gap_left_pct": 7.4,
+   "gap_left_pct": 7.6,
    "next_earnings": "2027-01-12"
   }
  ]

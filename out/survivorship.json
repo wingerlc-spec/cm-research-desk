@@ -51,12 +51,12 @@
  },
  "E_sp400_today": {
   "test": "today's S&P 400 members, any date",
-  "n": 612,
+  "n": 613,
   "stocks": 184,
   "months": 93,
-  "edge120": 6.76,
+  "edge120": 6.68,
   "t_clustered": 2.6,
-  "median": 1.64,
+  "median": 1.55,
   "baseline_median": -2.17,
   "pct_beat_spy": 52.0,
   "baseline_pct_beat_spy": 45.0
@@ -92,7 +92,7 @@
   },
   "2026": {
    "n": 55,
-   "edge120": 15.06
+   "edge120": 15.05
   }
  },
  "_read": "If the edge in B and C is close to A, survivorship was not driving it. If it shrinks toward zero in B or C, it was. C is still incomplete: former members Yahoo no longer carries are missing, and those are disproportionately the failures."
