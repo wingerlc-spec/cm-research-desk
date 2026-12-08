@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "out/history/iv",
-  "pulled_utc": "2026-12-05 04:56",
+  "pulled_utc": "2026-12-08 08:45",
   "notes": [
    "iv_rank = percentile of today's 30-day at-the-money iv in the ticker's own snapshots; needs 60 observations"
   ]
@@ -247,10 +247,10 @@
   },
   {
    "ticker": "ALLE",
-   "date": "2026-11-28",
-   "iv_atm_30d": 0.3262,
-   "n_obs": 4,
-   "status": "building, 4 days"
+   "date": "2026-12-08",
+   "iv_atm_30d": 0.3007,
+   "n_obs": 5,
+   "status": "building, 5 days"
   },
   {
    "ticker": "ALSN",
@@ -2361,10 +2361,10 @@
   },
   {
    "ticker": "HOMB",
-   "date": "2026-11-24",
+   "date": "2026-12-08",
    "iv_atm_30d": 0.0625,
-   "n_obs": 1,
-   "status": "building, 1 days"
+   "n_obs": 2,
+   "status": "building, 2 days"
   },
   {
    "ticker": "HON",
@@ -3572,10 +3572,10 @@
   },
   {
    "ticker": "PEG",
-   "date": "2026-12-05",
-   "iv_atm_30d": 0.3834,
-   "n_obs": 3,
-   "status": "building, 3 days"
+   "date": "2026-12-08",
+   "iv_atm_30d": 0.6024,
+   "n_obs": 4,
+   "status": "building, 4 days"
   },
   {
    "ticker": "PEP",
@@ -4048,10 +4048,10 @@
   },
   {
    "ticker": "TMO",
-   "date": "2026-12-05",
-   "iv_atm_30d": 0.3515,
-   "n_obs": 3,
-   "status": "building, 3 days"
+   "date": "2026-12-08",
+   "iv_atm_30d": 0.3416,
+   "n_obs": 4,
+   "status": "building, 4 days"
   },
   {
    "ticker": "TMUS",
@@ -4069,10 +4069,10 @@
   },
   {
    "ticker": "TOST",
-   "date": "2026-12-05",
-   "iv_atm_30d": 0.5281,
-   "n_obs": 10,
-   "status": "building, 10 days"
+   "date": "2026-12-08",
+   "iv_atm_30d": 0.5303,
+   "n_obs": 11,
+   "status": "building, 11 days"
   },
   {
    "ticker": "TRMB",
@@ -4083,10 +4083,10 @@
   },
   {
    "ticker": "TRV",
-   "date": "2026-12-05",
-   "iv_atm_30d": 0.2516,
-   "n_obs": 9,
-   "status": "building, 9 days"
+   "date": "2026-12-08",
+   "iv_atm_30d": 0.259,
+   "n_obs": 10,
+   "status": "building, 10 days"
   },
   {
    "ticker": "TSCO",
@@ -4216,10 +4216,10 @@
   },
   {
    "ticker": "VLO",
-   "date": "2026-12-05",
-   "iv_atm_30d": 0.4834,
-   "n_obs": 10,
-   "status": "building, 10 days"
+   "date": "2026-12-08",
+   "iv_atm_30d": 0.4859,
+   "n_obs": 11,
+   "status": "building, 11 days"
   },
   {
    "ticker": "VLTO",
@@ -4237,10 +4237,10 @@
   },
   {
    "ticker": "VRT",
-   "date": "2026-12-05",
-   "iv_atm_30d": 0.6967,
-   "n_obs": 10,
-   "status": "building, 10 days"
+   "date": "2026-12-08",
+   "iv_atm_30d": 0.445,
+   "n_obs": 11,
+   "status": "building, 11 days"
   },
   {
    "ticker": "WAL",

@@ -1,7 +1,7 @@
 {
  "meta": {
-  "asof": "2026-12-04",
-  "generated_utc": "2026-12-05 04:52",
+  "asof": "2026-12-07",
+  "generated_utc": "2026-12-08 08:40",
   "thresholds": {
    "trend": "stress below the 200-day; caution below the 50-day or 7%+ off the 52-week high",
    "breadth": "caution under 50% above the 200-day, stress under 35%",
@@ -13,92 +13,88 @@
   }
  },
  "overall": "red",
- "n_stress": 5,
- "n_caution": 1,
+ "n_stress": 6,
+ "n_caution": 0,
  "gauges": {
   "trend_SPY": {
    "state": "stress",
    "value": {
-    "last": 728.08,
-    "vs_50d_pct": -3.4,
-    "vs_200d_pct": -0.9,
-    "off_52w_high_pct": -6.5
+    "last": 721.14,
+    "vs_50d_pct": -4.2,
+    "vs_200d_pct": -1.9,
+    "off_52w_high_pct": -7.4
    },
-   "reading": "SPY -0.9% vs its 200-day, -3.4% vs its 50-day, -6.5% from its 52-week high"
+   "reading": "SPY -1.9% vs its 200-day, -4.2% vs its 50-day, -7.4% from its 52-week high"
   },
   "trend_QQQ": {
    "state": "stress",
    "value": {
-    "last": 654.41,
-    "vs_50d_pct": -6.3,
-    "vs_200d_pct": -4.5,
-    "off_52w_high_pct": -13.9
+    "last": 644.16,
+    "vs_50d_pct": -7.5,
+    "vs_200d_pct": -6.0,
+    "off_52w_high_pct": -15.2
    },
-   "reading": "QQQ -4.5% vs its 200-day, -6.3% vs its 50-day, -13.9% from its 52-week high"
+   "reading": "QQQ -6.0% vs its 200-day, -7.5% vs its 50-day, -15.2% from its 52-week high"
   },
   "trend_IWM": {
    "state": "stress",
    "value": {
-    "last": 275.8,
-    "vs_50d_pct": -0.1,
-    "vs_200d_pct": -1.5,
-    "off_52w_high_pct": -9.6
+    "last": 271.44,
+    "vs_50d_pct": -1.6,
+    "vs_200d_pct": -3.1,
+    "off_52w_high_pct": -11.0
    },
-   "reading": "IWM -1.5% vs its 200-day, -0.1% vs its 50-day, -9.6% from its 52-week high"
+   "reading": "IWM -3.1% vs its 200-day, -1.6% vs its 50-day, -11.0% from its 52-week high"
   },
   "breadth": {
    "state": "ok",
    "value": {
-    "pct_above_200d": 54.2,
-    "pct_above_50d": 60.8,
-    "change_20d_200d_pts": 0.0,
-    "change_20d_50d_pts": 1.6
+    "pct_above_200d": 52.4,
+    "pct_above_50d": 57.0,
+    "change_20d_200d_pts": -0.7,
+    "change_20d_50d_pts": -1.1
    },
-   "reading": "54% of the universe above its 200-day (+0 pts in 20 sessions), 61% above its 50-day"
+   "reading": "52% of the universe above its 200-day (-1 pts in 20 sessions), 57% above its 50-day"
   },
   "credit_HYG_LQD": {
-   "state": "caution",
+   "state": "stress",
    "value": {
-    "ratio": 0.7395,
-    "vs_50d_pct": -0.78,
-    "vs_200d_pct": -0.06,
-    "change_20d_pct": 0.16
+    "ratio": 0.7379,
+    "vs_50d_pct": -0.96,
+    "vs_200d_pct": -0.28,
+    "change_20d_pct": -0.12
    },
-   "reading": "HYG/LQD -0.78% vs its 50-day, -0.06% vs its 200-day, +0.16% in 20 sessions"
+   "reading": "HYG/LQD -0.96% vs its 50-day, -0.28% vs its 200-day, -0.12% in 20 sessions"
   },
   "credit_HYG_IEF": {
    "state": "stress",
    "value": {
-    "ratio": 0.8401,
-    "vs_50d_pct": -1.2,
-    "vs_200d_pct": -0.88,
-    "change_20d_pct": -0.02
+    "ratio": 0.8372,
+    "vs_50d_pct": -1.48,
+    "vs_200d_pct": -1.23,
+    "change_20d_pct": -0.42
    },
-   "reading": "HYG/IEF -1.20% vs its 50-day, -0.88% vs its 200-day, -0.02% in 20 sessions"
+   "reading": "HYG/IEF -1.48% vs its 50-day, -1.23% vs its 200-day, -0.42% in 20 sessions"
   },
   "volatility": {
    "state": "ok",
    "value": {
-    "vix": 21.67,
-    "vix3m": 22.54
+    "vix": 23.26,
+    "vix3m": 23.8
    },
-   "reading": "VIX 21.7 vs VIX3M 22.5 (contango)"
+   "reading": "VIX 23.3 vs VIX3M 23.8 (contango)"
   },
   "leadership": {
    "state": "stress",
    "value": {
-    "smh_vs_spy_20d_pts": -0.9,
-    "smh_vs_spy_60d_pts": -17.4,
-    "smh_vs_200d_pct": -16.4
+    "smh_vs_spy_20d_pts": -6.8,
+    "smh_vs_spy_60d_pts": -19.9,
+    "smh_vs_200d_pct": -19.7
    },
-   "reading": "SMH -0.9 pts vs SPY over 20 sessions, -17.4 over 60; -16.4% vs its own 200-day"
+   "reading": "SMH -6.8 pts vs SPY over 20 sessions, -19.9 over 60; -19.7% vs its own 200-day"
   }
  },
  "history_250": [
-  {
-   "date": "2025-12-08",
-   "state": "green"
-  },
   {
    "date": "2025-12-09",
    "state": "green"
@@ -1094,16 +1090,20 @@
   {
    "date": "2026-12-04",
    "state": "red"
+  },
+  {
+   "date": "2026-12-07",
+   "state": "red"
   }
  ],
  "backfill": {
   "by_state": {
    "green": {
-    "days": 787,
+    "days": 785,
     "months": 67,
-    "fwd60_spy_mean_pct": 1.63,
-    "fwd60_spy_median_pct": 3.43,
-    "worst_drawdown_60d_mean_pct": -4.45,
+    "fwd60_spy_mean_pct": 1.6,
+    "fwd60_spy_median_pct": 3.4,
+    "worst_drawdown_60d_mean_pct": -4.47,
     "pct_drawdown_worse_than_10": 7.6
    },
    "yellow": {
@@ -1123,7 +1123,7 @@
     "pct_drawdown_worse_than_10": 24.3
    }
   },
-  "summary": "Over 2315 sessions, red days (848 days in 69 months) were followed by a 60-session SPY return of +3.9% on average vs +1.6% after green, and an average worst drawdown of -5.9% vs -4.5%. A drawdown worse than 10% followed 24% of red days vs 8% of green days. Red covers 37% of all days, and the days overlap heavily (few independent episodes). Red has marked a fatter tail of drawdowns but not a lower average return, so it reads as a risk gauge for sizing, not a timing signal. Credit and leadership gauges are in the history too; the universe is today's index members, which flatters breadth in the past.",
-  "first_date": "2017-09-20"
+  "summary": "Over 2313 sessions, red days (848 days in 69 months) were followed by a 60-session SPY return of +3.9% on average vs +1.6% after green, and an average worst drawdown of -5.9% vs -4.5%. A drawdown worse than 10% followed 24% of red days vs 8% of green days. Red covers 37% of all days, and the days overlap heavily (few independent episodes). Red has marked a fatter tail of drawdowns but not a lower average return, so it reads as a risk gauge for sizing, not a timing signal. Credit and leadership gauges are in the history too; the universe is today's index members, which flatters breadth in the past.",
+  "first_date": "2017-09-25"
  }
 }
