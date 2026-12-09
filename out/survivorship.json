@@ -6,8 +6,8 @@
   "n": 468,
   "stocks": 148,
   "months": 85,
-  "edge120": 14.62,
-  "t_clustered": 4.9,
+  "edge120": 14.57,
+  "t_clustered": 4.8,
   "median": 7.18,
   "baseline_median": -1.31,
   "pct_beat_spy": 59.0,
@@ -18,10 +18,10 @@
   "n": 284,
   "stocks": 120,
   "months": 64,
-  "edge120": 6.13,
+  "edge120": 6.15,
   "t_clustered": 1.6,
   "median": 1.65,
-  "baseline_median": -1.99,
+  "baseline_median": -2.02,
   "pct_beat_spy": 53.0,
   "baseline_pct_beat_spy": 45.0
  },
@@ -33,7 +33,7 @@
   "edge120": 5.61,
   "t_clustered": 1.1,
   "median": 1.54,
-  "baseline_median": -2.4,
+  "baseline_median": -2.45,
   "pct_beat_spy": 53.0,
   "baseline_pct_beat_spy": 44.0
  },
@@ -42,57 +42,57 @@
   "n": 193,
   "stocks": 92,
   "months": 54,
-  "edge120": 3.37,
+  "edge120": 3.41,
   "t_clustered": 1.4,
   "median": -1.12,
-  "baseline_median": -2.96,
+  "baseline_median": -2.97,
   "pct_beat_spy": 49.0,
   "baseline_pct_beat_spy": 43.0
  },
  "E_sp400_today": {
   "test": "today's S&P 400 members, any date",
-  "n": 627,
+  "n": 628,
   "stocks": 186,
   "months": 93,
-  "edge120": 6.68,
+  "edge120": 6.58,
   "t_clustered": 2.6,
-  "median": 1.55,
-  "baseline_median": -2.12,
+  "median": 1.48,
+  "baseline_median": -2.13,
   "pct_beat_spy": 52.0,
   "baseline_pct_beat_spy": 46.0
  },
  "C_by_year": {
   "2019": {
    "n": 11,
-   "edge120": 8.54
+   "edge120": 8.52
   },
   "2020": {
    "n": 45,
-   "edge120": 9.7
+   "edge120": 9.86
   },
   "2021": {
    "n": 76,
-   "edge120": 6.01
+   "edge120": 5.87
   },
   "2022": {
    "n": 43,
-   "edge120": -4.32
+   "edge120": -4.33
   },
   "2023": {
    "n": 15,
-   "edge120": 1.61
+   "edge120": 1.64
   },
   "2024": {
    "n": 17,
-   "edge120": -5.5
+   "edge120": -5.58
   },
   "2025": {
    "n": 44,
-   "edge120": 42.81
+   "edge120": 42.91
   },
   "2026": {
    "n": 55,
-   "edge120": 15.61
+   "edge120": 15.53
   }
  },
  "_read": "If the edge in B and C is close to A, survivorship was not driving it. If it shrinks toward zero in B or C, it was. C is still incomplete: former members Yahoo no longer carries are missing, and those are disproportionately the failures."

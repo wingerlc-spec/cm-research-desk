@@ -1,34 +1,34 @@
 {
- "generated_utc": "2026-12-08 08:48",
+ "generated_utc": "2026-12-09 08:15",
  "files": {
   "dc_spend.json": {
-   "pulled_utc": "2026-12-08 08:38",
+   "pulled_utc": "2026-12-09 08:05",
    "rows": 154,
    "status": "ok"
   },
   "dc_capex.json": {
-   "pulled_utc": "2026-12-08 08:38",
+   "pulled_utc": "2026-12-09 08:05",
    "rows": 91,
    "status": "ok"
   },
   "earnings_dates.json": {
-   "pulled_utc": "2026-12-08 08:39",
-   "rows": 74,
+   "pulled_utc": "2026-12-09 08:05",
+   "rows": 85,
    "status": "ok"
   },
   "chains.json": {
-   "pulled_utc": "2026-12-08 08:39",
+   "pulled_utc": "2026-12-09 08:06",
    "rows": 18,
    "status": "ok"
   },
   "screen.json": {
-   "pulled_utc": "2026-12-08 08:38",
-   "rows": 58,
+   "pulled_utc": "2026-12-09 08:04",
+   "rows": 70,
    "status": "ok",
    "written_by": "screen.py"
   },
   "regime.json": {
-   "pulled_utc": "2026-12-08 08:48",
+   "pulled_utc": "2026-12-09 08:15",
    "rows": 8,
    "status": "ok",
    "written_by": "datasets.py",
@@ -45,90 +45,94 @@
    }
   },
   "risk_stats.json": {
-   "pulled_utc": "2026-12-08 08:48",
-   "rows": 74,
+   "pulled_utc": "2026-12-09 08:15",
+   "rows": 85,
    "status": "ok",
    "written_by": "datasets.py"
   },
   "corr_matrix.json": {
-   "pulled_utc": "2026-12-08 08:48",
-   "rows": 39,
+   "pulled_utc": "2026-12-09 08:15",
+   "rows": 40,
    "status": "ok",
    "written_by": "datasets.py",
    "largest_cluster": [
     "BWXT",
-    "CIEN",
-    "CRS",
-    "CRWV",
-    "EME",
-    "FIX",
+    "CVLT",
+    "FFIV",
     "GNRC",
     "HPE",
-    "KEYS",
-    "LSCC",
+    "NTAP",
+    "NTNX",
     "NVDA",
+    "OKTA",
     "ORCL",
     "P",
-    "RMBS",
-    "VRT"
+    "SANM",
+    "TKR",
+    "VIAV"
    ]
   },
   "iv_rank.json": {
-   "pulled_utc": "2026-12-08 08:48",
+   "pulled_utc": "2026-12-09 08:15",
    "rows": 616,
    "status": "ok",
    "written_by": "datasets.py",
    "ranked": 0
   },
   "earnings_reactions.json": {
-   "pulled_utc": "2026-12-08 08:48",
+   "pulled_utc": "2026-12-09 08:15",
    "rows": 846,
    "status": "ok",
    "written_by": "datasets.py"
   },
   "screens/buyback_low_multiple.json": {
-   "pulled_utc": "2026-12-08 08:48",
-   "rows": 55,
+   "pulled_utc": "2026-12-09 08:15",
+   "rows": 54,
    "status": "ok",
    "written_by": "datasets.py",
-   "cached": 843,
-   "refreshed": 220
+   "cached": 845,
+   "refreshed": 149
   },
   "screens/scare_no_estimate_damage.json": {
-   "pulled_utc": "2026-12-08 08:48",
+   "pulled_utc": "2026-12-09 08:15",
    "rows": 9,
    "status": "ok",
    "written_by": "datasets.py"
   },
   "screens/rotation.json": {
-   "pulled_utc": "2026-12-08 08:48",
+   "pulled_utc": "2026-12-09 08:15",
    "rows": 10,
    "status": "ok",
    "written_by": "datasets.py",
    "groups": 84
   },
   "screens/insider_clusters.json": {
-   "pulled_utc": "2026-12-08 08:48",
+   "pulled_utc": "2026-12-09 08:15",
    "rows": 0,
    "status": "ok",
    "written_by": "datasets.py",
-   "names": 129,
-   "docs_fetched": 100
+   "names": 138,
+   "docs_fetched": 106
   },
   "drivers.json": {
-   "pulled_utc": "2026-12-08 08:48",
+   "pulled_utc": "2026-12-09 08:15",
    "rows": 18,
    "status": "ok",
    "written_by": "datasets.py",
-   "flagged": []
+   "flagged": [
+    "OIL:DAL",
+    "OIL:AAL",
+    "CURVE_10S2S:KRE",
+    "CURVE_10S2S:KBE"
+   ]
   },
   "../rule_tests/dislocation_recovery.json": {
-   "pulled_utc": "2026-12-08 08:48",
+   "pulled_utc": "2026-12-09 08:15",
    "rows": 2715,
    "status": "ok",
    "written_by": "datasets.py",
    "verdict": "WORKS"
   }
  },
- "datasets_runtime_s": 524
+ "datasets_runtime_s": 550
 }

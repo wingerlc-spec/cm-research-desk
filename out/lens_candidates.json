@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-07",
+ "asof": "2026-12-08",
  "verdicts": {
   "DELETION_REBOUND": "DROP",
   "EARNINGS_DRIFT": "DROP",
@@ -15,7 +15,7 @@
   "INVENTORY_REVERSAL": 0.0
  },
  "mode": "FALLBACK: no lens adopted; ranked by PROMISING-lens hits, then lens-hit count, then estimate revisions (unproven ideas)",
- "n_names": 208,
+ "n_names": 210,
  "removed_by_mcap_floor": 23,
  "candidates": [
   {
@@ -23,7 +23,7 @@
    "name": "Vertiv",
    "sector": "Industrials",
    "index": "SP500",
-   "last": 174.77,
+   "last": 178.85,
    "score": 0.0,
    "lenses": [
     "BILLINGS_AHEAD",
@@ -46,16 +46,16 @@
     }
    ],
    "instrument": "shares, or a smaller position",
-   "mcap_busd": 67.3,
-   "uber_corr_120d": -0.13,
+   "mcap_busd": 68.87,
+   "uber_corr_120d": -0.12,
    "chart_gate": "falling hard: below the 50-day and 200-day",
-   "fwd_pe": 17.7,
-   "trail_pe": 32.67,
+   "fwd_pe": 18.11,
+   "trail_pe": 33.43,
    "analysts": 30.0,
    "mean_target": 321.05,
    "eps_next_fy": 9.91,
-   "rev30_pct": 0.6,
-   "rev90_pct": 8.6,
+   "rev30_pct": 0.7,
+   "rev90_pct": 8.7,
    "next_earnings": "2027-02-10",
    "option": {
     "expiry": "2027-06-17",
@@ -64,16 +64,16 @@
     "ask": 80.3,
     "open_interest": 7,
     "volume": 1,
-    "days_to_expiry": 192,
+    "days_to_expiry": 191,
     "quote": "ok",
     "mid": 78.75,
     "spread_pct": 3.9,
-    "iv": 1.0488,
+    "iv": 0.9465,
     "iv_source": "chain",
-    "delta": 0.831,
+    "delta": 0.846,
     "cost_usd": 8030.0,
     "breakeven": 195.3,
-    "breakeven_pct_above_last": 11.7,
+    "breakeven_pct_above_last": 9.2,
     "liquidity": "thin"
    },
    "option_alt": {
@@ -83,16 +83,16 @@
     "ask": 52.85,
     "open_interest": 619,
     "volume": 7,
-    "days_to_expiry": 410,
+    "days_to_expiry": 409,
     "quote": "ok",
     "mid": 51.4,
     "spread_pct": 5.6,
-    "iv": 0.8245,
+    "iv": 0.7907,
     "iv_source": "chain",
-    "delta": 0.631,
+    "delta": 0.633,
     "cost_usd": 5285.0,
     "breakeven": 252.85,
-    "breakeven_pct_above_last": 44.7,
+    "breakeven_pct_above_last": 41.4,
     "liquidity": "ok"
    },
    "fits_slot": false,
@@ -103,7 +103,7 @@
    "name": null,
    "sector": null,
    "index": null,
-   "last": 169.22,
+   "last": 166.32,
    "score": 0.0,
    "lenses": [
     "INVENTORY_REVERSAL",
@@ -127,10 +127,10 @@
    ],
    "instrument": "deep ITM call",
    "mcap_busd": null,
-   "uber_corr_120d": 0.35,
+   "uber_corr_120d": 0.34,
    "chart_gate": "ok",
-   "fwd_pe": 15.46,
-   "trail_pe": 83.36,
+   "fwd_pe": 15.2,
+   "trail_pe": 83.16,
    "analysts": 11.0,
    "mean_target": 168.09,
    "eps_next_fy": 10.94,
@@ -144,7 +144,7 @@
    "name": "Supermicro",
    "sector": "Information Technology",
    "index": "SP500",
-   "last": 23.08,
+   "last": 22.34,
    "score": 0.0,
    "lenses": [
     "EARNINGS_DRIFT"
@@ -160,11 +160,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 15.21,
+   "mcap_busd": 14.73,
    "uber_corr_120d": -0.06,
    "chart_gate": "falling hard: below the 50-day and 200-day",
-   "fwd_pe": 3.32,
-   "trail_pe": 4.87,
+   "fwd_pe": 3.22,
+   "trail_pe": 4.71,
    "analysts": 15.0,
    "mean_target": 43.6,
    "eps_next_fy": 6.95,
@@ -177,48 +177,11 @@
    "fits_slot": null
   },
   {
-   "ticker": "ANET",
-   "name": "Arista Networks",
-   "sector": "Information Technology",
-   "index": "SP500",
-   "last": 191.2,
-   "score": 0.0,
-   "lenses": [
-    "EARNINGS_DRIFT"
-   ],
-   "adopted": [],
-   "promising": [],
-   "hits": [
-    {
-     "lens": "EARNINGS_DRIFT",
-     "entry": "2026-11-05",
-     "high_accrual": false,
-     "verdict": "DROP"
-    }
-   ],
-   "instrument": "deep ITM call",
-   "mcap_busd": 241.56,
-   "uber_corr_120d": -0.13,
-   "chart_gate": "ok",
-   "fwd_pe": 31.67,
-   "trail_pe": 51.26,
-   "analysts": 29.0,
-   "mean_target": 248.61,
-   "eps_next_fy": 6.04,
-   "rev30_pct": 14.9,
-   "rev90_pct": 17.0,
-   "next_earnings": "2027-02-09",
-   "option": {
-    "liquidity": "none"
-   },
-   "fits_slot": null
-  },
-  {
    "ticker": "FN",
    "name": "Fabrinet",
    "sector": "Information Technology",
    "index": "SP400",
-   "last": 312.71,
+   "last": 311.5,
    "score": 0.0,
    "lenses": [
     "EARNINGS_DRIFT"
@@ -234,11 +197,11 @@
     }
    ],
    "instrument": "shares, or a smaller position",
-   "mcap_busd": 11.17,
+   "mcap_busd": 11.13,
    "uber_corr_120d": -0.09,
    "chart_gate": "falling hard: below the 50-day and 200-day",
-   "fwd_pe": 13.03,
-   "trail_pe": 23.6,
+   "fwd_pe": 12.98,
+   "trail_pe": 23.51,
    "analysts": 9.0,
    "mean_target": 531.11,
    "eps_next_fy": 24.0,
@@ -252,16 +215,16 @@
     "ask": 150.0,
     "open_interest": 12,
     "volume": 11,
-    "days_to_expiry": 312,
+    "days_to_expiry": 311,
     "quote": "ok",
     "mid": 142.0,
     "spread_pct": 11.3,
-    "iv": 0.7918,
+    "iv": 0.8072,
     "iv_source": "chain",
-    "delta": 0.847,
+    "delta": 0.844,
     "cost_usd": 15000.0,
     "breakeven": 350.0,
-    "breakeven_pct_above_last": 11.9,
+    "breakeven_pct_above_last": 12.4,
     "liquidity": "thin"
    },
    "fits_slot": false,
@@ -272,7 +235,7 @@
    "name": "Hewlett Packard Enterprise",
    "sector": "Information Technology",
    "index": "SP500",
-   "last": 43.97,
+   "last": 47.18,
    "score": 0.0,
    "lenses": [
     "EARNINGS_DRIFT"
@@ -288,11 +251,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 57.86,
-   "uber_corr_120d": -0.19,
+   "mcap_busd": 62.09,
+   "uber_corr_120d": -0.2,
    "chart_gate": "ok",
-   "fwd_pe": 7.4,
-   "trail_pe": 14.32,
+   "fwd_pe": 7.9,
+   "trail_pe": 15.37,
    "analysts": 21.0,
    "mean_target": 64.39,
    "eps_next_fy": 5.98,
@@ -310,7 +273,7 @@
    "name": "Dell Technologies",
    "sector": "Information Technology",
    "index": "SP500",
-   "last": 334.14,
+   "last": 341.99,
    "score": 0.0,
    "lenses": [
     "EARNINGS_DRIFT"
@@ -326,11 +289,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 212.45,
+   "mcap_busd": 217.44,
    "uber_corr_120d": -0.13,
    "chart_gate": "ok",
-   "fwd_pe": 9.61,
-   "trail_pe": 14.09,
+   "fwd_pe": 9.9,
+   "trail_pe": 13.51,
    "analysts": 25.0,
    "mean_target": 477.24,
    "eps_next_fy": 30.49,
@@ -347,7 +310,7 @@
    "name": "Flex Ltd.",
    "sector": "Information Technology",
    "index": "SP500",
-   "last": 69.55,
+   "last": 69.98,
    "score": 0.0,
    "lenses": [
     "EARNINGS_DRIFT"
@@ -363,11 +326,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 25.7,
-   "uber_corr_120d": -0.1,
+   "mcap_busd": 25.85,
+   "uber_corr_120d": -0.11,
    "chart_gate": "falling hard: below the 50-day and 200-day",
-   "fwd_pe": 8.8,
-   "trail_pe": 25.02,
+   "fwd_pe": 8.92,
+   "trail_pe": 24.99,
    "analysts": 11.0,
    "mean_target": 144.82,
    "eps_next_fy": 7.91,
@@ -384,7 +347,7 @@
    "name": "EOG Resources",
    "sector": "Energy",
    "index": "SP500",
-   "last": 149.61,
+   "last": 149.72,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -400,11 +363,11 @@
     }
    ],
    "instrument": "shares, or a smaller position",
-   "mcap_busd": 77.57,
-   "uber_corr_120d": -0.03,
+   "mcap_busd": 77.63,
+   "uber_corr_120d": -0.02,
    "chart_gate": "ok",
    "fwd_pe": 8.8,
-   "trail_pe": 9.66,
+   "trail_pe": 9.67,
    "analysts": 29.0,
    "mean_target": 167.55,
    "eps_next_fy": 17.01,
@@ -418,16 +381,16 @@
     "ask": 71.0,
     "open_interest": 27,
     "volume": 1,
-    "days_to_expiry": 410,
+    "days_to_expiry": 409,
     "quote": "ok",
     "mid": 68.75,
     "spread_pct": 6.5,
-    "iv": 0.7373,
+    "iv": 0.736,
     "iv_source": "chain",
-    "delta": 0.84,
+    "delta": 0.841,
     "cost_usd": 7100.0,
     "breakeven": 168.5,
-    "breakeven_pct_above_last": 12.6,
+    "breakeven_pct_above_last": 12.5,
     "liquidity": "thin"
    },
    "fits_slot": false,
@@ -438,7 +401,7 @@
    "name": "McKesson",
    "sector": "Health Care",
    "index": "SP500",
-   "last": 1080.1,
+   "last": 1084.41,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -454,10 +417,10 @@
     }
    ],
    "instrument": "shares, or a smaller position",
-   "mcap_busd": 124.7,
+   "mcap_busd": 125.2,
    "uber_corr_120d": 0.18,
    "chart_gate": "ok",
-   "fwd_pe": 20.59,
+   "fwd_pe": 20.64,
    "trail_pe": 27.86,
    "analysts": 14.0,
    "mean_target": 1174.29,
@@ -472,16 +435,16 @@
     "ask": 233.6,
     "open_interest": 3,
     "volume": 2,
-    "days_to_expiry": 192,
+    "days_to_expiry": 191,
     "quote": "ok",
     "mid": 229.9,
     "spread_pct": 3.2,
-    "iv": 0.3706,
+    "iv": 0.3542,
     "iv_source": "chain",
-    "delta": 0.835,
+    "delta": 0.847,
     "cost_usd": 23360.0,
     "breakeven": 1113.6,
-    "breakeven_pct_above_last": 3.1,
+    "breakeven_pct_above_last": 2.7,
     "liquidity": "thin"
    },
    "option_alt": {
@@ -491,16 +454,16 @@
     "ask": 307.0,
     "open_interest": 39,
     "volume": 2,
-    "days_to_expiry": 410,
+    "days_to_expiry": 409,
     "quote": "ok",
     "mid": 302.5,
     "spread_pct": 3.0,
-    "iv": 0.3963,
+    "iv": 0.3863,
     "iv_source": "chain",
-    "delta": 0.82,
+    "delta": 0.826,
     "cost_usd": 30700.0,
     "breakeven": 1147.0,
-    "breakeven_pct_above_last": 6.2,
+    "breakeven_pct_above_last": 5.8,
     "liquidity": "thin"
    },
    "fits_slot": false,
@@ -511,7 +474,7 @@
    "name": "Neurocrine Biosciences",
    "sector": "Health Care",
    "index": "SP400",
-   "last": 165.43,
+   "last": 163.65,
    "score": 0.0,
    "lenses": [
     "EARNINGS_DRIFT"
@@ -527,10 +490,10 @@
     }
    ],
    "instrument": "shares, or a smaller position",
-   "mcap_busd": 16.74,
-   "uber_corr_120d": 0.26,
+   "mcap_busd": 16.56,
+   "uber_corr_120d": 0.27,
    "chart_gate": "ok",
-   "fwd_pe": 13.45,
+   "fwd_pe": 13.31,
    "trail_pe": 24.54,
    "analysts": 28.0,
    "mean_target": 209.19,
@@ -545,16 +508,16 @@
     "ask": 40.0,
     "open_interest": 2,
     "volume": 2,
-    "days_to_expiry": 375,
+    "days_to_expiry": 374,
     "quote": "ok",
     "mid": 37.5,
     "spread_pct": 13.3,
-    "iv": 0.3559,
+    "iv": 0.3828,
     "iv_source": "chain",
-    "delta": 0.805,
+    "delta": 0.787,
     "cost_usd": 4000.0,
     "breakeven": 175.0,
-    "breakeven_pct_above_last": 5.8,
+    "breakeven_pct_above_last": 6.9,
     "liquidity": "thin"
    },
    "fits_slot": false,
@@ -565,7 +528,7 @@
    "name": "Allison Transmission",
    "sector": "Industrials",
    "index": "SP400",
-   "last": 127.16,
+   "last": 126.11,
    "score": 0.0,
    "lenses": [
     "EARNINGS_DRIFT"
@@ -581,11 +544,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 10.44,
-   "uber_corr_120d": 0.28,
+   "mcap_busd": 10.36,
+   "uber_corr_120d": 0.27,
    "chart_gate": "ok",
-   "fwd_pe": 10.96,
-   "trail_pe": 18.35,
+   "fwd_pe": 10.87,
+   "trail_pe": 18.2,
    "analysts": 10.0,
    "mean_target": 142.7,
    "eps_next_fy": 11.6,
@@ -602,7 +565,7 @@
    "name": "BrightSpring Health Services",
    "sector": "Health Care",
    "index": "SP400",
-   "last": 67.93,
+   "last": 69.79,
    "score": 0.0,
    "lenses": [
     "EARNINGS_DRIFT"
@@ -618,11 +581,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 13.52,
-   "uber_corr_120d": -0.08,
+   "mcap_busd": 13.89,
+   "uber_corr_120d": -0.09,
    "chart_gate": "ok",
-   "fwd_pe": 27.96,
-   "trail_pe": 47.5,
+   "fwd_pe": 28.73,
+   "trail_pe": 48.8,
    "analysts": 17.0,
    "mean_target": 83.44,
    "eps_next_fy": 2.43,
@@ -639,7 +602,7 @@
    "name": "AppLovin",
    "sector": "Communication Services",
    "index": "SP500",
-   "last": 389.04,
+   "last": 433.38,
    "score": 0.0,
    "lenses": [
     "EARNINGS_DRIFT"
@@ -655,16 +618,16 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 128.9,
-   "uber_corr_120d": 0.18,
-   "chart_gate": "ok",
-   "fwd_pe": 18.57,
+   "mcap_busd": 143.59,
+   "uber_corr_120d": 0.15,
+   "chart_gate": "spike: 20%+ over the 50-day",
+   "fwd_pe": 20.69,
    "trail_pe": 26.2,
-   "analysts": 32.0,
-   "mean_target": 463.83,
+   "analysts": 33.0,
+   "mean_target": 466.44,
    "eps_next_fy": 20.8,
    "rev30_pct": 1.6,
-   "rev90_pct": 3.3,
+   "rev90_pct": 3.8,
    "next_earnings": "2027-02-10",
    "option": {
     "liquidity": "none"
@@ -676,7 +639,7 @@
    "name": "ConocoPhillips",
    "sector": "Energy",
    "index": "SP500",
-   "last": 136.01,
+   "last": 136.75,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -692,11 +655,11 @@
     }
    ],
    "instrument": "shares, or a smaller position",
-   "mcap_busd": 160.81,
-   "uber_corr_120d": -0.1,
+   "mcap_busd": 161.68,
+   "uber_corr_120d": -0.11,
    "chart_gate": "ok",
-   "fwd_pe": 11.83,
-   "trail_pe": 14.33,
+   "fwd_pe": 11.98,
+   "trail_pe": 14.41,
    "analysts": 27.0,
    "mean_target": 153.44,
    "eps_next_fy": 11.39,
@@ -710,16 +673,16 @@
     "ask": 43.05,
     "open_interest": 0,
     "volume": 3,
-    "days_to_expiry": 284,
+    "days_to_expiry": 283,
     "quote": "ok",
     "mid": 41.65,
     "spread_pct": 6.7,
-    "iv": 0.4921,
+    "iv": 0.473,
     "iv_source": "chain",
-    "delta": 0.841,
+    "delta": 0.849,
     "cost_usd": 4305.0,
     "breakeven": 143.05,
-    "breakeven_pct_above_last": 5.2,
+    "breakeven_pct_above_last": 4.6,
     "liquidity": "thin"
    },
    "option_alt": {
@@ -729,16 +692,16 @@
     "ask": 45.4,
     "open_interest": 96,
     "volume": 1,
-    "days_to_expiry": 375,
+    "days_to_expiry": 374,
     "quote": "ok",
     "mid": 43.83,
     "spread_pct": 7.2,
-    "iv": 0.3895,
+    "iv": 0.3678,
     "iv_source": "chain",
-    "delta": 0.887,
+    "delta": 0.899,
     "cost_usd": 4540.0,
     "breakeven": 140.4,
-    "breakeven_pct_above_last": 3.2,
+    "breakeven_pct_above_last": 2.7,
     "liquidity": "thin"
    },
    "fits_slot": false,
@@ -749,7 +712,7 @@
    "name": "Marriott International",
    "sector": "Consumer Discretionary",
    "index": "SP500",
-   "last": 425.82,
+   "last": 432.09,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -765,11 +728,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 109.65,
-   "uber_corr_120d": 0.05,
+   "mcap_busd": 111.27,
+   "uber_corr_120d": 0.03,
    "chart_gate": "ok",
-   "fwd_pe": 31.45,
-   "trail_pe": 42.45,
+   "fwd_pe": 31.92,
+   "trail_pe": 43.08,
    "analysts": 26.0,
    "mean_target": 425.23,
    "eps_next_fy": 13.54,
@@ -787,61 +750,7 @@
    "name": "Allstate",
    "sector": "Financials",
    "index": "SP500",
-   "last": 267.9,
-   "score": 0.0,
-   "lenses": [
-    "SHARE_SHRINK"
-   ],
-   "adopted": [],
-   "promising": [],
-   "hits": [
-    {
-     "lens": "SHARE_SHRINK",
-     "entry": "2026-11-14",
-     "high_accrual": true,
-     "verdict": "DROP"
-    }
-   ],
-   "instrument": "shares, or a smaller position",
-   "mcap_busd": 66.29,
-   "uber_corr_120d": 0.23,
-   "chart_gate": "ok",
-   "fwd_pe": 9.38,
-   "trail_pe": 6.08,
-   "analysts": 22.0,
-   "mean_target": 277.59,
-   "eps_next_fy": 28.64,
-   "rev30_pct": 1.0,
-   "rev90_pct": 3.7,
-   "next_earnings": "2027-02-03",
-   "option": {
-    "expiry": "2028-01-21",
-    "strike": 240.0,
-    "bid": 41.7,
-    "ask": 44.5,
-    "open_interest": 44,
-    "volume": 3,
-    "days_to_expiry": 410,
-    "quote": "ok",
-    "mid": 43.1,
-    "spread_pct": 6.5,
-    "iv": 0.2654,
-    "iv_source": "chain",
-    "delta": 0.755,
-    "cost_usd": 4450.0,
-    "breakeven": 284.5,
-    "breakeven_pct_above_last": 6.2,
-    "liquidity": "thin"
-   },
-   "fits_slot": false,
-   "reason": "chosen call costs $4,450 per contract, above the $2,700 stretch limit"
-  },
-  {
-   "ticker": "AFL",
-   "name": "Aflac",
-   "sector": "Financials",
-   "index": "SP500",
-   "last": 124.88,
+   "last": 266.73,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -857,16 +766,16 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 61.77,
-   "uber_corr_120d": 0.12,
+   "mcap_busd": 66.0,
+   "uber_corr_120d": 0.22,
    "chart_gate": "ok",
-   "fwd_pe": 16.08,
-   "trail_pe": 18.23,
-   "analysts": 15.0,
-   "mean_target": 120.47,
-   "eps_next_fy": 7.76,
+   "fwd_pe": 9.34,
+   "trail_pe": 6.05,
+   "analysts": 22.0,
+   "mean_target": 279.59,
+   "eps_next_fy": 28.64,
    "rev30_pct": 1.0,
-   "rev90_pct": 3.0,
+   "rev90_pct": 3.7,
    "next_earnings": "2027-02-03",
    "option": {
     "liquidity": "none"
@@ -874,11 +783,45 @@
    "fits_slot": null
   },
   {
+   "ticker": "AFL",
+   "name": "Aflac",
+   "sector": "Financials",
+   "index": "SP500",
+   "last": 125.01,
+   "score": 0.0,
+   "lenses": [
+    "SHARE_SHRINK"
+   ],
+   "adopted": [],
+   "promising": [],
+   "hits": [
+    {
+     "lens": "SHARE_SHRINK",
+     "entry": "2026-11-14",
+     "high_accrual": true,
+     "verdict": "DROP"
+    }
+   ],
+   "instrument": "deep ITM call",
+   "mcap_busd": 61.83,
+   "uber_corr_120d": 0.11,
+   "chart_gate": "ok",
+   "fwd_pe": 16.1,
+   "trail_pe": 18.22,
+   "analysts": 15.0,
+   "mean_target": 121.27,
+   "eps_next_fy": 7.76,
+   "rev30_pct": 1.0,
+   "rev90_pct": 3.0,
+   "next_earnings": "2027-02-03",
+   "fits_slot": null
+  },
+  {
    "ticker": "URI",
    "name": "United Rentals",
    "sector": "Industrials",
    "index": "SP500",
-   "last": 1135.06,
+   "last": 1127.06,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -893,11 +836,11 @@
      "verdict": "DROP"
     }
    ],
-   "instrument": "shares, or a smaller position",
-   "mcap_busd": 70.28,
-   "uber_corr_120d": 0.03,
+   "instrument": "deep ITM call",
+   "mcap_busd": 69.78,
+   "uber_corr_120d": 0.02,
    "chart_gate": "ok",
-   "fwd_pe": 18.29,
+   "fwd_pe": 18.16,
    "trail_pe": 24.98,
    "analysts": 21.0,
    "mean_target": 1298.05,
@@ -905,53 +848,14 @@
    "rev30_pct": 0.9,
    "rev90_pct": 7.8,
    "next_earnings": "2027-01-27",
-   "option": {
-    "expiry": "2027-12-17",
-    "strike": 800.0,
-    "bid": 408.0,
-    "ask": 428.0,
-    "open_interest": 6,
-    "volume": 0,
-    "days_to_expiry": 375,
-    "quote": "ok",
-    "mid": 418.0,
-    "spread_pct": 4.8,
-    "iv": 0.5468,
-    "iv_source": "chain",
-    "delta": 0.837,
-    "cost_usd": 42800.0,
-    "breakeven": 1228.0,
-    "breakeven_pct_above_last": 8.2,
-    "liquidity": "thin"
-   },
-   "option_alt": {
-    "expiry": "2027-12-17",
-    "strike": 1140.0,
-    "bid": 207.8,
-    "ask": 224.0,
-    "open_interest": 70,
-    "volume": 0,
-    "days_to_expiry": 375,
-    "quote": "ok",
-    "mid": 215.9,
-    "spread_pct": 7.5,
-    "iv": 0.4974,
-    "iv_source": "chain",
-    "delta": 0.627,
-    "cost_usd": 22400.0,
-    "breakeven": 1364.0,
-    "breakeven_pct_above_last": 20.2,
-    "liquidity": "thin"
-   },
-   "fits_slot": false,
-   "reason": "chosen call costs $42,800 per contract, above the $2,700 stretch limit"
+   "fits_slot": null
   },
   {
    "ticker": "TOST",
    "name": "Toast, Inc.",
    "sector": "Financials",
    "index": "SP400",
-   "last": 34.74,
+   "last": 34.75,
    "score": 0.0,
    "lenses": [
     "EARNINGS_DRIFT"
@@ -967,11 +871,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 20.18,
-   "uber_corr_120d": 0.52,
+   "mcap_busd": 20.19,
+   "uber_corr_120d": 0.51,
    "chart_gate": "ok",
-   "fwd_pe": 19.58,
-   "trail_pe": 38.18,
+   "fwd_pe": 19.62,
+   "trail_pe": 38.19,
    "analysts": 29.0,
    "mean_target": 38.86,
    "eps_next_fy": 1.77,
@@ -985,7 +889,7 @@
    "name": "T-Mobile US",
    "sector": "Communication Services",
    "index": "SP500",
-   "last": 168.87,
+   "last": 165.34,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1001,11 +905,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 178.88,
+   "mcap_busd": 175.14,
    "uber_corr_120d": 0.18,
    "chart_gate": "ok",
-   "fwd_pe": 11.85,
-   "trail_pe": 16.28,
+   "fwd_pe": 11.5,
+   "trail_pe": 15.94,
    "analysts": 25.0,
    "mean_target": 222.0,
    "eps_next_fy": 14.07,
@@ -1019,7 +923,7 @@
    "name": "Roper Technologies",
    "sector": "Information Technology",
    "index": "SP500",
-   "last": 489.66,
+   "last": 486.53,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1035,11 +939,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 48.49,
-   "uber_corr_120d": 0.33,
+   "mcap_busd": 48.18,
+   "uber_corr_120d": 0.32,
    "chart_gate": "ok",
-   "fwd_pe": 19.93,
-   "trail_pe": 19.38,
+   "fwd_pe": 19.8,
+   "trail_pe": 19.25,
    "analysts": 14.0,
    "mean_target": 469.18,
    "eps_next_fy": 24.57,
@@ -1053,7 +957,7 @@
    "name": "Adobe Inc.",
    "sector": "Information Technology",
    "index": "SP500",
-   "last": 214.91,
+   "last": 220.58,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1069,10 +973,10 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 83.64,
-   "uber_corr_120d": 0.38,
-   "chart_gate": "falling hard: below the 50-day and 200-day",
-   "fwd_pe": 7.79,
+   "mcap_busd": 85.85,
+   "uber_corr_120d": 0.36,
+   "chart_gate": "ok",
+   "fwd_pe": 7.99,
    "trail_pe": 12.0,
    "analysts": 33.0,
    "mean_target": 262.52,
@@ -1087,7 +991,7 @@
    "name": "Airbnb",
    "sector": "Consumer Discretionary",
    "index": "SP500",
-   "last": 184.18,
+   "last": 185.76,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1103,13 +1007,13 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 109.91,
+   "mcap_busd": 110.85,
    "uber_corr_120d": 0.55,
    "chart_gate": "ok",
-   "fwd_pe": 29.05,
-   "trail_pe": 34.56,
+   "fwd_pe": 29.3,
+   "trail_pe": 34.53,
    "analysts": 40.0,
-   "mean_target": 207.13,
+   "mean_target": 206.93,
    "eps_next_fy": 6.38,
    "rev30_pct": 0.5,
    "rev90_pct": 3.0,
@@ -1121,7 +1025,7 @@
    "name": "JPMorgan Chase",
    "sector": "Financials",
    "index": "SP500",
-   "last": 314.78,
+   "last": 311.53,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1137,13 +1041,13 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 835.93,
-   "uber_corr_120d": 0.14,
+   "mcap_busd": 827.3,
+   "uber_corr_120d": 0.15,
    "chart_gate": "ok",
-   "fwd_pe": 12.26,
-   "trail_pe": 13.2,
+   "fwd_pe": 12.14,
+   "trail_pe": 13.21,
    "analysts": 24.0,
-   "mean_target": 373.12,
+   "mean_target": 372.92,
    "eps_next_fy": 25.67,
    "rev30_pct": 0.4,
    "rev90_pct": 2.9,
@@ -1155,7 +1059,7 @@
    "name": "MetLife",
    "sector": "Financials",
    "index": "SP500",
-   "last": 98.98,
+   "last": 99.56,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1171,11 +1075,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 62.2,
-   "uber_corr_120d": 0.31,
+   "mcap_busd": 62.57,
+   "uber_corr_120d": 0.29,
    "chart_gate": "ok",
-   "fwd_pe": 8.85,
-   "trail_pe": 12.94,
+   "fwd_pe": 8.9,
+   "trail_pe": 12.85,
    "analysts": 17.0,
    "mean_target": 111.71,
    "eps_next_fy": 11.21,
@@ -1185,11 +1089,45 @@
    "fits_slot": null
   },
   {
+   "ticker": "ANET",
+   "name": "Arista Networks",
+   "sector": "Information Technology",
+   "index": "SP500",
+   "last": 193.62,
+   "score": 0.0,
+   "lenses": [
+    "EARNINGS_DRIFT"
+   ],
+   "adopted": [],
+   "promising": [],
+   "hits": [
+    {
+     "lens": "EARNINGS_DRIFT",
+     "entry": "2026-11-05",
+     "high_accrual": false,
+     "verdict": "DROP"
+    }
+   ],
+   "instrument": "deep ITM call",
+   "mcap_busd": 244.62,
+   "uber_corr_120d": -0.14,
+   "chart_gate": "ok",
+   "fwd_pe": 32.07,
+   "trail_pe": 51.91,
+   "analysts": 29.0,
+   "mean_target": 249.3,
+   "eps_next_fy": 6.04,
+   "rev30_pct": 0.3,
+   "rev90_pct": 17.0,
+   "next_earnings": "2027-02-09",
+   "fits_slot": null
+  },
+  {
    "ticker": "REGN",
    "name": "Regeneron Pharmaceuticals",
    "sector": "Health Care",
    "index": "SP500",
-   "last": 1035.23,
+   "last": 1060.48,
    "score": 0.0,
    "lenses": [
     "EARNINGS_DRIFT"
@@ -1205,11 +1143,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 107.09,
-   "uber_corr_120d": 0.26,
-   "chart_gate": "ok",
-   "fwd_pe": 14.34,
-   "trail_pe": 22.88,
+   "mcap_busd": 109.7,
+   "uber_corr_120d": 0.25,
+   "chart_gate": "spike: 20%+ over the 50-day",
+   "fwd_pe": 14.69,
+   "trail_pe": 23.44,
    "analysts": 28.0,
    "mean_target": 1000.69,
    "eps_next_fy": 62.25,
@@ -1223,7 +1161,7 @@
    "name": "Mastercard",
    "sector": "Financials",
    "index": "SP500",
-   "last": 674.55,
+   "last": 677.43,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1239,11 +1177,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 587.65,
-   "uber_corr_120d": 0.43,
+   "mcap_busd": 590.16,
+   "uber_corr_120d": 0.41,
    "chart_gate": "ok",
-   "fwd_pe": 29.12,
-   "trail_pe": 35.3,
+   "fwd_pe": 29.21,
+   "trail_pe": 35.58,
    "analysts": 40.0,
    "mean_target": 731.58,
    "eps_next_fy": 23.2,
@@ -1257,7 +1195,7 @@
    "name": "AT&T",
    "sector": "Communication Services",
    "index": "SP500",
-   "last": 22.98,
+   "last": 22.89,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1273,11 +1211,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 154.8,
-   "uber_corr_120d": 0.23,
+   "mcap_busd": 154.2,
+   "uber_corr_120d": 0.22,
    "chart_gate": "ok",
-   "fwd_pe": 8.85,
-   "trail_pe": 12.29,
+   "fwd_pe": 8.81,
+   "trail_pe": 12.31,
    "analysts": 23.0,
    "mean_target": 27.43,
    "eps_next_fy": 2.6,
@@ -1291,7 +1229,7 @@
    "name": "Capital One",
    "sector": "Financials",
    "index": "SP500",
-   "last": 177.74,
+   "last": 176.17,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1307,16 +1245,16 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 106.92,
+   "mcap_busd": 105.97,
    "uber_corr_120d": 0.23,
-   "chart_gate": "ok",
-   "fwd_pe": 7.44,
-   "trail_pe": 11.1,
+   "chart_gate": "falling hard: below the 50-day and 200-day",
+   "fwd_pe": 7.38,
+   "trail_pe": 10.79,
    "analysts": 22.0,
-   "mean_target": 251.93,
+   "mean_target": 251.2,
    "eps_next_fy": 23.88,
    "rev30_pct": 0.1,
-   "rev90_pct": -0.6,
+   "rev90_pct": -0.7,
    "next_earnings": "2027-01-19",
    "fits_slot": null
   },
@@ -1325,7 +1263,7 @@
    "name": "Travelers Companies (The)",
    "sector": "Financials",
    "index": "SP500",
-   "last": 408.73,
+   "last": 408.5,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1341,11 +1279,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 83.77,
+   "mcap_busd": 83.72,
    "uber_corr_120d": 0.14,
    "chart_gate": "ok",
    "fwd_pe": 13.13,
-   "trail_pe": 10.75,
+   "trail_pe": 10.74,
    "analysts": 24.0,
    "mean_target": 376.62,
    "eps_next_fy": 31.13,
@@ -1359,7 +1297,7 @@
    "name": "PayPal",
    "sector": "Financials",
    "index": "SP500",
-   "last": 57.84,
+   "last": 57.11,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1375,11 +1313,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 48.05,
-   "uber_corr_120d": 0.38,
+   "mcap_busd": 47.44,
+   "uber_corr_120d": 0.37,
    "chart_gate": "ok",
-   "fwd_pe": 9.8,
-   "trail_pe": 11.04,
+   "fwd_pe": 9.67,
+   "trail_pe": 10.9,
    "analysts": 35.0,
    "mean_target": 57.08,
    "eps_next_fy": 5.9,
@@ -1393,7 +1331,7 @@
    "name": "Netflix",
    "sector": "Communication Services",
    "index": "SP500",
-   "last": 58.98,
+   "last": 59.46,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1408,91 +1346,18 @@
      "verdict": "DROP"
     }
    ],
-   "instrument": "shares, or a smaller position",
-   "mcap_busd": 242.19,
-   "uber_corr_120d": 0.49,
+   "instrument": "deep ITM call",
+   "mcap_busd": 244.16,
+   "uber_corr_120d": 0.48,
    "chart_gate": "falling hard: below the 50-day and 200-day",
-   "fwd_pe": 15.66,
-   "trail_pe": 17.05,
-   "analysts": 43.0,
-   "mean_target": 84.55,
+   "fwd_pe": 15.79,
+   "trail_pe": 17.04,
+   "analysts": 44.0,
+   "mean_target": 84.1,
    "eps_next_fy": 3.76,
    "rev30_pct": -0.1,
    "rev90_pct": -1.4,
    "next_earnings": "2027-01-19",
-   "option": {
-    "expiry": "2027-06-17",
-    "strike": 2110.0,
-    "bid": 36.85,
-    "ask": 42.2,
-    "open_interest": 1,
-    "volume": 1,
-    "days_to_expiry": 192,
-    "quote": "ok",
-    "mid": 39.53,
-    "spread_pct": 13.5,
-    "iv": 4.8307,
-    "iv_source": "solved from mid",
-    "delta": 0.769,
-    "cost_usd": 4220.0,
-    "breakeven": 2152.2,
-    "breakeven_pct_above_last": 3549.0,
-    "liquidity": "thin"
-   },
-   "option_alt": {
-    "expiry": "2028-01-21",
-    "strike": 29.0,
-    "bid": 36.15,
-    "ask": 37.95,
-    "open_interest": 134,
-    "volume": 208,
-    "days_to_expiry": 410,
-    "quote": "ok",
-    "mid": 37.05,
-    "spread_pct": 4.9,
-    "iv": 1.0796,
-    "iv_source": "chain",
-    "delta": 0.891,
-    "cost_usd": 3795.0,
-    "breakeven": 66.95,
-    "breakeven_pct_above_last": 13.5,
-    "liquidity": "ok"
-   },
-   "fits_slot": false,
-   "reason": "chosen call costs $4,220 per contract, above the $2,700 stretch limit"
-  },
-  {
-   "ticker": "SCHW",
-   "name": "Charles Schwab Corporation",
-   "sector": "Financials",
-   "index": "SP500",
-   "last": 91.2,
-   "score": 0.0,
-   "lenses": [
-    "SHARE_SHRINK"
-   ],
-   "adopted": [],
-   "promising": [],
-   "hits": [
-    {
-     "lens": "SHARE_SHRINK",
-     "entry": "2026-11-14",
-     "high_accrual": false,
-     "verdict": "DROP"
-    }
-   ],
-   "instrument": "deep ITM call",
-   "mcap_busd": 157.41,
-   "uber_corr_120d": 0.19,
-   "chart_gate": "ok",
-   "fwd_pe": 11.7,
-   "trail_pe": 15.59,
-   "analysts": 22.0,
-   "mean_target": 116.55,
-   "eps_next_fy": 7.8,
-   "rev30_pct": -0.1,
-   "rev90_pct": -0.1,
-   "next_earnings": "2027-01-21",
    "fits_slot": null
   },
   {
@@ -1500,7 +1365,7 @@
    "name": "Accenture",
    "sector": "Information Technology",
    "index": "SP500",
-   "last": 247.95,
+   "last": 251.95,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1516,11 +1381,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 146.47,
-   "uber_corr_120d": 0.28,
+   "mcap_busd": 148.84,
+   "uber_corr_120d": 0.26,
    "chart_gate": "ok",
-   "fwd_pe": 15.61,
-   "trail_pe": 18.29,
+   "fwd_pe": 15.88,
+   "trail_pe": 18.58,
    "analysts": 25.0,
    "mean_target": 243.76,
    "eps_next_fy": 15.87,
@@ -1534,7 +1399,7 @@
    "name": "HCA Healthcare",
    "sector": "Health Care",
    "index": "SP500",
-   "last": 475.12,
+   "last": 466.82,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1550,10 +1415,10 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 99.25,
-   "uber_corr_120d": 0.24,
+   "mcap_busd": 97.52,
+   "uber_corr_120d": 0.23,
    "chart_gate": "ok",
-   "fwd_pe": 15.21,
+   "fwd_pe": 14.94,
    "trail_pe": 15.76,
    "analysts": 22.0,
    "mean_target": 487.5,
@@ -1568,7 +1433,7 @@
    "name": "Comcast",
    "sector": "Communication Services",
    "index": "SP500",
-   "last": 25.16,
+   "last": 27.31,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1584,13 +1449,13 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 89.34,
-   "uber_corr_120d": 0.42,
+   "mcap_busd": 96.98,
+   "uber_corr_120d": 0.34,
    "chart_gate": "ok",
-   "fwd_pe": 7.15,
+   "fwd_pe": 7.76,
    "trail_pe": 7.96,
-   "analysts": 22.0,
-   "mean_target": 28.07,
+   "analysts": 23.0,
+   "mean_target": 28.33,
    "eps_next_fy": 3.52,
    "rev30_pct": -0.1,
    "rev90_pct": -2.8,
@@ -1602,7 +1467,7 @@
    "name": "American International Group",
    "sector": "Financials",
    "index": "SP500",
-   "last": 79.05,
+   "last": 79.28,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1618,25 +1483,63 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 40.98,
+   "mcap_busd": 41.1,
    "uber_corr_120d": 0.22,
    "chart_gate": "ok",
-   "fwd_pe": 9.03,
-   "trail_pe": 12.9,
+   "fwd_pe": 9.06,
+   "trail_pe": 12.93,
    "analysts": 20.0,
    "mean_target": 88.95,
    "eps_next_fy": 8.75,
    "rev30_pct": -0.1,
    "rev90_pct": -0.3,
    "next_earnings": "2027-02-10",
-   "fits_slot": null
+   "option": {
+    "expiry": "2027-06-17",
+    "strike": 65.0,
+    "bid": 16.4,
+    "ask": 20.0,
+    "open_interest": 1,
+    "volume": 1,
+    "days_to_expiry": 191,
+    "quote": "ok",
+    "mid": 18.2,
+    "spread_pct": 19.8,
+    "iv": 0.5565,
+    "iv_source": "chain",
+    "delta": 0.772,
+    "cost_usd": 2000.0,
+    "breakeven": 85.0,
+    "breakeven_pct_above_last": 7.2,
+    "liquidity": "thin"
+   },
+   "option_alt": {
+    "expiry": "2028-01-21",
+    "strike": 65.0,
+    "bid": 19.1,
+    "ask": 23.0,
+    "open_interest": 7,
+    "volume": 2,
+    "days_to_expiry": 409,
+    "quote": "ok",
+    "mid": 21.05,
+    "spread_pct": 18.5,
+    "iv": 0.4919,
+    "iv_source": "chain",
+    "delta": 0.767,
+    "cost_usd": 2300.0,
+    "breakeven": 88.0,
+    "breakeven_pct_above_last": 11.0,
+    "liquidity": "thin"
+   },
+   "fits_slot": true
   },
   {
-   "ticker": "MCO",
-   "name": "Moody's Corporation",
+   "ticker": "SCHW",
+   "name": "Charles Schwab Corporation",
    "sector": "Financials",
    "index": "SP500",
-   "last": 496.95,
+   "last": 94.17,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1652,16 +1555,50 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 85.69,
-   "uber_corr_120d": 0.49,
+   "mcap_busd": 162.54,
+   "uber_corr_120d": 0.18,
    "chart_gate": "ok",
-   "fwd_pe": 26.72,
-   "trail_pe": 30.32,
+   "fwd_pe": 12.09,
+   "trail_pe": 15.59,
+   "analysts": 22.0,
+   "mean_target": 116.41,
+   "eps_next_fy": 7.79,
+   "rev30_pct": -0.2,
+   "rev90_pct": -0.2,
+   "next_earnings": "2027-01-21",
+   "fits_slot": null
+  },
+  {
+   "ticker": "MCO",
+   "name": "Moody's Corporation",
+   "sector": "Financials",
+   "index": "SP500",
+   "last": 503.53,
+   "score": 0.0,
+   "lenses": [
+    "SHARE_SHRINK"
+   ],
+   "adopted": [],
+   "promising": [],
+   "hits": [
+    {
+     "lens": "SHARE_SHRINK",
+     "entry": "2026-11-14",
+     "high_accrual": false,
+     "verdict": "DROP"
+    }
+   ],
+   "instrument": "deep ITM call",
+   "mcap_busd": 86.82,
+   "uber_corr_120d": 0.47,
+   "chart_gate": "ok",
+   "fwd_pe": 27.11,
+   "trail_pe": 30.31,
    "analysts": 22.0,
    "mean_target": 557.14,
-   "eps_next_fy": 18.61,
+   "eps_next_fy": 18.59,
    "rev30_pct": -0.2,
-   "rev90_pct": -1.4,
+   "rev90_pct": -1.6,
    "next_earnings": "2027-02-17",
    "fits_slot": null
   },
@@ -1670,7 +1607,7 @@
    "name": "Hilton Worldwide",
    "sector": "Consumer Discretionary",
    "index": "SP500",
-   "last": 370.13,
+   "last": 375.16,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1686,11 +1623,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 82.36,
-   "uber_corr_120d": 0.07,
+   "mcap_busd": 83.47,
+   "uber_corr_120d": 0.06,
    "chart_gate": "ok",
-   "fwd_pe": 35.42,
-   "trail_pe": 49.95,
+   "fwd_pe": 35.9,
+   "trail_pe": 50.63,
    "analysts": 27.0,
    "mean_target": 375.52,
    "eps_next_fy": 10.45,
@@ -1704,7 +1641,7 @@
    "name": "General Motors",
    "sector": "Consumer Discretionary",
    "index": "SP500",
-   "last": 84.35,
+   "last": 83.71,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1720,11 +1657,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 71.15,
-   "uber_corr_120d": 0.31,
+   "mcap_busd": 70.61,
+   "uber_corr_120d": 0.3,
    "chart_gate": "ok",
-   "fwd_pe": 5.73,
-   "trail_pe": 18.46,
+   "fwd_pe": 5.69,
+   "trail_pe": 18.4,
    "analysts": 24.0,
    "mean_target": 102.08,
    "eps_next_fy": 14.78,
@@ -1738,7 +1675,7 @@
    "name": "Chipotle Mexican Grill",
    "sector": "Consumer Discretionary",
    "index": "SP500",
-   "last": 38.46,
+   "last": 38.15,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1754,11 +1691,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 48.65,
-   "uber_corr_120d": 0.21,
+   "mcap_busd": 48.26,
+   "uber_corr_120d": 0.2,
    "chart_gate": "ok",
-   "fwd_pe": 29.06,
-   "trail_pe": 35.28,
+   "fwd_pe": 28.83,
+   "trail_pe": 35.99,
    "analysts": 31.0,
    "mean_target": 40.9,
    "eps_next_fy": 1.32,
@@ -1772,7 +1709,7 @@
    "name": "State Street Corporation",
    "sector": "Financials",
    "index": "SP500",
-   "last": 160.74,
+   "last": 162.95,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1788,17 +1725,51 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 43.73,
-   "uber_corr_120d": 0.06,
+   "mcap_busd": 44.34,
+   "uber_corr_120d": 0.05,
    "chart_gate": "ok",
-   "fwd_pe": 10.35,
-   "trail_pe": 13.13,
+   "fwd_pe": 10.49,
+   "trail_pe": 13.31,
    "analysts": 15.0,
-   "mean_target": 193.17,
+   "mean_target": 191.9,
    "eps_next_fy": 15.5,
    "rev30_pct": -0.2,
-   "rev90_pct": 1.3,
+   "rev90_pct": 1.2,
    "next_earnings": "2027-01-15",
+   "fits_slot": null
+  },
+  {
+   "ticker": "AMP",
+   "name": "Ameriprise Financial",
+   "sector": "Financials",
+   "index": "SP500",
+   "last": 494.81,
+   "score": 0.0,
+   "lenses": [
+    "SHARE_SHRINK"
+   ],
+   "adopted": [],
+   "promising": [],
+   "hits": [
+    {
+     "lens": "SHARE_SHRINK",
+     "entry": "2026-11-14",
+     "high_accrual": false,
+     "verdict": "DROP"
+    }
+   ],
+   "instrument": "deep ITM call",
+   "mcap_busd": 42.96,
+   "uber_corr_120d": 0.26,
+   "chart_gate": "ok",
+   "fwd_pe": 9.6,
+   "trail_pe": 11.14,
+   "analysts": 11.0,
+   "mean_target": 542.73,
+   "eps_next_fy": 51.47,
+   "rev30_pct": -0.2,
+   "rev90_pct": -0.4,
+   "next_earnings": "2027-01-28",
    "fits_slot": null
   },
   {
@@ -1806,7 +1777,7 @@
    "name": "S&P Global",
    "sector": "Financials",
    "index": "SP500",
-   "last": 475.33,
+   "last": 478.61,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1822,14 +1793,14 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 137.8,
-   "uber_corr_120d": 0.37,
+   "mcap_busd": 138.75,
+   "uber_corr_120d": 0.35,
    "chart_gate": "ok",
-   "fwd_pe": 23.56,
-   "trail_pe": 28.39,
+   "fwd_pe": 23.72,
+   "trail_pe": 28.59,
    "analysts": 21.0,
-   "mean_target": 530.67,
-   "eps_next_fy": 20.12,
+   "mean_target": 533.14,
+   "eps_next_fy": 20.11,
    "rev30_pct": -0.3,
    "rev90_pct": -0.5,
    "next_earnings": "2027-02-09",
@@ -1840,7 +1811,7 @@
    "name": "BNY Mellon",
    "sector": "Financials",
    "index": "SP500",
-   "last": 143.59,
+   "last": 147.08,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1856,85 +1827,17 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 96.62,
-   "uber_corr_120d": 0.07,
+   "mcap_busd": 98.97,
+   "uber_corr_120d": 0.06,
    "chart_gate": "ok",
-   "fwd_pe": 13.8,
-   "trail_pe": 15.9,
+   "fwd_pe": 14.09,
+   "trail_pe": 16.29,
    "analysts": 15.0,
-   "mean_target": 164.23,
+   "mean_target": 164.1,
    "eps_next_fy": 10.41,
    "rev30_pct": -0.3,
-   "rev90_pct": 1.6,
+   "rev90_pct": 1.5,
    "next_earnings": "2027-01-15",
-   "fits_slot": null
-  },
-  {
-   "ticker": "DKS",
-   "name": "Dick's Sporting Goods",
-   "sector": "Consumer Discretionary",
-   "index": "SP400",
-   "last": 138.81,
-   "score": 0.0,
-   "lenses": [
-    "EARNINGS_DRIFT"
-   ],
-   "adopted": [],
-   "promising": [],
-   "hits": [
-    {
-     "lens": "EARNINGS_DRIFT",
-     "entry": "2026-11-27",
-     "high_accrual": false,
-     "verdict": "DROP"
-    }
-   ],
-   "instrument": "deep ITM call",
-   "mcap_busd": 11.56,
-   "uber_corr_120d": 0.26,
-   "chart_gate": "falling hard: below the 50-day and 200-day",
-   "fwd_pe": 10.53,
-   "trail_pe": 13.88,
-   "analysts": 24.0,
-   "mean_target": 167.78,
-   "eps_next_fy": 12.84,
-   "rev30_pct": -0.4,
-   "rev90_pct": -5.7,
-   "next_earnings": "2027-03-09",
-   "fits_slot": null
-  },
-  {
-   "ticker": "TEX",
-   "name": "Terex",
-   "sector": "Industrials",
-   "index": "SP400",
-   "last": 58.9,
-   "score": 0.0,
-   "lenses": [
-    "EARNINGS_DRIFT"
-   ],
-   "adopted": [],
-   "promising": [],
-   "hits": [
-    {
-     "lens": "EARNINGS_DRIFT",
-     "entry": "2026-10-30",
-     "high_accrual": false,
-     "verdict": "DROP"
-    }
-   ],
-   "instrument": "deep ITM call",
-   "mcap_busd": 6.62,
-   "uber_corr_120d": 0.08,
-   "chart_gate": "ok",
-   "fwd_pe": 10.1,
-   "trail_pe": 27.27,
-   "analysts": 12.0,
-   "mean_target": 74.0,
-   "eps_next_fy": 5.83,
-   "rev30_pct": -0.5,
-   "rev90_pct": -2.2,
-   "next_earnings": "2027-02-10",
    "fits_slot": null
   },
   {
@@ -1942,7 +1845,7 @@
    "name": "DoorDash",
    "sector": "Consumer Discretionary",
    "index": "SP500",
-   "last": 180.59,
+   "last": 174.04,
    "score": 0.0,
    "lenses": [
     "EARNINGS_DRIFT"
@@ -1958,17 +1861,85 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 78.73,
+   "mcap_busd": 75.88,
    "uber_corr_120d": 0.56,
    "chart_gate": "ok",
-   "fwd_pe": 23.68,
-   "trail_pe": 74.93,
-   "analysts": 38.0,
-   "mean_target": 250.39,
-   "eps_next_fy": 4.56,
-   "rev30_pct": -0.6,
-   "rev90_pct": 2.1,
+   "fwd_pe": 22.82,
+   "trail_pe": 75.02,
+   "analysts": 39.0,
+   "mean_target": 248.71,
+   "eps_next_fy": 4.57,
+   "rev30_pct": -0.4,
+   "rev90_pct": 2.3,
    "next_earnings": "2027-02-17",
+   "fits_slot": null
+  },
+  {
+   "ticker": "DKS",
+   "name": "Dick's Sporting Goods",
+   "sector": "Consumer Discretionary",
+   "index": "SP400",
+   "last": 141.48,
+   "score": 0.0,
+   "lenses": [
+    "EARNINGS_DRIFT"
+   ],
+   "adopted": [],
+   "promising": [],
+   "hits": [
+    {
+     "lens": "EARNINGS_DRIFT",
+     "entry": "2026-11-27",
+     "high_accrual": false,
+     "verdict": "DROP"
+    }
+   ],
+   "instrument": "deep ITM call",
+   "mcap_busd": 11.78,
+   "uber_corr_120d": 0.26,
+   "chart_gate": "falling hard: below the 50-day and 200-day",
+   "fwd_pe": 10.75,
+   "trail_pe": 13.51,
+   "analysts": 25.0,
+   "mean_target": 167.07,
+   "eps_next_fy": 12.84,
+   "rev30_pct": -0.4,
+   "rev90_pct": -5.7,
+   "next_earnings": "2027-03-09",
+   "fits_slot": null
+  },
+  {
+   "ticker": "TEX",
+   "name": "Terex",
+   "sector": "Industrials",
+   "index": "SP400",
+   "last": 59.34,
+   "score": 0.0,
+   "lenses": [
+    "EARNINGS_DRIFT"
+   ],
+   "adopted": [],
+   "promising": [],
+   "hits": [
+    {
+     "lens": "EARNINGS_DRIFT",
+     "entry": "2026-10-30",
+     "high_accrual": false,
+     "verdict": "DROP"
+    }
+   ],
+   "instrument": "deep ITM call",
+   "mcap_busd": 6.67,
+   "uber_corr_120d": 0.08,
+   "chart_gate": "ok",
+   "fwd_pe": 10.17,
+   "trail_pe": 27.47,
+   "analysts": 12.0,
+   "mean_target": 74.0,
+   "eps_next_fy": 5.83,
+   "rev30_pct": -0.5,
+   "rev90_pct": -2.2,
+   "next_earnings": "2027-02-10",
    "fits_slot": null
   },
   {
@@ -1976,7 +1947,7 @@
    "name": "Intuit",
    "sector": "Information Technology",
    "index": "SP500",
-   "last": 273.77,
+   "last": 283.0,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -1992,11 +1963,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 72.13,
-   "uber_corr_120d": 0.4,
+   "mcap_busd": 74.56,
+   "uber_corr_120d": 0.38,
    "chart_gate": "falling hard: below the 50-day and 200-day",
-   "fwd_pe": 10.57,
-   "trail_pe": 15.58,
+   "fwd_pe": 10.95,
+   "trail_pe": 16.11,
    "analysts": 32.0,
    "mean_target": 356.21,
    "eps_next_fy": 25.9,
@@ -2010,7 +1981,7 @@
    "name": "Diamondback Energy",
    "sector": "Energy",
    "index": "SP500",
-   "last": 180.17,
+   "last": 181.09,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -2026,11 +1997,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 50.3,
-   "uber_corr_120d": -0.12,
+   "mcap_busd": 50.55,
+   "uber_corr_120d": -0.13,
    "chart_gate": "ok",
-   "fwd_pe": 8.48,
-   "trail_pe": 24.25,
+   "fwd_pe": 8.53,
+   "trail_pe": 24.24,
    "analysts": 29.0,
    "mean_target": 237.41,
    "eps_next_fy": 21.22,
@@ -2044,7 +2015,7 @@
    "name": "Newmont",
    "sector": "Materials",
    "index": "SP500",
-   "last": 112.52,
+   "last": 111.36,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -2060,11 +2031,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 116.93,
+   "mcap_busd": 115.72,
    "uber_corr_120d": 0.29,
    "chart_gate": "ok",
-   "fwd_pe": 11.32,
-   "trail_pe": 13.05,
+   "fwd_pe": 11.44,
+   "trail_pe": 12.92,
    "analysts": 15.0,
    "mean_target": 132.52,
    "eps_next_fy": 9.73,
@@ -2074,45 +2045,11 @@
    "fits_slot": null
   },
   {
-   "ticker": "MPC",
-   "name": "Marathon Petroleum",
-   "sector": "Energy",
-   "index": "SP500",
-   "last": 370.3,
-   "score": 0.0,
-   "lenses": [
-    "SHARE_SHRINK"
-   ],
-   "adopted": [],
-   "promising": [],
-   "hits": [
-    {
-     "lens": "SHARE_SHRINK",
-     "entry": "2026-11-14",
-     "high_accrual": false,
-     "verdict": "DROP"
-    }
-   ],
-   "instrument": "deep ITM call",
-   "mcap_busd": 100.83,
-   "uber_corr_120d": -0.05,
-   "chart_gate": "ok",
-   "fwd_pe": 6.46,
-   "trail_pe": 7.34,
-   "analysts": 17.0,
-   "mean_target": 439.35,
-   "eps_next_fy": 57.31,
-   "rev30_pct": -6.7,
-   "rev90_pct": 64.5,
-   "next_earnings": "2027-02-02",
-   "fits_slot": null
-  },
-  {
    "ticker": "VLO",
    "name": "Valero Energy",
    "sector": "Energy",
    "index": "SP500",
-   "last": 350.93,
+   "last": 346.19,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -2128,17 +2065,51 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 97.87,
+   "mcap_busd": 96.55,
    "uber_corr_120d": -0.09,
    "chart_gate": "ok",
-   "fwd_pe": 6.85,
-   "trail_pe": 7.98,
+   "fwd_pe": 6.76,
+   "trail_pe": 7.87,
    "analysts": 19.0,
    "mean_target": 406.53,
    "eps_next_fy": 49.6,
    "rev30_pct": -7.3,
    "rev90_pct": 61.4,
    "next_earnings": "2027-01-28",
+   "fits_slot": null
+  },
+  {
+   "ticker": "MPC",
+   "name": "Marathon Petroleum",
+   "sector": "Energy",
+   "index": "SP500",
+   "last": 362.08,
+   "score": 0.0,
+   "lenses": [
+    "SHARE_SHRINK"
+   ],
+   "adopted": [],
+   "promising": [],
+   "hits": [
+    {
+     "lens": "SHARE_SHRINK",
+     "entry": "2026-11-14",
+     "high_accrual": false,
+     "verdict": "DROP"
+    }
+   ],
+   "instrument": "deep ITM call",
+   "mcap_busd": 98.59,
+   "uber_corr_120d": -0.06,
+   "chart_gate": "ok",
+   "fwd_pe": 6.38,
+   "trail_pe": 7.34,
+   "analysts": 17.0,
+   "mean_target": 439.35,
+   "eps_next_fy": 56.79,
+   "rev30_pct": -7.5,
+   "rev90_pct": 56.5,
+   "next_earnings": "2027-02-02",
    "fits_slot": null
   },
   {
@@ -2163,7 +2134,7 @@
    ],
    "instrument": "deep ITM call",
    "mcap_busd": 321.14,
-   "uber_corr_120d": 0.23,
+   "uber_corr_120d": 0.22,
    "chart_gate": "falling hard: below the 50-day and 200-day",
    "fwd_pe": 9.0,
    "trail_pe": 11.11,
@@ -2176,45 +2147,11 @@
    "fits_slot": null
   },
   {
-   "ticker": "GS",
-   "name": "Goldman Sachs",
-   "sector": "Financials",
-   "index": "SP500",
-   "last": 801.5,
-   "score": 0.0,
-   "lenses": [
-    "SHARE_SHRINK"
-   ],
-   "adopted": [],
-   "promising": [],
-   "hits": [
-    {
-     "lens": "SHARE_SHRINK",
-     "entry": "2026-11-14",
-     "high_accrual": true,
-     "verdict": "DROP"
-    }
-   ],
-   "instrument": "deep ITM call",
-   "mcap_busd": 231.18,
-   "uber_corr_120d": 0.04,
-   "chart_gate": "falling hard: below the 50-day and 200-day",
-   "fwd_pe": 10.78,
-   "trail_pe": 11.52,
-   "analysts": 21.0,
-   "mean_target": 1022.67,
-   "eps_next_fy": 74.66,
-   "rev30_pct": -0.0,
-   "rev90_pct": 1.2,
-   "next_earnings": "2027-01-19",
-   "fits_slot": null
-  },
-  {
    "ticker": "WFC",
    "name": "Wells Fargo",
    "sector": "Financials",
    "index": "SP500",
-   "last": 79.85,
+   "last": 79.4,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -2230,11 +2167,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 239.7,
-   "uber_corr_120d": 0.21,
+   "mcap_busd": 238.35,
+   "uber_corr_120d": 0.2,
    "chart_gate": "ok",
-   "fwd_pe": 9.99,
-   "trail_pe": 11.2,
+   "fwd_pe": 9.94,
+   "trail_pe": 11.14,
    "analysts": 25.0,
    "mean_target": 96.8,
    "eps_next_fy": 8.06,
@@ -2244,11 +2181,45 @@
    "fits_slot": null
   },
   {
+   "ticker": "GS",
+   "name": "Goldman Sachs",
+   "sector": "Financials",
+   "index": "SP500",
+   "last": 806.23,
+   "score": 0.0,
+   "lenses": [
+    "SHARE_SHRINK"
+   ],
+   "adopted": [],
+   "promising": [],
+   "hits": [
+    {
+     "lens": "SHARE_SHRINK",
+     "entry": "2026-11-14",
+     "high_accrual": true,
+     "verdict": "DROP"
+    }
+   ],
+   "instrument": "deep ITM call",
+   "mcap_busd": 232.54,
+   "uber_corr_120d": 0.04,
+   "chart_gate": "falling hard: below the 50-day and 200-day",
+   "fwd_pe": 10.84,
+   "trail_pe": 11.59,
+   "analysts": 21.0,
+   "mean_target": 1013.86,
+   "eps_next_fy": 74.66,
+   "rev30_pct": -0.0,
+   "rev90_pct": 1.2,
+   "next_earnings": "2027-01-19",
+   "fits_slot": null
+  },
+  {
    "ticker": "BKNG",
    "name": "Booking Holdings",
    "sector": "Consumer Discretionary",
    "index": "SP500",
-   "last": 148.69,
+   "last": 151.32,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -2264,10 +2235,10 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 110.58,
-   "uber_corr_120d": 0.57,
+   "mcap_busd": 112.54,
+   "uber_corr_120d": 0.56,
    "chart_gate": "falling hard: below the 50-day and 200-day",
-   "fwd_pe": 12.14,
+   "fwd_pe": 12.35,
    "trail_pe": 16.13,
    "analysts": 35.0,
    "mean_target": 214.49,
@@ -2282,7 +2253,7 @@
    "name": "Marsh McLennan",
    "sector": "Financials",
    "index": "SP500",
-   "last": 215.99,
+   "last": 215.69,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -2298,11 +2269,11 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 102.71,
+   "mcap_busd": 102.56,
    "uber_corr_120d": 0.47,
    "chart_gate": "ok",
-   "fwd_pe": 18.83,
-   "trail_pe": 25.84,
+   "fwd_pe": 18.81,
+   "trail_pe": 25.8,
    "analysts": 21.0,
    "mean_target": 210.48,
    "eps_next_fy": 11.47,
@@ -2316,7 +2287,7 @@
    "name": "Carrier Global",
    "sector": "Industrials",
    "index": "SP500",
-   "last": 53.84,
+   "last": 53.56,
    "score": 0.0,
    "lenses": [
     "SHARE_SHRINK"
@@ -2332,50 +2303,16 @@
     }
    ],
    "instrument": "deep ITM call",
-   "mcap_busd": 44.05,
-   "uber_corr_120d": 0.08,
+   "mcap_busd": 43.82,
+   "uber_corr_120d": 0.07,
    "chart_gate": "falling hard: below the 50-day and 200-day",
-   "fwd_pe": 16.92,
+   "fwd_pe": 16.84,
    "analysts": 23.0,
-   "mean_target": 68.61,
+   "mean_target": 68.48,
    "eps_next_fy": 3.18,
    "rev30_pct": -0.0,
-   "rev90_pct": -3.8,
+   "rev90_pct": -3.9,
    "next_earnings": "2027-02-04",
-   "fits_slot": null
-  },
-  {
-   "ticker": "AMP",
-   "name": "Ameriprise Financial",
-   "sector": "Financials",
-   "index": "SP500",
-   "last": 492.94,
-   "score": 0.0,
-   "lenses": [
-    "SHARE_SHRINK"
-   ],
-   "adopted": [],
-   "promising": [],
-   "hits": [
-    {
-     "lens": "SHARE_SHRINK",
-     "entry": "2026-11-14",
-     "high_accrual": false,
-     "verdict": "DROP"
-    }
-   ],
-   "instrument": "deep ITM call",
-   "mcap_busd": 42.79,
-   "uber_corr_120d": 0.26,
-   "chart_gate": "ok",
-   "fwd_pe": 9.56,
-   "trail_pe": 11.1,
-   "analysts": 11.0,
-   "mean_target": 545.18,
-   "eps_next_fy": 51.56,
-   "rev30_pct": -0.0,
-   "rev90_pct": 0.0,
-   "next_earnings": "2027-01-28",
    "fits_slot": null
   }
  ]

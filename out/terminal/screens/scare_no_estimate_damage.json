@@ -1,8 +1,8 @@
 {
  "meta": {
   "rule": "One-day drop of 10 percent or more on at least 2.5 times the prior 20-day volume in the last 15 sessions, $5B+ names, where next-year EPS estimates have fallen less than 2 percent since the day before the drop.",
-  "asof": "2026-12-07",
-  "generated_utc": "2026-12-08 08:47",
+  "asof": "2026-12-08",
+  "generated_utc": "2026-12-09 08:14",
   "caveats": [
    "Until estimate snapshots cover the drop date, the estimate change uses Yahoo's 7 or 30 day trend fields and is flagged 'estimate history building'.",
    "gap_left_pct = how far the pre-drop close is above today's price."
@@ -17,9 +17,9 @@
    "volume_multiple": 2.8,
    "est_change_pct": 25.36,
    "est_basis": "estimate snapshots",
-   "last": 43.97,
+   "last": 47.18,
    "pre_drop_close": 48.02,
-   "gap_left_pct": 9.2,
+   "gap_left_pct": 1.8,
    "next_earnings": "2027-03-02"
   },
   {
@@ -30,9 +30,9 @@
    "volume_multiple": 4.6,
    "est_change_pct": -0.01,
    "est_basis": "estimate snapshots",
-   "last": 76.23,
+   "last": 78.05,
    "pre_drop_close": 85.09,
-   "gap_left_pct": 11.6,
+   "gap_left_pct": 9.0,
    "next_earnings": "2027-02-11"
   },
   {
@@ -43,9 +43,9 @@
    "volume_multiple": 4.7,
    "est_change_pct": -1.06,
    "est_basis": "estimate snapshots",
-   "last": 19.54,
+   "last": 19.51,
    "pre_drop_close": 24.78,
-   "gap_left_pct": 26.8,
+   "gap_left_pct": 27.0,
    "next_earnings": "2027-03-17"
   },
   {
@@ -56,9 +56,9 @@
    "volume_multiple": 4.5,
    "est_change_pct": -0.65,
    "est_basis": "Yahoo trend vs 30daysAgo; estimate history building",
-   "last": 188.98,
+   "last": 187.8,
    "pre_drop_close": 260.09,
-   "gap_left_pct": 37.6,
+   "gap_left_pct": 38.5,
    "next_earnings": "2027-03-17"
   },
   {
@@ -69,9 +69,22 @@
    "volume_multiple": 5.4,
    "est_change_pct": 0.93,
    "est_basis": "estimate snapshots",
-   "last": 46.07,
+   "last": 47.94,
    "pre_drop_close": 54.59,
-   "gap_left_pct": 18.5,
+   "gap_left_pct": 13.9,
+   "next_earnings": "2027-02-24"
+  },
+  {
+   "ticker": "CYTK",
+   "name": "Cytokinetics",
+   "drop_date": "2026-12-08",
+   "drop_pct": -13.3,
+   "volume_multiple": 3.1,
+   "est_change_pct": 0.0,
+   "est_basis": "estimate snapshots",
+   "last": 52.24,
+   "pre_drop_close": 60.23,
+   "gap_left_pct": 15.3,
    "next_earnings": "2027-02-24"
   },
   {
@@ -82,9 +95,9 @@
    "volume_multiple": 2.7,
    "est_change_pct": 1.1,
    "est_basis": "estimate snapshots",
-   "last": 427.56,
+   "last": 421.05,
    "pre_drop_close": 443.34,
-   "gap_left_pct": 3.7,
+   "gap_left_pct": 5.3,
    "next_earnings": "2027-02-10"
   },
   {
@@ -95,23 +108,10 @@
    "volume_multiple": 2.6,
    "est_change_pct": 7.04,
    "est_basis": "estimate snapshots",
-   "last": 334.14,
+   "last": 341.99,
    "pre_drop_close": 334.91,
-   "gap_left_pct": 0.2,
+   "gap_left_pct": -2.1,
    "next_earnings": "2027-02-25"
-  },
-  {
-   "ticker": "HRL",
-   "name": "Hormel Foods",
-   "drop_date": "2026-12-03",
-   "drop_pct": -11.6,
-   "volume_multiple": 4.2,
-   "est_change_pct": 0.0,
-   "est_basis": "estimate snapshots",
-   "last": 19.84,
-   "pre_drop_close": 22.07,
-   "gap_left_pct": 11.2,
-   "next_earnings": null
   },
   {
    "ticker": "UNH",
@@ -121,9 +121,9 @@
    "volume_multiple": 3.5,
    "est_change_pct": 0.78,
    "est_basis": "Yahoo trend vs 30daysAgo; estimate history building",
-   "last": 358.6,
+   "last": 361.58,
    "pre_drop_close": 389.68,
-   "gap_left_pct": 8.7,
+   "gap_left_pct": 7.8,
    "next_earnings": "2027-01-12"
   }
  ]
