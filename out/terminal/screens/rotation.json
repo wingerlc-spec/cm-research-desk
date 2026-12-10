@@ -1,8 +1,8 @@
 {
  "meta": {
   "rule": "Groups = GICS sub-industries with 5 or more names in the universe, plus the sector ETFs. Equal-weight 1 and 2 month return vs SPY, percent of members above their 50-day now and a month ago, rank change of the 1-month relative return (month ago rank minus rank now). Top 10 most improving groups; inside each, $5B+ members within 8 percent of their 50-day.",
-  "asof": "2026-12-08",
-  "generated_utc": "2026-12-09 08:14",
+  "asof": "2026-12-09",
+  "generated_utc": "2026-12-10 11:48",
   "caveats": [
    "Descriptive only: screen.py's own tests found chart patterns alone showed no reliable edge, so this is a place to look, not a signal."
   ],
@@ -12,143 +12,155 @@
   {
    "group": "Communications Equipment",
    "members": 8,
-   "rel_1m_pct": 12.84,
-   "rel_2m_pct": -9.68,
-   "rel_1m_month_ago_pct": -19.38,
+   "rel_1m_pct": 9.33,
+   "rel_2m_pct": -10.3,
+   "rel_1m_month_ago_pct": -18.26,
    "pct_above_50d": 50.0,
    "pct_above_50d_month_ago": 12.5,
-   "rank_now": 1,
+   "rank_now": 2,
    "rank_month_ago": 81,
-   "rank_change": 80,
+   "rank_change": 79,
    "breadth_change": 37.5,
    "candidates": [
     {
      "ticker": "ANET",
      "name": "Arista Networks",
-     "mcap_busd": 244.62,
-     "vs_50d_pct": 2.6
+     "mcap_busd": 246.36,
+     "vs_50d_pct": 3.4
     },
     {
      "ticker": "FFIV",
      "name": "F5, Inc.",
-     "mcap_busd": 23.49,
-     "vs_50d_pct": 6.9
+     "mcap_busd": 22.85,
+     "vs_50d_pct": 4.2
     },
     {
      "ticker": "VIAV",
      "name": "Viavi Solutions",
-     "mcap_busd": 7.79,
-     "vs_50d_pct": -7.1
-    }
-   ]
-  },
-  {
-   "group": "Electronic Components",
-   "members": 5,
-   "rel_1m_pct": 8.81,
-   "rel_2m_pct": -9.17,
-   "rel_1m_month_ago_pct": -16.03,
-   "pct_above_50d": 0.0,
-   "pct_above_50d_month_ago": 0.0,
-   "rank_now": 5,
-   "rank_month_ago": 80,
-   "rank_change": 75,
-   "breadth_change": 0.0,
-   "candidates": [
-    {
-     "ticker": "APH",
-     "name": "Amphenol",
-     "mcap_busd": 190.01,
-     "vs_50d_pct": -3.7
-    },
-    {
-     "ticker": "COHR",
-     "name": "Coherent Corp.",
-     "mcap_busd": 45.4,
-     "vs_50d_pct": -5.1
-    },
-    {
-     "ticker": "LFUS",
-     "name": "Littelfuse",
-     "mcap_busd": 9.64,
-     "vs_50d_pct": -3.7
+     "mcap_busd": 7.98,
+     "vs_50d_pct": -4.3
     }
    ]
   },
   {
    "group": "Oil & Gas Storage & Transportation",
    "members": 7,
-   "rel_1m_pct": 12.8,
-   "rel_2m_pct": 8.78,
-   "rel_1m_month_ago_pct": -2.97,
+   "rel_1m_pct": 12.21,
+   "rel_2m_pct": 8.72,
+   "rel_1m_month_ago_pct": -2.84,
    "pct_above_50d": 85.7,
    "pct_above_50d_month_ago": 0.0,
-   "rank_now": 2,
+   "rank_now": 1,
    "rank_month_ago": 72,
-   "rank_change": 70,
+   "rank_change": 71,
    "breadth_change": 85.7,
    "candidates": [
     {
      "ticker": "KMI",
      "name": "Kinder Morgan",
-     "mcap_busd": 74.12,
-     "vs_50d_pct": 3.0
+     "mcap_busd": 73.31,
+     "vs_50d_pct": 1.8
     },
     {
      "ticker": "OKE",
      "name": "Oneok",
-     "mcap_busd": 59.0,
-     "vs_50d_pct": 3.9
+     "mcap_busd": 58.76,
+     "vs_50d_pct": 3.4
+    },
+    {
+     "ticker": "TRGP",
+     "name": "Targa Resources",
+     "mcap_busd": 67.04,
+     "vs_50d_pct": 7.1
     },
     {
      "ticker": "WMB",
      "name": "Williams Companies",
-     "mcap_busd": 91.93,
-     "vs_50d_pct": 4.9
+     "mcap_busd": 91.69,
+     "vs_50d_pct": 4.5
     },
     {
      "ticker": "AM",
      "name": "Antero Midstream",
-     "mcap_busd": 10.14,
-     "vs_50d_pct": 4.3
+     "mcap_busd": 10.11,
+     "vs_50d_pct": 3.9
     },
     {
      "ticker": "DTM",
      "name": "DT Midstream",
-     "mcap_busd": 12.47,
-     "vs_50d_pct": 1.3
+     "mcap_busd": 12.36,
+     "vs_50d_pct": 0.4
     },
     {
      "ticker": "VNOM",
      "name": "Viper Energy",
-     "mcap_busd": 22.09,
-     "vs_50d_pct": -1.0
+     "mcap_busd": 22.16,
+     "vs_50d_pct": -0.8
     }
    ]
   },
   {
    "group": "Systems Software",
    "members": 11,
-   "rel_1m_pct": 11.22,
-   "rel_2m_pct": 3.67,
-   "rel_1m_month_ago_pct": -5.57,
+   "rel_1m_pct": 6.58,
+   "rel_2m_pct": -1.87,
+   "rel_1m_month_ago_pct": -7.48,
    "pct_above_50d": 54.5,
-   "pct_above_50d_month_ago": 27.3,
-   "rank_now": 3,
-   "rank_month_ago": 73,
-   "rank_change": 70,
-   "breadth_change": 27.2,
+   "pct_above_50d_month_ago": 36.4,
+   "rank_now": 9,
+   "rank_month_ago": 76,
+   "rank_change": 67,
+   "breadth_change": 18.1,
    "candidates": [
     {
      "ticker": "CRWD",
      "name": "CrowdStrike",
-     "mcap_busd": 265.1,
-     "vs_50d_pct": 5.3
+     "mcap_busd": 253.91,
+     "vs_50d_pct": 1.0
+    }
+   ]
+  },
+  {
+   "group": "Technology Hardware, Storage & Peripherals",
+   "members": 10,
+   "rel_1m_pct": 4.47,
+   "rel_2m_pct": -19.68,
+   "rel_1m_month_ago_pct": -24.25,
+   "pct_above_50d": 20.0,
+   "pct_above_50d_month_ago": 10.0,
+   "rank_now": 19,
+   "rank_month_ago": 84,
+   "rank_change": 65,
+   "breadth_change": 10.0,
+   "candidates": [
+    {
+     "ticker": "AAPL",
+     "name": "Apple Inc.",
+     "mcap_busd": 5119.25,
+     "vs_50d_pct": 1.9
     },
     {
-     "ticker": "MSFT",
-     "name": "Microsoft",
-     "mcap_busd": 3541.4,
+     "ticker": "P",
+     "name": "Everpure",
+     "mcap_busd": 37.75,
+     "vs_50d_pct": -5.9
+    },
+    {
+     "ticker": "HPQ",
+     "name": "HP Inc.",
+     "mcap_busd": 27.56,
+     "vs_50d_pct": 1.9
+    },
+    {
+     "ticker": "NTAP",
+     "name": "NetApp",
+     "mcap_busd": 35.34,
+     "vs_50d_pct": -7.8
+    },
+    {
+     "ticker": "WDC",
+     "name": "Western Digital",
+     "mcap_busd": 117.96,
      "vs_50d_pct": -7.4
     }
    ]
@@ -156,227 +168,250 @@
   {
    "group": "Construction & Engineering",
    "members": 12,
-   "rel_1m_pct": 8.61,
-   "rel_2m_pct": -3.92,
-   "rel_1m_month_ago_pct": -11.08,
+   "rel_1m_pct": 5.36,
+   "rel_2m_pct": -1.92,
+   "rel_1m_month_ago_pct": -7.02,
    "pct_above_50d": 50.0,
    "pct_above_50d_month_ago": 33.3,
-   "rank_now": 6,
-   "rank_month_ago": 76,
-   "rank_change": 70,
+   "rank_now": 13,
+   "rank_month_ago": 75,
+   "rank_change": 62,
    "breadth_change": 16.700000000000003,
    "candidates": [
     {
      "ticker": "EME",
      "name": "Emcor",
-     "mcap_busd": 28.4,
-     "vs_50d_pct": -6.0
+     "mcap_busd": 29.2,
+     "vs_50d_pct": -3.1
     },
     {
      "ticker": "J",
      "name": "Jacobs Solutions",
-     "mcap_busd": 17.74,
-     "vs_50d_pct": 2.9
+     "mcap_busd": 17.67,
+     "vs_50d_pct": 2.3
     },
     {
      "ticker": "PWR",
      "name": "Quanta Services",
-     "mcap_busd": 93.58,
-     "vs_50d_pct": 0.0
+     "mcap_busd": 96.48,
+     "vs_50d_pct": 3.1
     },
     {
      "ticker": "APG",
      "name": "APi Group",
      "mcap_busd": 19.17,
-     "vs_50d_pct": 6.1
+     "vs_50d_pct": 5.8
     },
     {
      "ticker": "FLR",
      "name": "Fluor",
-     "mcap_busd": 6.5,
-     "vs_50d_pct": 5.3
+     "mcap_busd": 6.55,
+     "vs_50d_pct": 6.0
+    },
+    {
+     "ticker": "MTZ",
+     "name": "MasTec",
+     "mcap_busd": 14.36,
+     "vs_50d_pct": -3.2
     },
     {
      "ticker": "TTEK",
      "name": "Tetra Tech",
-     "mcap_busd": 9.56,
-     "vs_50d_pct": 2.7
-    }
-   ]
-  },
-  {
-   "group": "Technology Hardware, Storage & Peripherals",
-   "members": 10,
-   "rel_1m_pct": 4.59,
-   "rel_2m_pct": -21.99,
-   "rel_1m_month_ago_pct": -25.84,
-   "pct_above_50d": 20.0,
-   "pct_above_50d_month_ago": 10.0,
-   "rank_now": 19,
-   "rank_month_ago": 83,
-   "rank_change": 64,
-   "breadth_change": 10.0,
-   "candidates": [
-    {
-     "ticker": "AAPL",
-     "name": "Apple Inc.",
-     "mcap_busd": 5145.12,
-     "vs_50d_pct": 2.6
-    },
-    {
-     "ticker": "P",
-     "name": "Everpure",
-     "mcap_busd": 37.46,
-     "vs_50d_pct": -6.8
-    },
-    {
-     "ticker": "HPQ",
-     "name": "HP Inc.",
-     "mcap_busd": 27.63,
-     "vs_50d_pct": 2.2
+     "mcap_busd": 9.55,
+     "vs_50d_pct": 2.4
     }
    ]
   },
   {
    "group": "XLC (Communication Services ETF)",
    "members": 1,
-   "rel_1m_pct": 8.15,
-   "rel_2m_pct": 6.14,
-   "rel_1m_month_ago_pct": -1.5,
+   "rel_1m_pct": 7.42,
+   "rel_2m_pct": 7.78,
+   "rel_1m_month_ago_pct": 0.59,
    "pct_above_50d": 100.0,
    "pct_above_50d_month_ago": 0.0,
-   "rank_now": 8,
-   "rank_month_ago": 70,
-   "rank_change": 62,
+   "rank_now": 6,
+   "rank_month_ago": 66,
+   "rank_change": 60,
    "breadth_change": 100.0,
    "candidates": []
   },
   {
+   "group": "XLE (Energy ETF)",
+   "members": 1,
+   "rel_1m_pct": 5.13,
+   "rel_2m_pct": 3.44,
+   "rel_1m_month_ago_pct": -1.5,
+   "pct_above_50d": 0.0,
+   "pct_above_50d_month_ago": 0.0,
+   "rank_now": 16,
+   "rank_month_ago": 70,
+   "rank_change": 54,
+   "breadth_change": 0.0,
+   "candidates": []
+  },
+  {
+   "group": "Aerospace & Defense",
+   "members": 22,
+   "rel_1m_pct": 8.16,
+   "rel_2m_pct": 14.67,
+   "rel_1m_month_ago_pct": 6.82,
+   "pct_above_50d": 77.3,
+   "pct_above_50d_month_ago": 54.5,
+   "rank_now": 5,
+   "rank_month_ago": 55,
+   "rank_change": 50,
+   "breadth_change": 22.799999999999997,
+   "candidates": [
+    {
+     "ticker": "GD",
+     "name": "General Dynamics",
+     "mcap_busd": 102.53,
+     "vs_50d_pct": 7.3
+    },
+    {
+     "ticker": "HWM",
+     "name": "Howmet Aerospace",
+     "mcap_busd": 92.72,
+     "vs_50d_pct": 7.6
+    },
+    {
+     "ticker": "HII",
+     "name": "Huntington Ingalls Industries",
+     "mcap_busd": 12.14,
+     "vs_50d_pct": 6.5
+    },
+    {
+     "ticker": "LHX",
+     "name": "L3Harris",
+     "mcap_busd": 49.06,
+     "vs_50d_pct": 2.6
+    },
+    {
+     "ticker": "LMT",
+     "name": "Lockheed Martin",
+     "mcap_busd": 143.64,
+     "vs_50d_pct": 7.6
+    },
+    {
+     "ticker": "NOC",
+     "name": "Northrop Grumman",
+     "mcap_busd": 81.28,
+     "vs_50d_pct": 7.1
+    },
+    {
+     "ticker": "RTX",
+     "name": "RTX Corporation",
+     "mcap_busd": 277.47,
+     "vs_50d_pct": 5.7
+    },
+    {
+     "ticker": "TXT",
+     "name": "Textron",
+     "mcap_busd": 13.95,
+     "vs_50d_pct": 2.3
+    },
+    {
+     "ticker": "BWXT",
+     "name": "BWX Technologies",
+     "mcap_busd": 12.38,
+     "vs_50d_pct": 4.8
+    },
+    {
+     "ticker": "CW",
+     "name": "Curtiss-Wright",
+     "mcap_busd": 17.44,
+     "vs_50d_pct": -0.5
+    },
+    {
+     "ticker": "HXL",
+     "name": "Hexcel",
+     "mcap_busd": 5.97,
+     "vs_50d_pct": -3.0
+    },
+    {
+     "ticker": "MOG-A",
+     "name": "Moog Inc.",
+     "mcap_busd": 10.79,
+     "vs_50d_pct": -2.4
+    }
+   ]
+  },
+  {
    "group": "Cargo Ground Transportation",
    "members": 8,
-   "rel_1m_pct": 7.48,
-   "rel_2m_pct": 9.05,
-   "rel_1m_month_ago_pct": 1.87,
-   "pct_above_50d": 50.0,
-   "pct_above_50d_month_ago": 25.0,
-   "rank_now": 9,
-   "rank_month_ago": 64,
-   "rank_change": 55,
-   "breadth_change": 25.0,
+   "rel_1m_pct": 6.37,
+   "rel_2m_pct": 10.26,
+   "rel_1m_month_ago_pct": 4.13,
+   "pct_above_50d": 62.5,
+   "pct_above_50d_month_ago": 50.0,
+   "rank_now": 10,
+   "rank_month_ago": 60,
+   "rank_change": 50,
+   "breadth_change": 12.5,
    "candidates": [
     {
      "ticker": "JBHT",
      "name": "J.B. Hunt",
-     "mcap_busd": 21.67,
-     "vs_50d_pct": 2.0
+     "mcap_busd": 21.72,
+     "vs_50d_pct": 2.2
     },
     {
      "ticker": "ODFL",
      "name": "Old Dominion",
-     "mcap_busd": 35.95,
-     "vs_50d_pct": -1.9
+     "mcap_busd": 36.5,
+     "vs_50d_pct": -0.4
     },
     {
      "ticker": "KNX",
      "name": "Knight-Swift",
-     "mcap_busd": 9.99,
-     "vs_50d_pct": -2.4
+     "mcap_busd": 9.97,
+     "vs_50d_pct": -2.5
     },
     {
      "ticker": "LSTR",
      "name": "Landstar System",
-     "mcap_busd": 5.32,
-     "vs_50d_pct": -0.4
+     "mcap_busd": 5.34,
+     "vs_50d_pct": 0.2
     },
     {
      "ticker": "SAIA",
      "name": "Saia",
-     "mcap_busd": 8.63,
-     "vs_50d_pct": -4.0
-    },
-    {
-     "ticker": "XPO",
-     "name": "XPO, Inc.",
-     "mcap_busd": 23.22,
-     "vs_50d_pct": 7.6
+     "mcap_busd": 8.88,
+     "vs_50d_pct": -1.2
     }
    ]
   },
   {
-   "group": "Semiconductor Materials & Equipment",
-   "members": 10,
-   "rel_1m_pct": 2.27,
-   "rel_2m_pct": -24.4,
-   "rel_1m_month_ago_pct": -26.43,
-   "pct_above_50d": 0.0,
+   "group": "Electronic Components",
+   "members": 5,
+   "rel_1m_pct": 3.03,
+   "rel_2m_pct": -8.38,
+   "rel_1m_month_ago_pct": -11.29,
+   "pct_above_50d": 20.0,
    "pct_above_50d_month_ago": 0.0,
-   "rank_now": 36,
-   "rank_month_ago": 84,
-   "rank_change": 48,
-   "breadth_change": 0.0,
-   "candidates": [
-    {
-     "ticker": "Q",
-     "name": "Qnity Electronics",
-     "mcap_busd": 22.96,
-     "vs_50d_pct": -7.6
-    },
-    {
-     "ticker": "ENTG",
-     "name": "Entegris",
-     "mcap_busd": 22.44,
-     "vs_50d_pct": -0.8
-    }
-   ]
-  },
-  {
-   "group": "Construction Machinery & Heavy Transportation Equipment",
-   "members": 8,
-   "rel_1m_pct": 5.49,
-   "rel_2m_pct": 8.13,
-   "rel_1m_month_ago_pct": 2.56,
-   "pct_above_50d": 75.0,
-   "pct_above_50d_month_ago": 25.0,
-   "rank_now": 17,
-   "rank_month_ago": 62,
+   "rank_now": 34,
+   "rank_month_ago": 79,
    "rank_change": 45,
-   "breadth_change": 50.0,
+   "breadth_change": 20.0,
    "candidates": [
     {
-     "ticker": "PCAR",
-     "name": "Paccar",
-     "mcap_busd": 58.18,
-     "vs_50d_pct": 3.0
+     "ticker": "APH",
+     "name": "Amphenol",
+     "mcap_busd": 190.92,
+     "vs_50d_pct": -3.0
     },
     {
-     "ticker": "WAB",
-     "name": "Wabtec",
-     "mcap_busd": 49.3,
-     "vs_50d_pct": 1.9
+     "ticker": "COHR",
+     "name": "Coherent Corp.",
+     "mcap_busd": 47.42,
+     "vs_50d_pct": -0.5
     },
     {
-     "ticker": "ALSN",
-     "name": "Allison Transmission",
-     "mcap_busd": 10.36,
-     "vs_50d_pct": 7.2
-    },
-    {
-     "ticker": "GATX",
-     "name": "GATX",
-     "mcap_busd": 6.68,
-     "vs_50d_pct": 7.2
-    },
-    {
-     "ticker": "OSK",
-     "name": "Oshkosh",
-     "mcap_busd": 8.31,
-     "vs_50d_pct": 0.5
-    },
-    {
-     "ticker": "TEX",
-     "name": "Terex",
-     "mcap_busd": 6.67,
-     "vs_50d_pct": 7.2
+     "ticker": "LFUS",
+     "name": "Littelfuse",
+     "mcap_busd": 9.8,
+     "vs_50d_pct": -1.8
     }
    ]
   }

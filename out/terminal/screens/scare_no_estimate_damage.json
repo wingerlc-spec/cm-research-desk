@@ -1,8 +1,8 @@
 {
  "meta": {
   "rule": "One-day drop of 10 percent or more on at least 2.5 times the prior 20-day volume in the last 15 sessions, $5B+ names, where next-year EPS estimates have fallen less than 2 percent since the day before the drop.",
-  "asof": "2026-12-08",
-  "generated_utc": "2026-12-09 08:14",
+  "asof": "2026-12-09",
+  "generated_utc": "2026-12-10 11:48",
   "caveats": [
    "Until estimate snapshots cover the drop date, the estimate change uses Yahoo's 7 or 30 day trend fields and is flagged 'estimate history building'.",
    "gap_left_pct = how far the pre-drop close is above today's price."
@@ -17,7 +17,7 @@
    "volume_multiple": 2.8,
    "est_change_pct": 25.36,
    "est_basis": "estimate snapshots",
-   "last": 47.18,
+   "last": 47.15,
    "pre_drop_close": 48.02,
    "gap_left_pct": 1.8,
    "next_earnings": "2027-03-02"
@@ -30,9 +30,9 @@
    "volume_multiple": 4.6,
    "est_change_pct": -0.01,
    "est_basis": "estimate snapshots",
-   "last": 78.05,
+   "last": 77.86,
    "pre_drop_close": 85.09,
-   "gap_left_pct": 9.0,
+   "gap_left_pct": 9.3,
    "next_earnings": "2027-02-11"
   },
   {
@@ -43,9 +43,9 @@
    "volume_multiple": 4.7,
    "est_change_pct": -1.06,
    "est_basis": "estimate snapshots",
-   "last": 19.51,
+   "last": 19.66,
    "pre_drop_close": 24.78,
-   "gap_left_pct": 27.0,
+   "gap_left_pct": 26.0,
    "next_earnings": "2027-03-17"
   },
   {
@@ -56,9 +56,9 @@
    "volume_multiple": 4.5,
    "est_change_pct": -0.65,
    "est_basis": "Yahoo trend vs 30daysAgo; estimate history building",
-   "last": 187.8,
+   "last": 189.4,
    "pre_drop_close": 260.09,
-   "gap_left_pct": 38.5,
+   "gap_left_pct": 37.3,
    "next_earnings": "2027-03-17"
   },
   {
@@ -69,9 +69,9 @@
    "volume_multiple": 5.4,
    "est_change_pct": 0.93,
    "est_basis": "estimate snapshots",
-   "last": 47.94,
+   "last": 47.68,
    "pre_drop_close": 54.59,
-   "gap_left_pct": 13.9,
+   "gap_left_pct": 14.5,
    "next_earnings": "2027-02-24"
   },
   {
@@ -82,9 +82,9 @@
    "volume_multiple": 3.1,
    "est_change_pct": 0.0,
    "est_basis": "estimate snapshots",
-   "last": 52.24,
+   "last": 53.25,
    "pre_drop_close": 60.23,
-   "gap_left_pct": 15.3,
+   "gap_left_pct": 13.1,
    "next_earnings": "2027-02-24"
   },
   {
@@ -95,9 +95,9 @@
    "volume_multiple": 2.7,
    "est_change_pct": 1.1,
    "est_basis": "estimate snapshots",
-   "last": 421.05,
+   "last": 424.0,
    "pre_drop_close": 443.34,
-   "gap_left_pct": 5.3,
+   "gap_left_pct": 4.6,
    "next_earnings": "2027-02-10"
   },
   {
@@ -108,9 +108,9 @@
    "volume_multiple": 2.6,
    "est_change_pct": 7.04,
    "est_basis": "estimate snapshots",
-   "last": 341.99,
+   "last": 354.01,
    "pre_drop_close": 334.91,
-   "gap_left_pct": -2.1,
+   "gap_left_pct": -5.4,
    "next_earnings": "2027-02-25"
   },
   {
@@ -119,11 +119,11 @@
    "drop_date": "2026-11-18",
    "drop_pct": -10.2,
    "volume_multiple": 3.5,
-   "est_change_pct": 0.78,
+   "est_change_pct": 0.74,
    "est_basis": "Yahoo trend vs 30daysAgo; estimate history building",
-   "last": 361.58,
+   "last": 359.68,
    "pre_drop_close": 389.68,
-   "gap_left_pct": 7.8,
+   "gap_left_pct": 8.3,
    "next_earnings": "2027-01-12"
   }
  ]
