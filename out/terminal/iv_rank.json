@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "out/history/iv",
-  "pulled_utc": "2026-12-10 11:46",
+  "pulled_utc": "2026-12-11 12:30",
   "notes": [
    "iv_rank = percentile of today's 30-day at-the-money iv in the ticker's own snapshots; needs 60 observations"
   ]
@@ -631,6 +631,13 @@
    "status": "building, 3 days"
   },
   {
+   "ticker": "BIO",
+   "date": "2026-12-11",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 1,
+   "status": "building, 1 days"
+  },
+  {
    "ticker": "BJ",
    "date": "2026-12-02",
    "iv_atm_30d": 0.2986,
@@ -1080,10 +1087,10 @@
   },
   {
    "ticker": "CNH",
-   "date": "2026-12-03",
-   "iv_atm_30d": 0.4639,
-   "n_obs": 5,
-   "status": "building, 5 days"
+   "date": "2026-12-11",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 6,
+   "status": "building, 6 days"
   },
   {
    "ticker": "CNO",
@@ -2032,10 +2039,10 @@
   },
   {
    "ticker": "FNB",
-   "date": "2026-11-20",
-   "iv_atm_30d": 0.5098,
-   "n_obs": 1,
-   "status": "building, 1 days"
+   "date": "2026-12-11",
+   "iv_atm_30d": 0.125,
+   "n_obs": 2,
+   "status": "building, 2 days"
   },
   {
    "ticker": "FND",
@@ -2256,10 +2263,10 @@
   },
   {
    "ticker": "GWW",
-   "date": "2026-11-20",
-   "iv_atm_30d": 0.2595,
-   "n_obs": 1,
-   "status": "building, 1 days"
+   "date": "2026-12-11",
+   "iv_atm_30d": 0.3564,
+   "n_obs": 2,
+   "status": "building, 2 days"
   },
   {
    "ticker": "GXO",
@@ -2585,10 +2592,10 @@
   },
   {
    "ticker": "IP",
-   "date": "2026-11-20",
-   "iv_atm_30d": 0.4702,
-   "n_obs": 1,
-   "status": "building, 1 days"
+   "date": "2026-12-11",
+   "iv_atm_30d": 1.0972,
+   "n_obs": 2,
+   "status": "building, 2 days"
   },
   {
    "ticker": "IQV",
@@ -2669,10 +2676,10 @@
   },
   {
    "ticker": "JEF",
-   "date": "2026-11-20",
-   "iv_atm_30d": 0.5059,
-   "n_obs": 1,
-   "status": "building, 1 days"
+   "date": "2026-12-11",
+   "iv_atm_30d": 0.9741,
+   "n_obs": 2,
+   "status": "building, 2 days"
   },
   {
    "ticker": "JHX",
@@ -3397,10 +3404,10 @@
   },
   {
    "ticker": "NWS",
-   "date": "2026-12-09",
-   "iv_atm_30d": 0.5396,
-   "n_obs": 2,
-   "status": "building, 2 days"
+   "date": "2026-12-11",
+   "iv_atm_30d": 0.6397,
+   "n_obs": 3,
+   "status": "building, 3 days"
   },
   {
    "ticker": "NWSA",
@@ -3539,6 +3546,13 @@
    "ticker": "PATH",
    "date": "2026-12-05",
    "iv_atm_30d": 0.6318,
+   "n_obs": 1,
+   "status": "building, 1 days"
+  },
+  {
+   "ticker": "PB",
+   "date": "2026-12-11",
+   "iv_atm_30d": 0.0625,
    "n_obs": 1,
    "status": "building, 1 days"
   },
@@ -3950,10 +3964,10 @@
   },
   {
    "ticker": "STT",
-   "date": "2026-12-05",
-   "iv_atm_30d": 0.3635,
-   "n_obs": 6,
-   "status": "building, 6 days"
+   "date": "2026-12-11",
+   "iv_atm_30d": 0.7163,
+   "n_obs": 7,
+   "status": "building, 7 days"
   },
   {
    "ticker": "SUI",
@@ -4241,6 +4255,13 @@
    "iv_atm_30d": 0.5732,
    "n_obs": 13,
    "status": "building, 13 days"
+  },
+  {
+   "ticker": "VTR",
+   "date": "2026-12-11",
+   "iv_atm_30d": 0.4793,
+   "n_obs": 1,
+   "status": "building, 1 days"
   },
   {
    "ticker": "WAL",

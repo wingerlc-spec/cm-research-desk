@@ -4,17 +4,17 @@
   "notes": [
    "Same selection rules as out/options.json. implied_move_pct = at-the-money straddle mid / spot for the first expiry after the next earnings date (covers more than the earnings day). atm_iv averages the call and put iv at the strike nearest spot."
   ],
-  "pulled_utc": "2026-12-10 11:41"
+  "pulled_utc": "2026-12-11 12:25"
  },
  "rows": [
   {
    "sym": "NVDA",
-   "last": 132.82,
-   "pulled_utc": "2026-12-10 11:40",
+   "last": 125.57,
+   "pulled_utc": "2026-12-11 12:24",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
+     "days_to_expiry": 188,
      "calls": 97,
      "with_bid": 0,
      "stale": 97,
@@ -22,15 +22,15 @@
     },
     {
      "expiry": "2027-07-16",
-     "days_to_expiry": 218,
-     "calls": 43,
+     "days_to_expiry": 217,
+     "calls": 51,
      "with_bid": 0,
-     "stale": 43,
+     "stale": 51,
      "band_60_90": []
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
+     "days_to_expiry": 280,
      "calls": 77,
      "with_bid": 0,
      "stale": 77,
@@ -38,15 +38,15 @@
     },
     {
      "expiry": "2027-11-19",
-     "days_to_expiry": 344,
-     "calls": 63,
+     "days_to_expiry": 343,
+     "calls": 65,
      "with_bid": 0,
-     "stale": 63,
+     "stale": 65,
      "band_60_90": []
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
+     "days_to_expiry": 371,
      "calls": 78,
      "with_bid": 0,
      "stale": 78,
@@ -54,30 +54,30 @@
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 79,
      "with_bid": 0,
      "stale": 79,
      "band_60_90": []
     }
    ],
-   "n_contracts": 437,
+   "n_contracts": 447,
    "option": {
     "liquidity": "none",
     "quote": "stale"
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
-    "strike": 133.0,
-    "days_to_expiry": 8,
+    "strike": 126.0,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
     "expiry": "2027-03-19",
-    "strike": 135.0,
-    "days_to_expiry": 99,
+    "strike": 125.0,
+    "days_to_expiry": 98,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -86,12 +86,12 @@
   },
   {
    "sym": "NU",
-   "last": 13.03,
-   "pulled_utc": "2026-12-10 11:40",
+   "last": 12.23,
+   "pulled_utc": "2026-12-11 12:24",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
+     "days_to_expiry": 188,
      "calls": 24,
      "with_bid": 2,
      "stale": 22,
@@ -99,15 +99,15 @@
     },
     {
      "expiry": "2027-07-16",
-     "days_to_expiry": 218,
-     "calls": 8,
+     "days_to_expiry": 217,
+     "calls": 9,
      "with_bid": 0,
-     "stale": 8,
+     "stale": 9,
      "band_60_90": []
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
+     "days_to_expiry": 280,
      "calls": 12,
      "with_bid": 1,
      "stale": 11,
@@ -115,7 +115,7 @@
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
+     "days_to_expiry": 371,
      "calls": 13,
      "with_bid": 0,
      "stale": 13,
@@ -123,29 +123,29 @@
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 13,
      "with_bid": 0,
      "stale": 13,
      "band_60_90": []
     }
    ],
-   "n_contracts": 70,
+   "n_contracts": 71,
    "option": {
     "liquidity": "none"
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
-    "strike": 13.0,
-    "days_to_expiry": 8,
+    "strike": 12.0,
+    "days_to_expiry": 7,
     "call_iv": null,
-    "put_iv": null,
-    "atm_iv": null
+    "put_iv": 0.0625,
+    "atm_iv": 0.0625
    },
    "atm_after_earnings": {
     "expiry": "2027-03-19",
-    "strike": 13.0,
-    "days_to_expiry": 99,
+    "strike": 12.0,
+    "days_to_expiry": 98,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -154,12 +154,12 @@
   },
   {
    "sym": "CVS",
-   "last": 83.76,
-   "pulled_utc": "2026-12-10 11:40",
+   "last": 82.05,
+   "pulled_utc": "2026-12-11 12:24",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
+     "days_to_expiry": 188,
      "calls": 35,
      "with_bid": 3,
      "stale": 32,
@@ -171,43 +171,31 @@
        "spread_pct": 5.3,
        "open_interest": 5,
        "volume": 1,
-       "iv": 1.3095,
-       "delta": 0.851,
+       "iv": 1.4135,
+       "delta": 0.845,
        "quote": "ok"
       }
      ]
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
+     "days_to_expiry": 280,
      "calls": 24,
-     "with_bid": 1,
-     "stale": 23,
-     "band_60_90": [
-      {
-       "strike": 70.0,
-       "bid": 15.95,
-       "ask": 18.45,
-       "spread_pct": 14.5,
-       "open_interest": 41,
-       "volume": 1,
-       "iv": 0.3778,
-       "delta": 0.788,
-       "quote": "ok"
-      }
-     ]
+     "with_bid": 0,
+     "stale": 24,
+     "band_60_90": []
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
-     "calls": 19,
+     "days_to_expiry": 371,
+     "calls": 20,
      "with_bid": 0,
-     "stale": 19,
+     "stale": 20,
      "band_60_90": []
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 36,
      "with_bid": 3,
      "stale": 33,
@@ -219,31 +207,31 @@
        "spread_pct": 6.1,
        "open_interest": 216,
        "volume": 19,
-       "iv": 0.9612,
-       "delta": 0.867,
+       "iv": 1.0354,
+       "delta": 0.862,
        "quote": "ok"
       }
      ]
     }
    ],
-   "n_contracts": 114,
+   "n_contracts": 115,
    "option": {
-    "expiry": "2027-09-17",
-    "strike": 70.0,
-    "bid": 15.95,
-    "ask": 18.45,
-    "open_interest": 41,
+    "expiry": "2027-06-17",
+    "strike": 50.0,
+    "bid": 43.2,
+    "ask": 45.55,
+    "open_interest": 5,
     "volume": 1,
-    "days_to_expiry": 281,
+    "days_to_expiry": 188,
     "quote": "ok",
-    "mid": 17.2,
-    "spread_pct": 14.5,
-    "iv": 0.3778,
+    "mid": 44.38,
+    "spread_pct": 5.3,
+    "iv": 1.4135,
     "iv_source": "chain",
-    "delta": 0.788,
-    "cost_usd": 1845.0,
-    "breakeven": 88.45,
-    "breakeven_pct_above_last": 5.6,
+    "delta": 0.845,
+    "cost_usd": 4555.0,
+    "breakeven": 95.55,
+    "breakeven_pct_above_last": 16.5,
     "liquidity": "thin"
    },
    "option_alt": {
@@ -253,30 +241,30 @@
     "ask": 48.5,
     "open_interest": 216,
     "volume": 19,
-    "days_to_expiry": 407,
+    "days_to_expiry": 406,
     "quote": "ok",
     "mid": 47.08,
     "spread_pct": 6.1,
-    "iv": 0.9612,
+    "iv": 1.0354,
     "iv_source": "chain",
-    "delta": 0.867,
+    "delta": 0.862,
     "cost_usd": 4850.0,
     "breakeven": 96.0,
-    "breakeven_pct_above_last": 14.6,
+    "breakeven_pct_above_last": 17.0,
     "liquidity": "ok"
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
-    "strike": 84.0,
-    "days_to_expiry": 8,
+    "strike": 82.0,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
     "expiry": "2027-02-19",
-    "strike": 85.0,
-    "days_to_expiry": 71,
+    "strike": 82.5,
+    "days_to_expiry": 70,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -285,16 +273,27 @@
   },
   {
    "sym": "GM",
-   "last": 83.08,
-   "pulled_utc": "2026-12-10 11:40",
+   "last": 81.73,
+   "pulled_utc": "2026-12-11 12:24",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
+     "days_to_expiry": 188,
      "calls": 30,
      "with_bid": 5,
      "stale": 25,
      "band_60_90": [
+      {
+       "strike": 42.5,
+       "bid": 43.5,
+       "ask": 46.3,
+       "spread_pct": 6.2,
+       "open_interest": 8,
+       "volume": 1,
+       "iv": 1.1497,
+       "delta": 0.891,
+       "quote": "ok"
+      },
       {
        "strike": 47.5,
        "bid": 39.75,
@@ -302,8 +301,8 @@
        "spread_pct": 6.1,
        "open_interest": 19,
        "volume": 20,
-       "iv": 0.9949,
-       "delta": 0.879,
+       "iv": 1.0891,
+       "delta": 0.867,
        "quote": "ok"
       },
       {
@@ -313,8 +312,8 @@
        "spread_pct": 12.6,
        "open_interest": 25,
        "volume": 1,
-       "iv": 0.5613,
-       "delta": 0.779,
+       "iv": 0.6171,
+       "delta": 0.758,
        "quote": "ok"
       },
       {
@@ -324,23 +323,35 @@
        "spread_pct": 10.8,
        "open_interest": 38,
        "volume": 1,
-       "iv": 0.5377,
-       "delta": 0.725,
+       "iv": 0.5847,
+       "delta": 0.707,
        "quote": "ok"
       }
      ]
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
+     "days_to_expiry": 280,
      "calls": 27,
      "with_bid": 1,
      "stale": 26,
-     "band_60_90": []
+     "band_60_90": [
+      {
+       "strike": 45.0,
+       "bid": 40.3,
+       "ask": 44.0,
+       "spread_pct": 8.8,
+       "open_interest": 8,
+       "volume": 3,
+       "iv": 0.8639,
+       "delta": 0.886,
+       "quote": "ok"
+      }
+     ]
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
+     "days_to_expiry": 371,
      "calls": 21,
      "with_bid": 0,
      "stale": 21,
@@ -348,11 +359,23 @@
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 35,
      "with_bid": 1,
      "stale": 34,
-     "band_60_90": []
+     "band_60_90": [
+      {
+       "strike": 42.5,
+       "bid": 43.5,
+       "ask": 47.0,
+       "spread_pct": 7.7,
+       "open_interest": 29,
+       "volume": 1,
+       "iv": 0.8042,
+       "delta": 0.894,
+       "quote": "ok"
+      }
+     ]
     }
    ],
    "n_contracts": 113,
@@ -363,16 +386,16 @@
     "ask": 22.75,
     "open_interest": 25,
     "volume": 1,
-    "days_to_expiry": 189,
+    "days_to_expiry": 188,
     "quote": "ok",
     "mid": 21.4,
     "spread_pct": 12.6,
-    "iv": 0.5613,
+    "iv": 0.6171,
     "iv_source": "chain",
-    "delta": 0.779,
+    "delta": 0.758,
     "cost_usd": 2275.0,
     "breakeven": 90.25,
-    "breakeven_pct_above_last": 8.6,
+    "breakeven_pct_above_last": 10.4,
     "liquidity": "thin"
    },
    "option_alt": {
@@ -382,30 +405,30 @@
     "ask": 18.95,
     "open_interest": 38,
     "volume": 1,
-    "days_to_expiry": 189,
+    "days_to_expiry": 188,
     "quote": "ok",
     "mid": 17.98,
     "spread_pct": 10.8,
-    "iv": 0.5377,
+    "iv": 0.5847,
     "iv_source": "chain",
-    "delta": 0.725,
+    "delta": 0.707,
     "cost_usd": 1895.0,
     "breakeven": 91.45,
-    "breakeven_pct_above_last": 10.1,
+    "breakeven_pct_above_last": 11.9,
     "liquidity": "thin"
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
-    "strike": 83.0,
-    "days_to_expiry": 8,
+    "strike": 82.0,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
-    "expiry": "2027-03-19",
-    "strike": 82.5,
-    "days_to_expiry": 99,
+    "expiry": "2027-01-29",
+    "strike": 81.0,
+    "days_to_expiry": 49,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -414,12 +437,12 @@
   },
   {
    "sym": "UBER",
-   "last": 61.57,
-   "pulled_utc": "2026-12-10 11:40",
+   "last": 60.55,
+   "pulled_utc": "2026-12-11 12:24",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
+     "days_to_expiry": 188,
      "calls": 30,
      "with_bid": 0,
      "stale": 30,
@@ -427,7 +450,7 @@
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
+     "days_to_expiry": 280,
      "calls": 28,
      "with_bid": 0,
      "stale": 28,
@@ -435,7 +458,7 @@
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
+     "days_to_expiry": 371,
      "calls": 37,
      "with_bid": 0,
      "stale": 37,
@@ -443,7 +466,7 @@
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 37,
      "with_bid": 0,
      "stale": 37,
@@ -457,16 +480,16 @@
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
-    "strike": 62.0,
-    "days_to_expiry": 8,
+    "strike": 61.0,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
     "expiry": "2027-02-19",
-    "strike": 62.5,
-    "days_to_expiry": 71,
+    "strike": 60.0,
+    "days_to_expiry": 70,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -475,12 +498,12 @@
   },
   {
    "sym": "DAL",
-   "last": 82.14,
-   "pulled_utc": "2026-12-10 11:40",
+   "last": 80.16,
+   "pulled_utc": "2026-12-11 12:24",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
+     "days_to_expiry": 188,
      "calls": 28,
      "with_bid": 0,
      "stale": 28,
@@ -488,7 +511,7 @@
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
+     "days_to_expiry": 280,
      "calls": 25,
      "with_bid": 0,
      "stale": 25,
@@ -496,38 +519,38 @@
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
-     "calls": 19,
+     "days_to_expiry": 371,
+     "calls": 21,
      "with_bid": 0,
-     "stale": 19,
+     "stale": 21,
      "band_60_90": []
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 33,
      "with_bid": 0,
      "stale": 33,
      "band_60_90": []
     }
    ],
-   "n_contracts": 105,
+   "n_contracts": 107,
    "option": {
     "liquidity": "none",
     "quote": "stale"
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
-    "strike": 82.0,
-    "days_to_expiry": 8,
+    "strike": 80.0,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
     "expiry": "2027-01-15",
-    "strike": 82.5,
-    "days_to_expiry": 36,
+    "strike": 80.0,
+    "days_to_expiry": 35,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -536,12 +559,12 @@
   },
   {
    "sym": "UAL",
-   "last": 106.32,
-   "pulled_utc": "2026-12-10 11:41",
+   "last": 102.15,
+   "pulled_utc": "2026-12-11 12:24",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
+     "days_to_expiry": 188,
      "calls": 33,
      "with_bid": 1,
      "stale": 32,
@@ -549,7 +572,7 @@
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
+     "days_to_expiry": 280,
      "calls": 28,
      "with_bid": 2,
      "stale": 26,
@@ -561,15 +584,26 @@
        "spread_pct": 5.1,
        "open_interest": 2,
        "volume": 1,
-       "iv": 0.9635,
-       "delta": 0.851,
+       "iv": 1.1188,
+       "delta": 0.837,
+       "quote": "ok"
+      },
+      {
+       "strike": 70.0,
+       "bid": 33.6,
+       "ask": 37.85,
+       "spread_pct": 11.9,
+       "open_interest": 7,
+       "volume": 0,
+       "iv": 0.5839,
+       "delta": 0.854,
        "quote": "ok"
       }
      ]
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
+     "days_to_expiry": 371,
      "calls": 50,
      "with_bid": 10,
      "stale": 40,
@@ -581,8 +615,8 @@
        "spread_pct": 5.8,
        "open_interest": 44,
        "volume": 3,
-       "iv": 0.7297,
-       "delta": 0.896,
+       "iv": 0.8964,
+       "delta": 0.871,
        "quote": "ok"
       },
       {
@@ -592,8 +626,8 @@
        "spread_pct": 6.1,
        "open_interest": 154,
        "volume": 6,
-       "iv": 1.0164,
-       "delta": 0.867,
+       "iv": 1.1655,
+       "delta": 0.859,
        "quote": "ok"
       },
       {
@@ -603,8 +637,8 @@
        "spread_pct": 6.8,
        "open_interest": 25,
        "volume": 3,
-       "iv": 1.3114,
-       "delta": 0.863,
+       "iv": 1.4635,
+       "delta": 0.864,
        "quote": "ok"
       },
       {
@@ -614,8 +648,8 @@
        "spread_pct": 8.2,
        "open_interest": 101,
        "volume": 2,
-       "iv": 0.8873,
-       "delta": 0.821,
+       "iv": 1.0041,
+       "delta": 0.812,
        "quote": "ok"
       },
       {
@@ -625,19 +659,30 @@
        "spread_pct": 6.9,
        "open_interest": 0,
        "volume": 13,
-       "iv": 0.6543,
-       "delta": 0.821,
+       "iv": 0.7654,
+       "delta": 0.799,
        "quote": "ok"
       }
      ]
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 37,
      "with_bid": 2,
      "stale": 35,
      "band_60_90": [
+      {
+       "strike": 60.0,
+       "bid": 43.0,
+       "ask": 47.05,
+       "spread_pct": 9.0,
+       "open_interest": 41,
+       "volume": 4,
+       "iv": 0.5773,
+       "delta": 0.895,
+       "quote": "ok"
+      },
       {
        "strike": 97.5,
        "bid": 28.65,
@@ -645,8 +690,8 @@
        "spread_pct": 6.4,
        "open_interest": 14,
        "volume": 2,
-       "iv": 0.5899,
-       "delta": 0.699,
+       "iv": 0.6602,
+       "delta": 0.684,
        "quote": "ok"
       }
      ]
@@ -654,22 +699,22 @@
    ],
    "n_contracts": 148,
    "option": {
-    "expiry": "2027-12-17",
-    "strike": 72.5,
-    "bid": 48.35,
-    "ask": 52.5,
-    "open_interest": 101,
-    "volume": 2,
-    "days_to_expiry": 372,
+    "expiry": "2027-09-17",
+    "strike": 65.0,
+    "bid": 51.65,
+    "ask": 54.35,
+    "open_interest": 2,
+    "volume": 1,
+    "days_to_expiry": 280,
     "quote": "ok",
-    "mid": 50.42,
-    "spread_pct": 8.2,
-    "iv": 0.8873,
+    "mid": 53.0,
+    "spread_pct": 5.1,
+    "iv": 1.1188,
     "iv_source": "chain",
-    "delta": 0.821,
-    "cost_usd": 5250.0,
-    "breakeven": 125.0,
-    "breakeven_pct_above_last": 17.6,
+    "delta": 0.837,
+    "cost_usd": 5435.0,
+    "breakeven": 119.35,
+    "breakeven_pct_above_last": 16.8,
     "liquidity": "thin"
    },
    "option_alt": {
@@ -679,30 +724,30 @@
     "ask": 62.0,
     "open_interest": 154,
     "volume": 6,
-    "days_to_expiry": 372,
+    "days_to_expiry": 371,
     "quote": "ok",
     "mid": 60.17,
     "spread_pct": 6.1,
-    "iv": 1.0164,
+    "iv": 1.1655,
     "iv_source": "chain",
-    "delta": 0.867,
+    "delta": 0.859,
     "cost_usd": 6200.0,
     "breakeven": 122.0,
-    "breakeven_pct_above_last": 14.7,
+    "breakeven_pct_above_last": 19.4,
     "liquidity": "ok"
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
-    "strike": 106.0,
-    "days_to_expiry": 8,
+    "strike": 102.0,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
-    "expiry": "2027-03-19",
-    "strike": 105.0,
-    "days_to_expiry": 99,
+    "expiry": "2027-01-29",
+    "strike": 106.0,
+    "days_to_expiry": 49,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -711,12 +756,12 @@
   },
   {
    "sym": "AAL",
-   "last": 12.1,
-   "pulled_utc": "2026-12-10 11:41",
+   "last": 11.82,
+   "pulled_utc": "2026-12-11 12:24",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
+     "days_to_expiry": 188,
      "calls": 26,
      "with_bid": 1,
      "stale": 25,
@@ -724,7 +769,7 @@
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
+     "days_to_expiry": 280,
      "calls": 13,
      "with_bid": 1,
      "stale": 11,
@@ -732,7 +777,7 @@
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
+     "days_to_expiry": 371,
      "calls": 17,
      "with_bid": 2,
      "stale": 15,
@@ -740,7 +785,7 @@
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 15,
      "with_bid": 0,
      "stale": 15,
@@ -754,15 +799,15 @@
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
     "strike": 12.0,
-    "days_to_expiry": 8,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
-    "expiry": "2027-02-19",
+    "expiry": "2027-01-29",
     "strike": 12.0,
-    "days_to_expiry": 71,
+    "days_to_expiry": 49,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -771,27 +816,16 @@
   },
   {
    "sym": "NOW",
-   "last": 83.98,
-   "pulled_utc": "2026-12-10 11:41",
+   "last": 79.95,
+   "pulled_utc": "2026-12-11 12:24",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
+     "days_to_expiry": 188,
      "calls": 173,
      "with_bid": 71,
      "stale": 102,
      "band_60_90": [
-      {
-       "strike": 1100.0,
-       "bid": 59.0,
-       "ask": 67.0,
-       "spread_pct": 12.7,
-       "open_interest": 16,
-       "volume": 3,
-       "iv": 4.7966,
-       "delta": 0.838,
-       "quote": "ok"
-      },
       {
        "strike": 1120.0,
        "bid": 55.0,
@@ -799,8 +833,8 @@
        "spread_pct": 15.1,
        "open_interest": 4,
        "volume": 4,
-       "iv": 4.5822,
-       "delta": 0.808,
+       "iv": 4.8093,
+       "delta": 0.833,
        "quote": "ok"
       },
       {
@@ -810,8 +844,8 @@
        "spread_pct": 16.2,
        "open_interest": 82,
        "volume": 2,
-       "iv": 4.3613,
-       "delta": 0.772,
+       "iv": 4.5565,
+       "delta": 0.796,
        "quote": "ok"
       },
       {
@@ -821,8 +855,8 @@
        "spread_pct": 15.4,
        "open_interest": 23,
        "volume": 20,
-       "iv": 4.1856,
-       "delta": 0.739,
+       "iv": 4.3592,
+       "delta": 0.763,
        "quote": "ok"
       },
       {
@@ -832,8 +866,8 @@
        "spread_pct": 17.4,
        "open_interest": 25,
        "volume": 1,
-       "iv": 3.9123,
-       "delta": 0.681,
+       "iv": 4.0575,
+       "delta": 0.703,
        "quote": "ok"
       },
       {
@@ -843,8 +877,8 @@
        "spread_pct": 13.6,
        "open_interest": 108,
        "volume": 2,
-       "iv": 4.5951,
-       "delta": 0.802,
+       "iv": 4.817,
+       "delta": 0.828,
        "quote": "ok"
       },
       {
@@ -854,8 +888,19 @@
        "spread_pct": 15.9,
        "open_interest": 78,
        "volume": 1,
-       "iv": 4.4592,
-       "delta": 0.78,
+       "iv": 4.6608,
+       "delta": 0.805,
+       "quote": "ok"
+      },
+      {
+       "strike": 1260.0,
+       "bid": 34.0,
+       "ask": 42.0,
+       "spread_pct": 21.1,
+       "open_interest": 31,
+       "volume": 1,
+       "iv": 3.7007,
+       "delta": 0.617,
        "quote": "ok"
       },
       {
@@ -865,8 +910,8 @@
        "spread_pct": 19.8,
        "open_interest": 4,
        "volume": 1,
-       "iv": 3.9383,
-       "delta": 0.674,
+       "iv": 4.0811,
+       "delta": 0.696,
        "quote": "ok"
       },
       {
@@ -876,19 +921,8 @@
        "spread_pct": 19.0,
        "open_interest": 5,
        "volume": 1,
-       "iv": 3.7884,
-       "delta": 0.639,
-       "quote": "ok"
-      },
-      {
-       "strike": 1380.0,
-       "bid": 58.4,
-       "ask": 67.0,
-       "spread_pct": 13.7,
-       "open_interest": 2,
-       "volume": 0,
-       "iv": 4.8879,
-       "delta": 0.834,
+       "iv": 3.9185,
+       "delta": 0.659,
        "quote": "ok"
       },
       {
@@ -898,15 +932,15 @@
        "spread_pct": 16.2,
        "open_interest": 4,
        "volume": 6,
-       "iv": 3.8769,
-       "delta": 0.642,
+       "iv": 4.0084,
+       "delta": 0.663,
        "quote": "ok"
       }
      ]
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
+     "days_to_expiry": 280,
      "calls": 34,
      "with_bid": 0,
      "stale": 34,
@@ -914,7 +948,7 @@
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
+     "days_to_expiry": 371,
      "calls": 24,
      "with_bid": 0,
      "stale": 24,
@@ -922,22 +956,11 @@
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 161,
      "with_bid": 65,
      "stale": 96,
      "band_60_90": [
-      {
-       "strike": 1220.0,
-       "bid": 64.0,
-       "ask": 74.0,
-       "spread_pct": 14.5,
-       "open_interest": 9,
-       "volume": 0,
-       "iv": 3.6057,
-       "delta": 0.887,
-       "quote": "ok"
-      },
       {
        "strike": 1240.0,
        "bid": 60.0,
@@ -945,8 +968,8 @@
        "spread_pct": 15.4,
        "open_interest": 1,
        "volume": 0,
-       "iv": 3.396,
-       "delta": 0.854,
+       "iv": 3.5895,
+       "delta": 0.881,
        "quote": "ok"
       },
       {
@@ -956,8 +979,8 @@
        "spread_pct": 15.9,
        "open_interest": 8,
        "volume": 2,
-       "iv": 3.3063,
-       "delta": 0.837,
+       "iv": 3.4811,
+       "delta": 0.864,
        "quote": "ok"
       },
       {
@@ -967,8 +990,8 @@
        "spread_pct": 13.3,
        "open_interest": 7,
        "volume": 0,
-       "iv": 3.1807,
-       "delta": 0.811,
+       "iv": 3.3332,
+       "delta": 0.837,
        "quote": "ok"
       },
       {
@@ -978,8 +1001,8 @@
        "spread_pct": 7.5,
        "open_interest": 14,
        "volume": 4,
-       "iv": 3.1327,
-       "delta": 0.799,
+       "iv": 3.2772,
+       "delta": 0.825,
        "quote": "ok"
       },
       {
@@ -989,8 +1012,8 @@
        "spread_pct": 12.8,
        "open_interest": 7,
        "volume": 0,
-       "iv": 2.9891,
-       "delta": 0.764,
+       "iv": 3.1011,
+       "delta": 0.786,
        "quote": "ok"
       },
       {
@@ -1000,8 +1023,8 @@
        "spread_pct": 19.6,
        "open_interest": 16,
        "volume": 4,
-       "iv": 2.8715,
-       "delta": 0.732,
+       "iv": 2.9811,
+       "delta": 0.755,
        "quote": "ok"
       },
       {
@@ -1011,8 +1034,8 @@
        "spread_pct": 18.6,
        "open_interest": 11,
        "volume": 17,
-       "iv": 2.7936,
-       "delta": 0.708,
+       "iv": 2.8951,
+       "delta": 0.73,
        "quote": "ok"
       },
       {
@@ -1022,8 +1045,8 @@
        "spread_pct": 17.0,
        "open_interest": 6,
        "volume": 6,
-       "iv": 2.7503,
-       "delta": 0.693,
+       "iv": 2.8474,
+       "delta": 0.715,
        "quote": "ok"
       },
       {
@@ -1033,8 +1056,8 @@
        "spread_pct": 13.7,
        "open_interest": 63,
        "volume": 3,
-       "iv": 2.6955,
-       "delta": 0.674,
+       "iv": 2.7874,
+       "delta": 0.695,
        "quote": "ok"
       },
       {
@@ -1044,8 +1067,8 @@
        "spread_pct": 18.6,
        "open_interest": 40,
        "volume": 5,
-       "iv": 2.636,
-       "delta": 0.652,
+       "iv": 2.7227,
+       "delta": 0.673,
        "quote": "ok"
       }
      ]
@@ -1059,30 +1082,30 @@
     "ask": 63.0,
     "open_interest": 108,
     "volume": 2,
-    "days_to_expiry": 189,
+    "days_to_expiry": 188,
     "quote": "ok",
     "mid": 59.0,
     "spread_pct": 13.6,
-    "iv": 4.5951,
+    "iv": 4.817,
     "iv_source": "solved from mid",
-    "delta": 0.802,
+    "delta": 0.828,
     "cost_usd": 6300.0,
     "breakeven": 1283.0,
-    "breakeven_pct_above_last": 1427.7,
+    "breakeven_pct_above_last": 1504.8,
     "liquidity": "thin"
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
-    "strike": 84.0,
-    "days_to_expiry": 8,
+    "strike": 80.0,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
-    "expiry": "2027-02-19",
-    "strike": 85.0,
-    "days_to_expiry": 71,
+    "expiry": "2027-01-29",
+    "strike": 79.0,
+    "days_to_expiry": 49,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -1091,12 +1114,12 @@
   },
   {
    "sym": "CRM",
-   "last": 174.77,
-   "pulled_utc": "2026-12-10 11:41",
+   "last": 169.42,
+   "pulled_utc": "2026-12-11 12:24",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
+     "days_to_expiry": 188,
      "calls": 49,
      "with_bid": 0,
      "stale": 49,
@@ -1104,7 +1127,7 @@
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
+     "days_to_expiry": 280,
      "calls": 44,
      "with_bid": 4,
      "stale": 40,
@@ -1116,19 +1139,30 @@
        "spread_pct": 2.3,
        "open_interest": 3,
        "volume": 2,
-       "iv": 1.8711,
-       "delta": 0.887,
+       "iv": 2.0369,
+       "delta": 0.891,
        "quote": "ok"
       }
      ]
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
+     "days_to_expiry": 371,
      "calls": 48,
      "with_bid": 3,
      "stale": 45,
      "band_60_90": [
+      {
+       "strike": 105.0,
+       "bid": 74.15,
+       "ask": 78.0,
+       "spread_pct": 5.1,
+       "open_interest": 15,
+       "volume": 30,
+       "iv": 0.6527,
+       "delta": 0.868,
+       "quote": "ok"
+      },
       {
        "strike": 110.0,
        "bid": 106.7,
@@ -1136,15 +1170,15 @@
        "spread_pct": 4.0,
        "open_interest": 2,
        "volume": 2,
-       "iv": 1.3772,
-       "delta": 0.855,
+       "iv": 1.4909,
+       "delta": 0.857,
        "quote": "ok"
       }
      ]
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 44,
      "with_bid": 0,
      "stale": 44,
@@ -1157,16 +1191,16 @@
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
-    "strike": 175.0,
-    "days_to_expiry": 8,
+    "strike": 170.0,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
     "expiry": "2027-03-19",
-    "strike": 175.0,
-    "days_to_expiry": 99,
+    "strike": 170.0,
+    "days_to_expiry": 98,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -1175,48 +1209,36 @@
   },
   {
    "sym": "MSFT",
-   "last": 457.89,
-   "pulled_utc": "2026-12-10 11:41",
+   "last": 441.6,
+   "pulled_utc": "2026-12-11 12:24",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
+     "days_to_expiry": 188,
      "calls": 94,
      "with_bid": 2,
      "stale": 92,
-     "band_60_90": [
-      {
-       "strike": 210.0,
-       "bid": 323.65,
-       "ask": 326.35,
-       "spread_pct": 0.8,
-       "open_interest": 30,
-       "volume": 2,
-       "iv": 2.0744,
-       "delta": 0.9,
-       "quote": "ok"
-      }
-     ]
+     "band_60_90": []
     },
     {
      "expiry": "2027-07-16",
-     "days_to_expiry": 218,
-     "calls": 59,
+     "days_to_expiry": 217,
+     "calls": 61,
      "with_bid": 0,
-     "stale": 59,
+     "stale": 61,
      "band_60_90": []
     },
     {
      "expiry": "2027-08-20",
-     "days_to_expiry": 253,
-     "calls": 70,
+     "days_to_expiry": 252,
+     "calls": 76,
      "with_bid": 0,
-     "stale": 70,
+     "stale": 76,
      "band_60_90": []
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
+     "days_to_expiry": 280,
      "calls": 107,
      "with_bid": 3,
      "stale": 104,
@@ -1228,8 +1250,8 @@
        "spread_pct": 1.3,
        "open_interest": 12,
        "volume": 2,
-       "iv": 1.6216,
-       "delta": 0.891,
+       "iv": 1.8165,
+       "delta": 0.892,
        "quote": "ok"
       },
       {
@@ -1239,7 +1261,7 @@
        "spread_pct": 1.4,
        "open_interest": 21,
        "volume": 3,
-       "iv": 1.5556,
+       "iv": 1.7394,
        "delta": 0.884,
        "quote": "ok"
       },
@@ -1250,23 +1272,23 @@
        "spread_pct": 1.4,
        "open_interest": 46,
        "volume": 16,
-       "iv": 1.0633,
-       "delta": 0.879,
+       "iv": 1.2308,
+       "delta": 0.867,
        "quote": "ok"
       }
      ]
     },
     {
      "expiry": "2027-11-19",
-     "days_to_expiry": 344,
-     "calls": 68,
+     "days_to_expiry": 343,
+     "calls": 73,
      "with_bid": 0,
-     "stale": 68,
+     "stale": 73,
      "band_60_90": []
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
+     "days_to_expiry": 371,
      "calls": 94,
      "with_bid": 0,
      "stale": 94,
@@ -1274,29 +1296,29 @@
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 97,
      "with_bid": 0,
      "stale": 97,
      "band_60_90": []
     }
    ],
-   "n_contracts": 589,
+   "n_contracts": 602,
    "option": {
     "liquidity": "none"
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
-    "strike": 460.0,
-    "days_to_expiry": 8,
+    "strike": 442.5,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
-    "expiry": "2027-02-19",
-    "strike": 460.0,
-    "days_to_expiry": 71,
+    "expiry": "2027-01-29",
+    "strike": 440.0,
+    "days_to_expiry": 49,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -1305,12 +1327,12 @@
   },
   {
    "sym": "GOOGL",
-   "last": 282.54,
-   "pulled_utc": "2026-12-10 11:41",
+   "last": 271.98,
+   "pulled_utc": "2026-12-11 12:24",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
+     "days_to_expiry": 188,
      "calls": 134,
      "with_bid": 9,
      "stale": 125,
@@ -1318,7 +1340,7 @@
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
+     "days_to_expiry": 280,
      "calls": 129,
      "with_bid": 4,
      "stale": 125,
@@ -1326,45 +1348,45 @@
     },
     {
      "expiry": "2027-11-19",
-     "days_to_expiry": 344,
-     "calls": 48,
+     "days_to_expiry": 343,
+     "calls": 49,
      "with_bid": 0,
-     "stale": 48,
+     "stale": 49,
      "band_60_90": []
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
+     "days_to_expiry": 371,
      "calls": 134,
-     "with_bid": 7,
-     "stale": 127,
+     "with_bid": 6,
+     "stale": 128,
      "band_60_90": []
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 129,
      "with_bid": 7,
      "stale": 122,
      "band_60_90": []
     }
    ],
-   "n_contracts": 574,
+   "n_contracts": 575,
    "option": {
     "liquidity": "none"
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
-    "strike": 282.5,
-    "days_to_expiry": 8,
+    "strike": 272.5,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
     "expiry": "2027-02-19",
-    "strike": 285.0,
-    "days_to_expiry": 71,
+    "strike": 270.0,
+    "days_to_expiry": 70,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -1373,12 +1395,12 @@
   },
   {
    "sym": "AMZN",
-   "last": 257.55,
-   "pulled_utc": "2026-12-10 11:41",
+   "last": 249.89,
+   "pulled_utc": "2026-12-11 12:24",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
+     "days_to_expiry": 188,
      "calls": 60,
      "with_bid": 1,
      "stale": 59,
@@ -1386,7 +1408,7 @@
     },
     {
      "expiry": "2027-07-16",
-     "days_to_expiry": 218,
+     "days_to_expiry": 217,
      "calls": 58,
      "with_bid": 0,
      "stale": 58,
@@ -1394,7 +1416,7 @@
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
+     "days_to_expiry": 280,
      "calls": 50,
      "with_bid": 0,
      "stale": 50,
@@ -1402,15 +1424,15 @@
     },
     {
      "expiry": "2027-11-19",
-     "days_to_expiry": 344,
-     "calls": 44,
+     "days_to_expiry": 343,
+     "calls": 45,
      "with_bid": 0,
-     "stale": 44,
+     "stale": 45,
      "band_60_90": []
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
+     "days_to_expiry": 371,
      "calls": 59,
      "with_bid": 0,
      "stale": 59,
@@ -1418,29 +1440,29 @@
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 42,
      "with_bid": 0,
      "stale": 42,
      "band_60_90": []
     }
    ],
-   "n_contracts": 313,
+   "n_contracts": 314,
    "option": {
     "liquidity": "none"
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
-    "strike": 257.5,
-    "days_to_expiry": 8,
+    "strike": 250.0,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
     "expiry": "2027-02-19",
-    "strike": 260.0,
-    "days_to_expiry": 71,
+    "strike": 250.0,
+    "days_to_expiry": 70,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -1449,12 +1471,12 @@
   },
   {
    "sym": "META",
-   "last": 651.17,
-   "pulled_utc": "2026-12-10 11:41",
+   "last": 649.34,
+   "pulled_utc": "2026-12-11 12:24",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
+     "days_to_expiry": 188,
      "calls": 122,
      "with_bid": 5,
      "stale": 117,
@@ -1462,45 +1484,45 @@
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
-     "calls": 148,
+     "days_to_expiry": 280,
+     "calls": 149,
      "with_bid": 11,
-     "stale": 137,
+     "stale": 138,
      "band_60_90": []
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
+     "days_to_expiry": 371,
      "calls": 159,
-     "with_bid": 20,
-     "stale": 139,
+     "with_bid": 18,
+     "stale": 141,
      "band_60_90": []
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 145,
-     "with_bid": 6,
-     "stale": 139,
+     "with_bid": 5,
+     "stale": 140,
      "band_60_90": []
     }
    ],
-   "n_contracts": 574,
+   "n_contracts": 575,
    "option": {
     "liquidity": "none"
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
     "strike": 650.0,
-    "days_to_expiry": 8,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
-    "expiry": "2027-02-19",
+    "expiry": "2027-01-29",
     "strike": 650.0,
-    "days_to_expiry": 71,
+    "days_to_expiry": 49,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -1509,20 +1531,20 @@
   },
   {
    "sym": "ORCL",
-   "last": 99.35,
-   "pulled_utc": "2026-12-10 11:41",
+   "last": 96.76,
+   "pulled_utc": "2026-12-11 12:24",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
-     "calls": 62,
+     "days_to_expiry": 188,
+     "calls": 63,
      "with_bid": 0,
-     "stale": 62,
+     "stale": 63,
      "band_60_90": []
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
+     "days_to_expiry": 280,
      "calls": 48,
      "with_bid": 0,
      "stale": 48,
@@ -1530,7 +1552,7 @@
     },
     {
      "expiry": "2027-10-15",
-     "days_to_expiry": 309,
+     "days_to_expiry": 308,
      "calls": 48,
      "with_bid": 0,
      "stale": 48,
@@ -1538,38 +1560,38 @@
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
-     "calls": 62,
+     "days_to_expiry": 371,
+     "calls": 63,
      "with_bid": 0,
-     "stale": 62,
+     "stale": 63,
      "band_60_90": []
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
-     "calls": 58,
+     "days_to_expiry": 406,
+     "calls": 59,
      "with_bid": 0,
-     "stale": 58,
+     "stale": 59,
      "band_60_90": []
     }
    ],
-   "n_contracts": 278,
+   "n_contracts": 281,
    "option": {
     "liquidity": "none",
     "quote": "stale"
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
-    "strike": 99.0,
-    "days_to_expiry": 8,
+    "strike": 97.0,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
     "expiry": "2026-12-18",
-    "strike": 99.0,
-    "days_to_expiry": 8,
+    "strike": 97.0,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -1578,12 +1600,12 @@
   },
   {
    "sym": "CRWV",
-   "last": 46.94,
-   "pulled_utc": "2026-12-10 11:41",
+   "last": 43.93,
+   "pulled_utc": "2026-12-11 12:24",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
+     "days_to_expiry": 188,
      "calls": 51,
      "with_bid": 0,
      "stale": 51,
@@ -1591,7 +1613,7 @@
     },
     {
      "expiry": "2027-07-16",
-     "days_to_expiry": 218,
+     "days_to_expiry": 217,
      "calls": 14,
      "with_bid": 0,
      "stale": 14,
@@ -1599,7 +1621,7 @@
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
+     "days_to_expiry": 280,
      "calls": 50,
      "with_bid": 0,
      "stale": 50,
@@ -1607,7 +1629,7 @@
     },
     {
      "expiry": "2027-11-19",
-     "days_to_expiry": 344,
+     "days_to_expiry": 343,
      "calls": 27,
      "with_bid": 1,
      "stale": 26,
@@ -1615,7 +1637,7 @@
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
+     "days_to_expiry": 371,
      "calls": 60,
      "with_bid": 0,
      "stale": 60,
@@ -1623,7 +1645,7 @@
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 53,
      "with_bid": 0,
      "stale": 53,
@@ -1632,21 +1654,20 @@
    ],
    "n_contracts": 255,
    "option": {
-    "liquidity": "none",
-    "quote": "stale"
+    "liquidity": "none"
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
-    "strike": 47.0,
-    "days_to_expiry": 8,
+    "strike": 44.0,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
     "expiry": "2027-03-19",
-    "strike": 47.5,
-    "days_to_expiry": 99,
+    "strike": 45.0,
+    "days_to_expiry": 98,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -1655,15 +1676,15 @@
   },
   {
    "sym": "VRT",
-   "last": 185.03,
-   "pulled_utc": "2026-12-10 11:41",
+   "last": 170.46,
+   "pulled_utc": "2026-12-11 12:25",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
-     "calls": 51,
+     "days_to_expiry": 188,
+     "calls": 52,
      "with_bid": 3,
-     "stale": 48,
+     "stale": 49,
      "band_60_90": [
       {
        "strike": 115.0,
@@ -1672,8 +1693,8 @@
        "spread_pct": 3.9,
        "open_interest": 7,
        "volume": 1,
-       "iv": 0.7737,
-       "delta": 0.879,
+       "iv": 1.1646,
+       "delta": 0.819,
        "quote": "ok"
       },
       {
@@ -1683,8 +1704,8 @@
        "spread_pct": 4.5,
        "open_interest": 3,
        "volume": 1,
-       "iv": 0.7618,
-       "delta": 0.812,
+       "iv": 1.058,
+       "delta": 0.762,
        "quote": "ok"
       },
       {
@@ -1694,331 +1715,69 @@
        "spread_pct": 6.0,
        "open_interest": 2,
        "volume": 1,
-       "iv": 0.6907,
-       "delta": 0.782,
+       "iv": 0.9535,
+       "delta": 0.729,
        "quote": "ok"
       }
      ]
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
-     "calls": 44,
+     "days_to_expiry": 280,
+     "calls": 46,
      "with_bid": 0,
-     "stale": 44,
+     "stale": 46,
      "band_60_90": []
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
-     "calls": 34,
+     "days_to_expiry": 371,
+     "calls": 35,
      "with_bid": 0,
-     "stale": 34,
+     "stale": 35,
      "band_60_90": []
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 58,
-     "with_bid": 57,
-     "stale": 1,
-     "band_60_90": [
-      {
-       "strike": 90.0,
-       "bid": 111.05,
-       "ask": 114.25,
-       "spread_pct": 2.8,
-       "open_interest": 60,
-       "volume": 4,
-       "iv": 0.9736,
-       "delta": 0.896,
-       "quote": "ok"
-      },
-      {
-       "strike": 105.0,
-       "bid": 100.1,
-       "ask": 103.5,
-       "spread_pct": 3.3,
-       "open_interest": 43,
-       "volume": 1,
-       "iv": 0.9124,
-       "delta": 0.868,
-       "quote": "ok"
-      },
-      {
-       "strike": 110.0,
-       "bid": 96.65,
-       "ask": 100.5,
-       "spread_pct": 3.9,
-       "open_interest": 20,
-       "volume": 10,
-       "iv": 0.9002,
-       "delta": 0.858,
-       "quote": "ok"
-      },
-      {
-       "strike": 115.0,
-       "bid": 93.55,
-       "ask": 97.2,
-       "spread_pct": 3.8,
-       "open_interest": 52,
-       "volume": 1,
-       "iv": 0.8877,
-       "delta": 0.847,
-       "quote": "ok"
-      },
-      {
-       "strike": 120.0,
-       "bid": 90.2,
-       "ask": 93.95,
-       "spread_pct": 4.1,
-       "open_interest": 38,
-       "volume": 1,
-       "iv": 0.8725,
-       "delta": 0.836,
-       "quote": "ok"
-      },
-      {
-       "strike": 125.0,
-       "bid": 87.05,
-       "ask": 90.4,
-       "spread_pct": 3.8,
-       "open_interest": 246,
-       "volume": 4,
-       "iv": 0.8558,
-       "delta": 0.825,
-       "quote": "ok"
-      },
-      {
-       "strike": 130.0,
-       "bid": 84.0,
-       "ask": 87.9,
-       "spread_pct": 4.5,
-       "open_interest": 86,
-       "volume": 1,
-       "iv": 0.8493,
-       "delta": 0.814,
-       "quote": "ok"
-      },
-      {
-       "strike": 135.0,
-       "bid": 81.1,
-       "ask": 84.75,
-       "spread_pct": 4.4,
-       "open_interest": 54,
-       "volume": 1,
-       "iv": 0.8373,
-       "delta": 0.802,
-       "quote": "ok"
-      },
-      {
-       "strike": 140.0,
-       "bid": 78.0,
-       "ask": 81.45,
-       "spread_pct": 4.3,
-       "open_interest": 110,
-       "volume": 5,
-       "iv": 0.8217,
-       "delta": 0.79,
-       "quote": "ok"
-      },
-      {
-       "strike": 145.0,
-       "bid": 75.15,
-       "ask": 79.1,
-       "spread_pct": 5.1,
-       "open_interest": 67,
-       "volume": 4,
-       "iv": 0.8157,
-       "delta": 0.778,
-       "quote": "ok"
-      },
-      {
-       "strike": 150.0,
-       "bid": 72.65,
-       "ask": 76.45,
-       "spread_pct": 5.1,
-       "open_interest": 296,
-       "volume": 4,
-       "iv": 0.8091,
-       "delta": 0.766,
-       "quote": "ok"
-      },
-      {
-       "strike": 155.0,
-       "bid": 69.65,
-       "ask": 73.5,
-       "spread_pct": 5.4,
-       "open_interest": 78,
-       "volume": 1,
-       "iv": 0.7954,
-       "delta": 0.753,
-       "quote": "ok"
-      },
-      {
-       "strike": 160.0,
-       "bid": 67.1,
-       "ask": 71.1,
-       "spread_pct": 5.8,
-       "open_interest": 166,
-       "volume": 1,
-       "iv": 0.7889,
-       "delta": 0.74,
-       "quote": "ok"
-      },
-      {
-       "strike": 165.0,
-       "bid": 64.95,
-       "ask": 68.7,
-       "spread_pct": 5.6,
-       "open_interest": 70,
-       "volume": 1,
-       "iv": 0.7845,
-       "delta": 0.728,
-       "quote": "ok"
-      },
-      {
-       "strike": 170.0,
-       "bid": 62.6,
-       "ask": 66.35,
-       "spread_pct": 5.8,
-       "open_interest": 92,
-       "volume": 1,
-       "iv": 0.7783,
-       "delta": 0.715,
-       "quote": "ok"
-      },
-      {
-       "strike": 175.0,
-       "bid": 60.1,
-       "ask": 64.0,
-       "spread_pct": 6.3,
-       "open_interest": 158,
-       "volume": 2,
-       "iv": 0.7702,
-       "delta": 0.702,
-       "quote": "ok"
-      },
-      {
-       "strike": 180.0,
-       "bid": 57.9,
-       "ask": 61.75,
-       "spread_pct": 6.4,
-       "open_interest": 279,
-       "volume": 5,
-       "iv": 0.7643,
-       "delta": 0.689,
-       "quote": "ok"
-      },
-      {
-       "strike": 185.0,
-       "bid": 55.75,
-       "ask": 59.5,
-       "spread_pct": 6.5,
-       "open_interest": 78,
-       "volume": 1,
-       "iv": 0.7579,
-       "delta": 0.676,
-       "quote": "ok"
-      },
-      {
-       "strike": 190.0,
-       "bid": 53.5,
-       "ask": 57.5,
-       "spread_pct": 7.2,
-       "open_interest": 117,
-       "volume": 2,
-       "iv": 0.752,
-       "delta": 0.663,
-       "quote": "ok"
-      },
-      {
-       "strike": 195.0,
-       "bid": 51.5,
-       "ask": 54.8,
-       "spread_pct": 6.2,
-       "open_interest": 598,
-       "volume": 2,
-       "iv": 0.7424,
-       "delta": 0.649,
-       "quote": "ok"
-      },
-      {
-       "strike": 200.0,
-       "bid": 49.95,
-       "ask": 52.85,
-       "spread_pct": 5.6,
-       "open_interest": 619,
-       "volume": 7,
-       "iv": 0.7402,
-       "delta": 0.636,
-       "quote": "ok"
-      },
-      {
-       "strike": 210.0,
-       "bid": 45.7,
-       "ask": 49.7,
-       "spread_pct": 8.4,
-       "open_interest": 246,
-       "volume": 1,
-       "iv": 0.7311,
-       "delta": 0.61,
-       "quote": "ok"
-      }
-     ]
+     "with_bid": 1,
+     "stale": 57,
+     "band_60_90": []
     }
    ],
-   "n_contracts": 187,
+   "n_contracts": 191,
    "option": {
     "expiry": "2027-06-17",
-    "strike": 135.0,
-    "bid": 63.55,
-    "ask": 66.5,
-    "open_interest": 3,
+    "strike": 115.0,
+    "bid": 77.2,
+    "ask": 80.3,
+    "open_interest": 7,
     "volume": 1,
-    "days_to_expiry": 189,
+    "days_to_expiry": 188,
     "quote": "ok",
-    "mid": 65.03,
-    "spread_pct": 4.5,
-    "iv": 0.7618,
+    "mid": 78.75,
+    "spread_pct": 3.9,
+    "iv": 1.1646,
     "iv_source": "chain",
-    "delta": 0.812,
-    "cost_usd": 6650.0,
-    "breakeven": 201.5,
-    "breakeven_pct_above_last": 8.9,
+    "delta": 0.819,
+    "cost_usd": 8030.0,
+    "breakeven": 195.3,
+    "breakeven_pct_above_last": 14.6,
     "liquidity": "thin"
-   },
-   "option_alt": {
-    "expiry": "2028-01-21",
-    "strike": 200.0,
-    "bid": 49.95,
-    "ask": 52.85,
-    "open_interest": 619,
-    "volume": 7,
-    "days_to_expiry": 407,
-    "quote": "ok",
-    "mid": 51.4,
-    "spread_pct": 5.6,
-    "iv": 0.7402,
-    "iv_source": "chain",
-    "delta": 0.636,
-    "cost_usd": 5285.0,
-    "breakeven": 252.85,
-    "breakeven_pct_above_last": 36.7,
-    "liquidity": "ok"
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
-    "strike": 185.0,
-    "days_to_expiry": 8,
+    "strike": 170.0,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
     "expiry": "2027-02-19",
-    "strike": 185.0,
-    "days_to_expiry": 71,
+    "strike": 170.0,
+    "days_to_expiry": 70,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
@@ -2027,12 +1786,12 @@
   },
   {
    "sym": "SYF",
-   "last": 65.72,
-   "pulled_utc": "2026-12-10 11:41",
+   "last": 63.32,
+   "pulled_utc": "2026-12-11 12:25",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 189,
+     "days_to_expiry": 188,
      "calls": 15,
      "with_bid": 2,
      "stale": 13,
@@ -2044,8 +1803,8 @@
        "spread_pct": 9.5,
        "open_interest": 2,
        "volume": 0,
-       "iv": 1.4025,
-       "delta": 0.86,
+       "iv": 1.5964,
+       "delta": 0.853,
        "quote": "ok"
       },
       {
@@ -2055,15 +1814,15 @@
        "spread_pct": 11.3,
        "open_interest": 10,
        "volume": 0,
-       "iv": 1.0341,
-       "delta": 0.779,
+       "iv": 1.165,
+       "delta": 0.766,
        "quote": "ok"
       }
      ]
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 281,
+     "days_to_expiry": 280,
      "calls": 10,
      "with_bid": 3,
      "stale": 7,
@@ -2071,27 +1830,15 @@
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 372,
-     "calls": 5,
-     "with_bid": 1,
-     "stale": 4,
-     "band_60_90": [
-      {
-       "strike": 60.0,
-       "bid": 11.7,
-       "ask": 13.9,
-       "spread_pct": 17.2,
-       "open_interest": 10,
-       "volume": 0,
-       "iv": 0.4296,
-       "delta": 0.699,
-       "quote": "ok"
-      }
-     ]
+     "days_to_expiry": 371,
+     "calls": 7,
+     "with_bid": 0,
+     "stale": 7,
+     "band_60_90": []
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 407,
+     "days_to_expiry": 406,
      "calls": 31,
      "with_bid": 5,
      "stale": 26,
@@ -2103,8 +1850,8 @@
        "spread_pct": 10.9,
        "open_interest": 4,
        "volume": 0,
-       "iv": 1.5061,
-       "delta": 0.889,
+       "iv": 1.6693,
+       "delta": 0.893,
        "quote": "ok"
       },
       {
@@ -2114,8 +1861,8 @@
        "spread_pct": 11.4,
        "open_interest": 14,
        "volume": 5,
-       "iv": 1.4263,
-       "delta": 0.876,
+       "iv": 1.5747,
+       "delta": 0.88,
        "quote": "ok"
       },
       {
@@ -2125,8 +1872,8 @@
        "spread_pct": 10.9,
        "open_interest": 0,
        "volume": 1,
-       "iv": 0.6771,
-       "delta": 0.848,
+       "iv": 0.7898,
+       "delta": 0.829,
        "quote": "ok"
       },
       {
@@ -2136,7 +1883,7 @@
        "spread_pct": 12.8,
        "open_interest": 1,
        "volume": 0,
-       "iv": 1.1226,
+       "iv": 1.2279,
        "delta": 0.817,
        "quote": "ok"
       },
@@ -2147,15 +1894,15 @@
        "spread_pct": 16.1,
        "open_interest": 2,
        "volume": 1,
-       "iv": 0.6552,
-       "delta": 0.727,
+       "iv": 0.7268,
+       "delta": 0.715,
        "quote": "ok"
       }
      ]
     },
     {
      "expiry": "2028-02-18",
-     "days_to_expiry": 435,
+     "days_to_expiry": 434,
      "calls": 4,
      "with_bid": 2,
      "stale": 2,
@@ -2167,14 +1914,14 @@
        "spread_pct": 16.5,
        "open_interest": 1,
        "volume": 1,
-       "iv": 0.6243,
-       "delta": 0.833,
+       "iv": 0.7245,
+       "delta": 0.813,
        "quote": "ok"
       }
      ]
     }
    ],
-   "n_contracts": 65,
+   "n_contracts": 67,
    "option": {
     "expiry": "2027-06-17",
     "strike": 50.0,
@@ -2182,16 +1929,16 @@
     "ask": 27.2,
     "open_interest": 10,
     "volume": 0,
-    "days_to_expiry": 189,
+    "days_to_expiry": 188,
     "quote": "ok",
     "mid": 25.75,
     "spread_pct": 11.3,
-    "iv": 1.0341,
+    "iv": 1.165,
     "iv_source": "chain",
-    "delta": 0.779,
+    "delta": 0.766,
     "cost_usd": 2720.0,
     "breakeven": 77.2,
-    "breakeven_pct_above_last": 17.5,
+    "breakeven_pct_above_last": 21.9,
     "liquidity": "thin"
    },
    "option_alt": {
@@ -2201,30 +1948,30 @@
     "ask": 46.5,
     "open_interest": 14,
     "volume": 5,
-    "days_to_expiry": 407,
+    "days_to_expiry": 406,
     "quote": "ok",
     "mid": 44.0,
     "spread_pct": 11.4,
-    "iv": 1.4263,
+    "iv": 1.5747,
     "iv_source": "chain",
-    "delta": 0.876,
+    "delta": 0.88,
     "cost_usd": 4650.0,
     "breakeven": 84.0,
-    "breakeven_pct_above_last": 27.8,
+    "breakeven_pct_above_last": 32.7,
     "liquidity": "thin"
    },
    "atm_nearest_monthly": {
     "expiry": "2026-12-18",
-    "strike": 65.0,
-    "days_to_expiry": 8,
+    "strike": 62.5,
+    "days_to_expiry": 7,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null
    },
    "atm_after_earnings": {
     "expiry": "2027-03-19",
-    "strike": 65.0,
-    "days_to_expiry": 99,
+    "strike": 62.5,
+    "days_to_expiry": 98,
     "call_iv": null,
     "put_iv": null,
     "atm_iv": null

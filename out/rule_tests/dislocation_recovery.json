@@ -1,16 +1,16 @@
 {
  "meta": {
-  "asof": "2026-12-09",
-  "generated_utc": "2026-12-10 11:49",
+  "asof": "2026-12-10",
+  "generated_utc": "2026-12-11 12:32",
   "events_rule": "one-day drop of 10%+ on 2.5x+ the prior 20-day volume, at least 20 sessions apart per stock, with 60 sessions after",
   "survivorship": "Universe = today's S&P 500 and 400 plus former S&P 500 members Yahoo still has prices for; a point-in-time S&P 500 line is shown. It cannot fix: former members Yahoo no longer carries (disproportionately failures, so recovery rates are flattered) and former S&P 400 members."
  },
  "all": {
-  "n": 2717,
-  "stocks": 739,
-  "median_gap_recovered_5d": 0.008,
+  "n": 2718,
+  "stocks": 740,
+  "median_gap_recovered_5d": 0.007,
   "mean_gap_recovered_5d": 0.004,
-  "median_gap_recovered_10d": 0.028,
+  "median_gap_recovered_10d": 0.027,
   "mean_gap_recovered_10d": 0.026,
   "median_gap_recovered_20d": 0.066,
   "mean_gap_recovered_20d": 0.082,
@@ -24,7 +24,7 @@
    "pct_closed_60d": 73.8
   },
   "not_fast": {
-   "n": 2072,
+   "n": 2073,
    "pct_closed_60d": 27.4
   },
   "fast_minus_not_pts": 46.4,
@@ -45,25 +45,25 @@
   }
  },
  "sp500_point_in_time": {
-  "n": 1006,
-  "stocks": 393,
+  "n": 1007,
+  "stocks": 394,
   "median_gap_recovered_5d": -0.009,
   "mean_gap_recovered_5d": -0.018,
-  "median_gap_recovered_10d": 0.022,
+  "median_gap_recovered_10d": 0.021,
   "mean_gap_recovered_10d": 0.0,
-  "median_gap_recovered_20d": 0.079,
+  "median_gap_recovered_20d": 0.078,
   "mean_gap_recovered_20d": 0.07,
-  "median_gap_recovered_40d": 0.087,
+  "median_gap_recovered_40d": 0.086,
   "mean_gap_recovered_40d": 0.113,
-  "median_gap_recovered_60d": 0.198,
-  "mean_gap_recovered_60d": 0.247,
+  "median_gap_recovered_60d": 0.197,
+  "mean_gap_recovered_60d": 0.246,
   "pct_fully_closed_60d": 33.4,
   "fast": {
    "n": 217,
    "pct_closed_60d": 67.3
   },
   "not_fast": {
-   "n": 789,
+   "n": 790,
    "pct_closed_60d": 24.1
   },
   "fast_minus_not_pts": 43.2,
@@ -84,6 +84,6 @@
   }
  },
  "verdict": "WORKS",
- "summary": "2717 drops: 38.4% closed the gap within 60 sessions; fast recoveries on volume closed 73.8% vs 27.4% (difference 46.4 pts, clustered t 17.0): WORKS. Caution: an event that has already recovered a third of the gap has less distance left, so it closes more often even in a random walk (synthetic random-walk prices in the offline test gave a similar gap); the volume_control line, -0.4 pts with t -0.08, is the cleaner test of the volume part.",
+ "summary": "2718 drops: 38.4% closed the gap within 60 sessions; fast recoveries on volume closed 73.8% vs 27.4% (difference 46.4 pts, clustered t 17.0): WORKS. Caution: an event that has already recovered a third of the gap has less distance left, so it closes more often even in a random walk (synthetic random-walk prices in the offline test gave a similar gap); the volume_control line, -0.4 pts with t -0.08, is the cleaner test of the volume part.",
  "verdict_convention": "screen.py's WORKS / NOT SHOWN / HURTS (the spec's UNCLEAR = NOT SHOWN, FAILS = HURTS)"
 }

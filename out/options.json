@@ -1,382 +1,88 @@
 {
- "asof": "2026-12-09",
- "generated_utc": "2026-12-10 11:40",
+ "asof": "2026-12-10",
+ "generated_utc": "2026-12-11 12:23",
  "source": "Yahoo via yfinance",
  "rules": "Calls 180-460 days out. Chosen: delta 0.75-0.85, bid > 0, expiry nearest 274 days, then highest open interest. ok = open interest >= 100 and spread <= 8% of mid; thin = fails either; none = no qualifying contract. option_alt (when thin) = most liquid call with delta 0.6-0.9. Delta is Black-Scholes, rate 0.04, dividends ignored; iv from the chain when 0.05-3, else solved from the mid. Bid and ask both 0: quote stale, lastPrice is never used for prices. fits_slot from ask x 100: up to SLOT_USD true, up to SLOT_STRETCH stretch, above it false.",
  "targets": [
   "AVAV",
-  "GNRC",
-  "FFIV",
-  "SNPS",
-  "DOCS",
   "OC",
-  "NTNX",
-  "DOCU",
-  "ELF",
+  "GWRE",
+  "OKTA",
   "HAE",
-  "STRL",
-  "RMBS",
-  "GOOG",
-  "GOOGL",
-  "FE",
+  "MCK",
+  "LH",
   "EXLS",
-  "EME",
   "CRS",
   "P",
-  "APP",
-  "BWXT",
+  "VTR",
+  "MA",
+  "V",
   "SANM",
   "OGE",
-  "REXR",
-  "ARWR",
-  "DELL",
-  "GWRE",
+  "AAON",
+  "NDAQ",
   "CHWY",
-  "VIAV",
   "VRT",
   "TFX",
   "SMCI",
   "FN",
   "HPE",
+  "DELL",
   "FLEX",
-  "MCK",
   "NBIX",
   "ALSN",
   "BTSG",
-  "EOG"
+  "EOG",
+  "MAR",
+  "ALL",
+  "URI",
+  "AFL",
+  "ROP",
+  "APP",
+  "TOST",
+  "ABNB",
+  "JPM",
+  "TMUS",
+  "MET"
  ],
  "liquidity_counts": {
-  "none": 27,
-  "thin": 12
+  "none": 21,
+  "thin": 17,
+  "ok": 1
  },
  "notes": [],
  "names": {
   "AVAV": {
    "sym": "AVAV",
-   "last": 140.05,
-   "pulled_utc": "2026-12-10 11:39",
+   "last": 139.84,
+   "pulled_utc": "2026-12-11 12:22",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 190,
-     "calls": 28,
+     "days_to_expiry": 189,
+     "calls": 29,
      "with_bid": 0,
-     "stale": 28,
+     "stale": 29,
      "band_60_90": []
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 408,
+     "days_to_expiry": 407,
      "calls": 68,
-     "with_bid": 2,
-     "stale": 65,
+     "with_bid": 1,
+     "stale": 66,
      "band_60_90": []
     }
    ],
-   "n_contracts": 96,
-   "option": {
-    "liquidity": "none"
-   }
-  },
-  "GNRC": {
-   "sym": "GNRC",
-   "last": 221.83,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
-    {
-     "expiry": "2027-08-20",
-     "days_to_expiry": 254,
-     "calls": 41,
-     "with_bid": 7,
-     "stale": 34,
-     "band_60_90": [
-      {
-       "strike": 140.0,
-       "bid": 91.8,
-       "ask": 95.0,
-       "spread_pct": 3.4,
-       "open_interest": 2,
-       "volume": 1,
-       "iv": 0.6816,
-       "delta": 0.873,
-       "quote": "ok"
-      }
-     ]
-    },
-    {
-     "expiry": "2027-11-19",
-     "days_to_expiry": 345,
-     "calls": 41,
-     "with_bid": 6,
-     "stale": 35,
-     "band_60_90": [
-      {
-       "strike": 230.0,
-       "bid": 47.8,
-       "ask": 52.0,
-       "spread_pct": 8.4,
-       "open_interest": 2,
-       "volume": 1,
-       "iv": 0.6244,
-       "delta": 0.62,
-       "quote": "ok"
-      }
-     ]
-    },
-    {
-     "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 49,
-     "with_bid": 5,
-     "stale": 44,
-     "band_60_90": []
-    }
-   ],
-   "n_contracts": 131,
-   "option": {
-    "liquidity": "none"
-   }
-  },
-  "FFIV": {
-   "sym": "FFIV",
-   "last": 401.31,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
-    {
-     "expiry": "2027-07-16",
-     "days_to_expiry": 219,
-     "calls": 8,
-     "with_bid": 0,
-     "stale": 8,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-08-20",
-     "days_to_expiry": 254,
-     "calls": 40,
-     "with_bid": 6,
-     "stale": 34,
-     "band_60_90": [
-      {
-       "strike": 220.0,
-       "bid": 246.0,
-       "ask": 250.6,
-       "spread_pct": 1.9,
-       "open_interest": 4,
-       "volume": 1,
-       "iv": 1.4751,
-       "delta": 0.87,
-       "quote": "ok"
-      }
-     ]
-    },
-    {
-     "expiry": "2027-11-19",
-     "days_to_expiry": 345,
-     "calls": 43,
-     "with_bid": 3,
-     "stale": 40,
-     "band_60_90": []
-    }
-   ],
-   "n_contracts": 91,
-   "option": {
-    "liquidity": "none"
-   }
-  },
-  "SNPS": {
-   "sym": "SNPS",
-   "last": 457.33,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
-    {
-     "expiry": "2027-06-17",
-     "days_to_expiry": 190,
-     "calls": 49,
-     "with_bid": 6,
-     "stale": 43,
-     "band_60_90": [
-      {
-       "strike": 340.0,
-       "bid": 136.1,
-       "ask": 143.3,
-       "spread_pct": 5.2,
-       "open_interest": 2,
-       "volume": 1,
-       "iv": 0.5731,
-       "delta": 0.835,
-       "quote": "ok"
-      }
-     ]
-    },
-    {
-     "expiry": "2027-09-17",
-     "days_to_expiry": 282,
-     "calls": 45,
-     "with_bid": 9,
-     "stale": 36,
-     "band_60_90": [
-      {
-       "strike": 320.0,
-       "bid": 159.0,
-       "ask": 167.0,
-       "spread_pct": 4.9,
-       "open_interest": 2,
-       "volume": 1,
-       "iv": 0.5633,
-       "delta": 0.849,
-       "quote": "ok"
-      },
-      {
-       "strike": 370.0,
-       "bid": 125.0,
-       "ask": 133.8,
-       "spread_pct": 6.8,
-       "open_interest": 8,
-       "volume": 1,
-       "iv": 0.5454,
-       "delta": 0.772,
-       "quote": "ok"
-      },
-      {
-       "strike": 380.0,
-       "bid": 121.0,
-       "ask": 127.0,
-       "spread_pct": 4.8,
-       "open_interest": 9,
-       "volume": 1,
-       "iv": 0.5476,
-       "delta": 0.755,
-       "quote": "ok"
-      },
-      {
-       "strike": 420.0,
-       "bid": 78.2,
-       "ask": 83.4,
-       "spread_pct": 6.4,
-       "open_interest": 4,
-       "volume": 3,
-       "iv": 0.4118,
-       "delta": 0.692,
-       "quote": "ok"
-      }
-     ]
-    },
-    {
-     "expiry": "2027-12-17",
-     "days_to_expiry": 373,
-     "calls": 11,
-     "with_bid": 0,
-     "stale": 11,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 54,
-     "with_bid": 8,
-     "stale": 46,
-     "band_60_90": [
-      {
-       "strike": 310.0,
-       "bid": 177.0,
-       "ask": 186.0,
-       "spread_pct": 5.0,
-       "open_interest": 19,
-       "volume": 2,
-       "iv": 0.5658,
-       "delta": 0.847,
-       "quote": "ok"
-      },
-      {
-       "strike": 330.0,
-       "bid": 139.0,
-       "ask": 146.0,
-       "spread_pct": 4.9,
-       "open_interest": 0,
-       "volume": 1,
-       "iv": 0.3843,
-       "delta": 0.868,
-       "quote": "ok"
-      }
-     ]
-    }
-   ],
-   "n_contracts": 159,
-   "option": {
-    "expiry": "2027-09-17",
-    "strike": 380.0,
-    "bid": 121.0,
-    "ask": 127.0,
-    "open_interest": 9,
-    "volume": 1,
-    "days_to_expiry": 282,
-    "quote": "ok",
-    "mid": 124.0,
-    "spread_pct": 4.8,
-    "iv": 0.5476,
-    "iv_source": "chain",
-    "delta": 0.755,
-    "cost_usd": 12700.0,
-    "breakeven": 507.0,
-    "breakeven_pct_above_last": 10.9,
-    "liquidity": "thin"
-   },
-   "option_alt": {
-    "expiry": "2028-01-21",
-    "strike": 310.0,
-    "bid": 177.0,
-    "ask": 186.0,
-    "open_interest": 19,
-    "volume": 2,
-    "days_to_expiry": 408,
-    "quote": "ok",
-    "mid": 181.5,
-    "spread_pct": 5.0,
-    "iv": 0.5658,
-    "iv_source": "chain",
-    "delta": 0.847,
-    "cost_usd": 18600.0,
-    "breakeven": 496.0,
-    "breakeven_pct_above_last": 8.5,
-    "liquidity": "thin"
-   }
-  },
-  "DOCS": {
-   "sym": "DOCS",
-   "last": 29.75,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
-    {
-     "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 39,
-     "with_bid": 5,
-     "stale": 32,
-     "band_60_90": [
-      {
-       "strike": 27.5,
-       "bid": 8.5,
-       "ask": 10.1,
-       "spread_pct": 17.2,
-       "open_interest": 0,
-       "volume": 10,
-       "iv": 0.6881,
-       "delta": 0.703,
-       "quote": "ok"
-      }
-     ]
-    }
-   ],
-   "n_contracts": 39,
+   "n_contracts": 97,
    "option": {
     "liquidity": "none"
    }
   },
   "OC": {
    "sym": "OC",
-   "last": 136.99,
-   "pulled_utc": "2026-12-10 11:39",
+   "last": 130.18,
+   "pulled_utc": "2026-12-11 12:22",
    "expiries_in_window": [],
    "n_contracts": 0,
    "option": {
@@ -384,152 +90,225 @@
    },
    "note": "no expiry 180 to 460 days out"
   },
-  "NTNX": {
-   "sym": "NTNX",
-   "last": 47.68,
-   "pulled_utc": "2026-12-10 11:39",
+  "GWRE": {
+   "sym": "GWRE",
+   "last": 132.5,
+   "pulled_utc": "2026-12-11 12:22",
    "expiries_in_window": [
     {
      "expiry": "2027-07-16",
-     "days_to_expiry": 219,
-     "calls": 13,
+     "days_to_expiry": 218,
+     "calls": 7,
      "with_bid": 0,
-     "stale": 13,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-08-20",
-     "days_to_expiry": 254,
-     "calls": 8,
-     "with_bid": 1,
      "stale": 7,
      "band_60_90": []
     },
     {
-     "expiry": "2027-09-17",
-     "days_to_expiry": 282,
-     "calls": 12,
-     "with_bid": 1,
-     "stale": 11,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 36,
-     "with_bid": 4,
-     "stale": 32,
-     "band_60_90": [
-      {
-       "strike": 67.5,
-       "bid": 15.5,
-       "ask": 20.5,
-       "spread_pct": 27.8,
-       "open_interest": 18,
-       "volume": 15,
-       "iv": 1.1854,
-       "delta": 0.65,
-       "quote": "ok"
-      }
-     ]
-    }
-   ],
-   "n_contracts": 69,
-   "option": {
-    "liquidity": "none"
-   }
-  },
-  "DOCU": {
-   "sym": "DOCU",
-   "last": 84.32,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
-    {
-     "expiry": "2027-06-17",
-     "days_to_expiry": 190,
-     "calls": 36,
-     "with_bid": 3,
-     "stale": 33,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-09-17",
-     "days_to_expiry": 282,
-     "calls": 23,
-     "with_bid": 0,
-     "stale": 23,
+     "expiry": "2027-11-19",
+     "days_to_expiry": 344,
+     "calls": 17,
+     "with_bid": 2,
+     "stale": 15,
      "band_60_90": []
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 373,
-     "calls": 39,
-     "with_bid": 4,
-     "stale": 35,
+     "days_to_expiry": 372,
+     "calls": 30,
+     "with_bid": 12,
+     "stale": 18,
      "band_60_90": [
       {
-       "strike": 57.5,
-       "bid": 30.5,
-       "ask": 34.0,
-       "spread_pct": 10.9,
-       "open_interest": 7,
+       "strike": 105.0,
+       "bid": 95.3,
+       "ask": 99.5,
+       "spread_pct": 4.3,
+       "open_interest": 0,
+       "volume": 0,
+       "iv": 2.0592,
+       "delta": 0.879,
+       "quote": "ok"
+      },
+      {
+       "strike": 120.0,
+       "bid": 61.5,
+       "ask": 66.0,
+       "spread_pct": 7.1,
+       "open_interest": 5,
+       "volume": 4,
+       "iv": 1.1963,
+       "delta": 0.764,
+       "quote": "ok"
+      },
+      {
+       "strike": 130.0,
+       "bid": 47.6,
+       "ask": 52.0,
+       "spread_pct": 8.8,
+       "open_interest": 4,
+       "volume": 2,
+       "iv": 0.9538,
+       "delta": 0.707,
+       "quote": "ok"
+      },
+      {
+       "strike": 145.0,
+       "bid": 48.0,
+       "ask": 52.5,
+       "spread_pct": 9.0,
+       "open_interest": 2,
        "volume": 1,
-       "iv": 0.5457,
-       "delta": 0.852,
+       "iv": 1.0556,
+       "delta": 0.687,
+       "quote": "ok"
+      },
+      {
+       "strike": 155.0,
+       "bid": 64.0,
+       "ask": 68.5,
+       "spread_pct": 6.8,
+       "open_interest": 5,
+       "volume": 3,
+       "iv": 1.4525,
+       "delta": 0.743,
+       "quote": "ok"
+      },
+      {
+       "strike": 175.0,
+       "bid": 54.0,
+       "ask": 59.0,
+       "spread_pct": 8.8,
+       "open_interest": 1,
+       "volume": 1,
+       "iv": 1.3255,
+       "delta": 0.689,
        "quote": "ok"
       }
      ]
+    }
+   ],
+   "n_contracts": 54,
+   "option": {
+    "expiry": "2027-12-17",
+    "strike": 120.0,
+    "bid": 61.5,
+    "ask": 66.0,
+    "open_interest": 5,
+    "volume": 4,
+    "days_to_expiry": 372,
+    "quote": "ok",
+    "mid": 63.75,
+    "spread_pct": 7.1,
+    "iv": 1.1963,
+    "iv_source": "chain",
+    "delta": 0.764,
+    "cost_usd": 6600.0,
+    "breakeven": 186.0,
+    "breakeven_pct_above_last": 40.4,
+    "liquidity": "thin"
+   },
+   "option_alt": {
+    "expiry": "2027-12-17",
+    "strike": 155.0,
+    "bid": 64.0,
+    "ask": 68.5,
+    "open_interest": 5,
+    "volume": 3,
+    "days_to_expiry": 372,
+    "quote": "ok",
+    "mid": 66.25,
+    "spread_pct": 6.8,
+    "iv": 1.4525,
+    "iv_source": "chain",
+    "delta": 0.743,
+    "cost_usd": 6850.0,
+    "breakeven": 223.5,
+    "breakeven_pct_above_last": 68.7,
+    "liquidity": "thin"
+   }
+  },
+  "OKTA": {
+   "sym": "OKTA",
+   "last": 196.28,
+   "pulled_utc": "2026-12-11 12:22",
+   "expiries_in_window": [
+    {
+     "expiry": "2027-06-17",
+     "days_to_expiry": 189,
+     "calls": 63,
+     "with_bid": 6,
+     "stale": 57,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-09-17",
+     "days_to_expiry": 281,
+     "calls": 40,
+     "with_bid": 1,
+     "stale": 39,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-12-17",
+     "days_to_expiry": 372,
+     "calls": 59,
+     "with_bid": 8,
+     "stale": 51,
+     "band_60_90": []
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 36,
-     "with_bid": 1,
-     "stale": 35,
-     "band_60_90": []
+     "days_to_expiry": 407,
+     "calls": 62,
+     "with_bid": 8,
+     "stale": 54,
+     "band_60_90": [
+      {
+       "strike": 92.5,
+       "bid": 130.5,
+       "ask": 135.0,
+       "spread_pct": 3.4,
+       "open_interest": 29,
+       "volume": 1,
+       "iv": 1.2723,
+       "delta": 0.897,
+       "quote": "ok"
+      },
+      {
+       "strike": 97.5,
+       "bid": 121.5,
+       "ask": 124.95,
+       "spread_pct": 2.8,
+       "open_interest": 204,
+       "volume": 3,
+       "iv": 1.0942,
+       "delta": 0.889,
+       "quote": "ok"
+      }
+     ]
     }
    ],
-   "n_contracts": 134,
+   "n_contracts": 224,
    "option": {
     "liquidity": "none"
    }
   },
-  "ELF": {
-   "sym": "ELF",
-   "last": 122.66,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
-    {
-     "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 36,
-     "with_bid": 0,
-     "stale": 36,
-     "band_60_90": []
-    }
-   ],
-   "n_contracts": 36,
-   "option": {
-    "liquidity": "none",
-    "quote": "stale"
-   }
-  },
   "HAE": {
    "sym": "HAE",
-   "last": 125.73,
-   "pulled_utc": "2026-12-10 11:39",
+   "last": 124.96,
+   "pulled_utc": "2026-12-11 12:22",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 190,
-     "calls": 5,
+     "days_to_expiry": 189,
+     "calls": 6,
      "with_bid": 0,
-     "stale": 5,
+     "stale": 6,
      "band_60_90": []
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 408,
+     "days_to_expiry": 407,
      "calls": 27,
      "with_bid": 10,
      "stale": 17,
@@ -541,370 +320,143 @@
        "spread_pct": 13.7,
        "open_interest": 15,
        "volume": 2,
-       "iv": 0.453,
-       "delta": 0.635,
+       "iv": 0.4626,
+       "delta": 0.631,
        "quote": "ok"
       }
      ]
     }
    ],
-   "n_contracts": 32,
+   "n_contracts": 33,
    "option": {
     "liquidity": "none"
    }
   },
-  "STRL": {
-   "sym": "STRL",
-   "last": 298.91,
-   "pulled_utc": "2026-12-10 11:39",
+  "MCK": {
+   "sym": "MCK",
+   "last": 1081.65,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 190,
-     "calls": 51,
-     "with_bid": 0,
-     "stale": 51,
+     "days_to_expiry": 189,
+     "calls": 49,
+     "with_bid": 9,
+     "stale": 40,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-09-17",
+     "days_to_expiry": 281,
+     "calls": 30,
+     "with_bid": 3,
+     "stale": 27,
      "band_60_90": []
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 373,
-     "calls": 28,
+     "days_to_expiry": 372,
+     "calls": 21,
      "with_bid": 0,
-     "stale": 28,
+     "stale": 21,
      "band_60_90": []
-    }
-   ],
-   "n_contracts": 79,
-   "option": {
-    "liquidity": "none",
-    "quote": "stale"
-   }
-  },
-  "RMBS": {
-   "sym": "RMBS",
-   "last": 81.94,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
+    },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 43,
-     "with_bid": 5,
-     "stale": 38,
+     "days_to_expiry": 407,
+     "calls": 77,
+     "with_bid": 25,
+     "stale": 52,
      "band_60_90": [
       {
-       "strike": 55.0,
-       "bid": 39.5,
-       "ask": 44.1,
-       "spread_pct": 11.0,
-       "open_interest": 9,
-       "volume": 3,
-       "iv": 0.9566,
-       "delta": 0.827,
+       "strike": 750.0,
+       "bid": 375.0,
+       "ask": 384.0,
+       "spread_pct": 2.4,
+       "open_interest": 0,
+       "volume": 1,
+       "iv": 0.4464,
+       "delta": 0.866,
        "quote": "ok"
       },
       {
-       "strike": 82.5,
-       "bid": 26.0,
-       "ask": 30.5,
-       "spread_pct": 15.9,
-       "open_interest": 8,
-       "volume": 1,
-       "iv": 0.8503,
-       "delta": 0.689,
+       "strike": 840.0,
+       "bid": 298.0,
+       "ask": 307.0,
+       "spread_pct": 3.0,
+       "open_interest": 39,
+       "volume": 2,
+       "iv": 0.394,
+       "delta": 0.822,
        "quote": "ok"
       }
      ]
     }
    ],
-   "n_contracts": 43,
+   "n_contracts": 177,
    "option": {
     "expiry": "2028-01-21",
-    "strike": 55.0,
-    "bid": 39.5,
-    "ask": 44.1,
-    "open_interest": 9,
-    "volume": 3,
-    "days_to_expiry": 408,
+    "strike": 840.0,
+    "bid": 298.0,
+    "ask": 307.0,
+    "open_interest": 39,
+    "volume": 2,
+    "days_to_expiry": 407,
     "quote": "ok",
-    "mid": 41.8,
-    "spread_pct": 11.0,
-    "iv": 0.9566,
+    "mid": 302.5,
+    "spread_pct": 3.0,
+    "iv": 0.394,
     "iv_source": "chain",
-    "delta": 0.827,
-    "cost_usd": 4410.0,
-    "breakeven": 99.1,
-    "breakeven_pct_above_last": 20.9,
+    "delta": 0.822,
+    "cost_usd": 30700.0,
+    "breakeven": 1147.0,
+    "breakeven_pct_above_last": 6.0,
     "liquidity": "thin"
    }
   },
-  "GOOG": {
-   "sym": "GOOG",
-   "last": 278.59,
-   "pulled_utc": "2026-12-10 11:39",
+  "LH": {
+   "sym": "LH",
+   "last": 378.08,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
-     "expiry": "2027-06-17",
-     "days_to_expiry": 190,
-     "calls": 85,
+     "expiry": "2027-08-20",
+     "days_to_expiry": 253,
+     "calls": 6,
      "with_bid": 0,
-     "stale": 85,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-09-17",
-     "days_to_expiry": 282,
-     "calls": 72,
-     "with_bid": 0,
-     "stale": 72,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-12-17",
-     "days_to_expiry": 373,
-     "calls": 81,
-     "with_bid": 0,
-     "stale": 81,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 59,
-     "with_bid": 0,
-     "stale": 59,
-     "band_60_90": []
-    }
-   ],
-   "n_contracts": 297,
-   "option": {
-    "liquidity": "none",
-    "quote": "stale"
-   }
-  },
-  "GOOGL": {
-   "sym": "GOOGL",
-   "last": 282.54,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
-    {
-     "expiry": "2027-06-17",
-     "days_to_expiry": 190,
-     "calls": 134,
-     "with_bid": 9,
-     "stale": 125,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-09-17",
-     "days_to_expiry": 282,
-     "calls": 129,
-     "with_bid": 4,
-     "stale": 125,
+     "stale": 6,
      "band_60_90": []
     },
     {
      "expiry": "2027-11-19",
-     "days_to_expiry": 345,
-     "calls": 48,
+     "days_to_expiry": 344,
+     "calls": 15,
      "with_bid": 0,
-     "stale": 48,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-12-17",
-     "days_to_expiry": 373,
-     "calls": 134,
-     "with_bid": 7,
-     "stale": 127,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 129,
-     "with_bid": 7,
-     "stale": 122,
+     "stale": 15,
      "band_60_90": []
     }
    ],
-   "n_contracts": 574,
-   "option": {
-    "liquidity": "none"
-   }
-  },
-  "FE": {
-   "sym": "FE",
-   "last": 46.42,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
-    {
-     "expiry": "2027-06-17",
-     "days_to_expiry": 190,
-     "calls": 12,
-     "with_bid": 2,
-     "stale": 10,
-     "band_60_90": [
-      {
-       "strike": 25.0,
-       "bid": 23.1,
-       "ask": 27.0,
-       "spread_pct": 15.6,
-       "open_interest": 1,
-       "volume": 0,
-       "iv": 1.1611,
-       "delta": 0.881,
-       "quote": "ok"
-      },
-      {
-       "strike": 45.0,
-       "bid": 2.9,
-       "ask": 5.5,
-       "spread_pct": 61.9,
-       "open_interest": 41,
-       "volume": 1,
-       "iv": 0.3626,
-       "delta": 0.629,
-       "quote": "ok"
-      }
-     ]
-    },
-    {
-     "expiry": "2027-07-16",
-     "days_to_expiry": 219,
-     "calls": 1,
-     "with_bid": 0,
-     "stale": 1,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-09-17",
-     "days_to_expiry": 282,
-     "calls": 7,
-     "with_bid": 2,
-     "stale": 4,
-     "band_60_90": [
-      {
-       "strike": 33.0,
-       "bid": 12.2,
-       "ask": 14.8,
-       "spread_pct": 19.3,
-       "open_interest": 2,
-       "volume": 0,
-       "iv": 0.4207,
-       "delta": 0.883,
-       "quote": "ok"
-      }
-     ]
-    },
-    {
-     "expiry": "2027-12-17",
-     "days_to_expiry": 373,
-     "calls": 3,
-     "with_bid": 0,
-     "stale": 3,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 17,
-     "with_bid": 3,
-     "stale": 12,
-     "band_60_90": [
-      {
-       "strike": 33.0,
-       "bid": 13.4,
-       "ask": 16.3,
-       "spread_pct": 19.5,
-       "open_interest": 266,
-       "volume": 2,
-       "iv": 0.4767,
-       "delta": 0.846,
-       "quote": "ok"
-      },
-      {
-       "strike": 35.0,
-       "bid": 11.6,
-       "ask": 14.6,
-       "spread_pct": 22.9,
-       "open_interest": 239,
-       "volume": 4,
-       "iv": 0.447,
-       "delta": 0.823,
-       "quote": "ok"
-      },
-      {
-       "strike": 38.0,
-       "bid": 8.5,
-       "ask": 12.5,
-       "spread_pct": 38.1,
-       "open_interest": 0,
-       "volume": 2,
-       "iv": 0.4293,
-       "delta": 0.778,
-       "quote": "ok"
-      }
-     ]
-    }
-   ],
-   "n_contracts": 40,
-   "option": {
-    "expiry": "2028-01-21",
-    "strike": 33.0,
-    "bid": 13.4,
-    "ask": 16.3,
-    "open_interest": 266,
-    "volume": 2,
-    "days_to_expiry": 408,
-    "quote": "ok",
-    "mid": 14.85,
-    "spread_pct": 19.5,
-    "iv": 0.4767,
-    "iv_source": "chain",
-    "delta": 0.846,
-    "cost_usd": 1630.0,
-    "breakeven": 49.3,
-    "breakeven_pct_above_last": 6.2,
-    "liquidity": "thin"
-   }
-  },
-  "EXLS": {
-   "sym": "EXLS",
-   "last": 45.46,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
-    {
-     "expiry": "2027-07-16",
-     "days_to_expiry": 219,
-     "calls": 5,
-     "with_bid": 0,
-     "stale": 5,
-     "band_60_90": []
-    }
-   ],
-   "n_contracts": 5,
+   "n_contracts": 21,
    "option": {
     "liquidity": "none",
     "quote": "stale"
    }
   },
-  "EME": {
-   "sym": "EME",
-   "last": 667.05,
-   "pulled_utc": "2026-12-10 11:39",
+  "EXLS": {
+   "sym": "EXLS",
+   "last": 44.63,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
      "expiry": "2027-07-16",
-     "days_to_expiry": 219,
-     "calls": 16,
+     "days_to_expiry": 218,
+     "calls": 6,
      "with_bid": 0,
-     "stale": 16,
+     "stale": 6,
      "band_60_90": []
     }
    ],
-   "n_contracts": 16,
+   "n_contracts": 6,
    "option": {
     "liquidity": "none",
     "quote": "stale"
@@ -912,19 +464,19 @@
   },
   "CRS": {
    "sym": "CRS",
-   "last": 313.25,
-   "pulled_utc": "2026-12-10 11:39",
+   "last": 302.23,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 190,
-     "calls": 32,
+     "days_to_expiry": 189,
+     "calls": 34,
      "with_bid": 3,
-     "stale": 29,
+     "stale": 31,
      "band_60_90": []
     }
    ],
-   "n_contracts": 32,
+   "n_contracts": 34,
    "option": {
     "liquidity": "none",
     "quote": "stale"
@@ -932,12 +484,12 @@
   },
   "P": {
    "sym": "P",
-   "last": 113.28,
-   "pulled_utc": "2026-12-10 11:39",
+   "last": 109.08,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 190,
+     "days_to_expiry": 189,
      "calls": 36,
      "with_bid": 0,
      "stale": 36,
@@ -945,7 +497,7 @@
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 282,
+     "days_to_expiry": 281,
      "calls": 33,
      "with_bid": 5,
      "stale": 28,
@@ -953,7 +505,302 @@
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 373,
+     "days_to_expiry": 372,
+     "calls": 7,
+     "with_bid": 0,
+     "stale": 7,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2028-01-21",
+     "days_to_expiry": 407,
+     "calls": 37,
+     "with_bid": 0,
+     "stale": 37,
+     "band_60_90": []
+    }
+   ],
+   "n_contracts": 113,
+   "option": {
+    "liquidity": "none"
+   }
+  },
+  "VTR": {
+   "sym": "VTR",
+   "last": 88.15,
+   "pulled_utc": "2026-12-11 12:23",
+   "expiries_in_window": [],
+   "n_contracts": 0,
+   "option": {
+    "liquidity": "none"
+   },
+   "note": "no expiry 180 to 460 days out"
+  },
+  "MA": {
+   "sym": "MA",
+   "last": 663.34,
+   "pulled_utc": "2026-12-11 12:23",
+   "expiries_in_window": [
+    {
+     "expiry": "2027-06-17",
+     "days_to_expiry": 189,
+     "calls": 56,
+     "with_bid": 8,
+     "stale": 48,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-07-16",
+     "days_to_expiry": 218,
+     "calls": 33,
+     "with_bid": 0,
+     "stale": 33,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-09-17",
+     "days_to_expiry": 281,
+     "calls": 41,
+     "with_bid": 5,
+     "stale": 36,
+     "band_60_90": [
+      {
+       "strike": 480.0,
+       "bid": 207.0,
+       "ask": 215.4,
+       "spread_pct": 4.0,
+       "open_interest": 0,
+       "volume": 1,
+       "iv": 0.4953,
+       "delta": 0.849,
+       "quote": "ok"
+      },
+      {
+       "strike": 490.0,
+       "bid": 199.0,
+       "ask": 206.7,
+       "spread_pct": 3.8,
+       "open_interest": 2,
+       "volume": 1,
+       "iv": 0.4836,
+       "delta": 0.841,
+       "quote": "ok"
+      },
+      {
+       "strike": 500.0,
+       "bid": 190.0,
+       "ask": 197.0,
+       "spread_pct": 3.6,
+       "open_interest": 106,
+       "volume": 1,
+       "iv": 0.4653,
+       "delta": 0.834,
+       "quote": "ok"
+      },
+      {
+       "strike": 590.0,
+       "bid": 111.8,
+       "ask": 118.0,
+       "spread_pct": 5.4,
+       "open_interest": 4,
+       "volume": 1,
+       "iv": 0.3469,
+       "delta": 0.738,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2027-12-17",
+     "days_to_expiry": 372,
+     "calls": 53,
+     "with_bid": 4,
+     "stale": 49,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2028-01-21",
+     "days_to_expiry": 407,
+     "calls": 55,
+     "with_bid": 8,
+     "stale": 47,
+     "band_60_90": [
+      {
+       "strike": 460.0,
+       "bid": 235.0,
+       "ask": 243.0,
+       "spread_pct": 3.3,
+       "open_interest": 21,
+       "volume": 2,
+       "iv": 0.4903,
+       "delta": 0.854,
+       "quote": "ok"
+      }
+     ]
+    }
+   ],
+   "n_contracts": 238,
+   "option": {
+    "expiry": "2027-09-17",
+    "strike": 500.0,
+    "bid": 190.0,
+    "ask": 197.0,
+    "open_interest": 106,
+    "volume": 1,
+    "days_to_expiry": 281,
+    "quote": "ok",
+    "mid": 193.5,
+    "spread_pct": 3.6,
+    "iv": 0.4653,
+    "iv_source": "chain",
+    "delta": 0.834,
+    "cost_usd": 19700.0,
+    "breakeven": 697.0,
+    "breakeven_pct_above_last": 5.1,
+    "liquidity": "ok"
+   }
+  },
+  "V": {
+   "sym": "V",
+   "last": 430.51,
+   "pulled_utc": "2026-12-11 12:23",
+   "expiries_in_window": [
+    {
+     "expiry": "2027-06-17",
+     "days_to_expiry": 189,
+     "calls": 73,
+     "with_bid": 6,
+     "stale": 67,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-08-20",
+     "days_to_expiry": 253,
+     "calls": 61,
+     "with_bid": 2,
+     "stale": 59,
+     "band_60_90": [
+      {
+       "strike": 325.0,
+       "bid": 118.85,
+       "ask": 121.7,
+       "spread_pct": 2.4,
+       "open_interest": 1,
+       "volume": 1,
+       "iv": 0.4279,
+       "delta": 0.852,
+       "quote": "ok"
+      },
+      {
+       "strike": 355.0,
+       "bid": 87.4,
+       "ask": 90.15,
+       "spread_pct": 3.1,
+       "open_interest": 144,
+       "volume": 1,
+       "iv": 0.3241,
+       "delta": 0.83,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2027-09-17",
+     "days_to_expiry": 281,
+     "calls": 36,
+     "with_bid": 3,
+     "stale": 33,
+     "band_60_90": [
+      {
+       "strike": 330.0,
+       "bid": 116.75,
+       "ask": 119.4,
+       "spread_pct": 2.2,
+       "open_interest": 0,
+       "volume": 1,
+       "iv": 0.4192,
+       "delta": 0.839,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2027-12-17",
+     "days_to_expiry": 372,
+     "calls": 75,
+     "with_bid": 10,
+     "stale": 65,
+     "band_60_90": [
+      {
+       "strike": 270.0,
+       "bid": 172.3,
+       "ask": 177.0,
+       "spread_pct": 2.7,
+       "open_interest": 73,
+       "volume": 1,
+       "iv": 0.503,
+       "delta": 0.895,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2028-01-21",
+     "days_to_expiry": 407,
+     "calls": 50,
+     "with_bid": 6,
+     "stale": 44,
+     "band_60_90": []
+    }
+   ],
+   "n_contracts": 295,
+   "option": {
+    "expiry": "2027-09-17",
+    "strike": 330.0,
+    "bid": 116.75,
+    "ask": 119.4,
+    "open_interest": 0,
+    "volume": 1,
+    "days_to_expiry": 281,
+    "quote": "ok",
+    "mid": 118.08,
+    "spread_pct": 2.2,
+    "iv": 0.4192,
+    "iv_source": "chain",
+    "delta": 0.839,
+    "cost_usd": 11940.0,
+    "breakeven": 449.4,
+    "breakeven_pct_above_last": 4.4,
+    "liquidity": "thin"
+   },
+   "option_alt": {
+    "expiry": "2027-08-20",
+    "strike": 355.0,
+    "bid": 87.4,
+    "ask": 90.15,
+    "open_interest": 144,
+    "volume": 1,
+    "days_to_expiry": 253,
+    "quote": "ok",
+    "mid": 88.78,
+    "spread_pct": 3.1,
+    "iv": 0.3241,
+    "iv_source": "chain",
+    "delta": 0.83,
+    "cost_usd": 9015.0,
+    "breakeven": 445.15,
+    "breakeven_pct_above_last": 3.4,
+    "liquidity": "ok"
+   }
+  },
+  "SANM": {
+   "sym": "SANM",
+   "last": 156.67,
+   "pulled_utc": "2026-12-11 12:23",
+   "expiries_in_window": [
+    {
+     "expiry": "2027-07-16",
+     "days_to_expiry": 218,
      "calls": 6,
      "with_bid": 0,
      "stale": 6,
@@ -961,97 +808,7 @@
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 37,
-     "with_bid": 0,
-     "stale": 37,
-     "band_60_90": []
-    }
-   ],
-   "n_contracts": 112,
-   "option": {
-    "liquidity": "none"
-   }
-  },
-  "APP": {
-   "sym": "APP",
-   "last": 437.0,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
-    {
-     "expiry": "2027-06-17",
-     "days_to_expiry": 190,
-     "calls": 111,
-     "with_bid": 6,
-     "stale": 105,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-09-17",
-     "days_to_expiry": 282,
-     "calls": 52,
-     "with_bid": 1,
-     "stale": 51,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-12-17",
-     "days_to_expiry": 373,
-     "calls": 49,
-     "with_bid": 0,
-     "stale": 49,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 105,
-     "with_bid": 1,
-     "stale": 104,
-     "band_60_90": []
-    }
-   ],
-   "n_contracts": 317,
-   "option": {
-    "liquidity": "none"
-   }
-  },
-  "BWXT": {
-   "sym": "BWXT",
-   "last": 135.13,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
-    {
-     "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 41,
-     "with_bid": 0,
-     "stale": 41,
-     "band_60_90": []
-    }
-   ],
-   "n_contracts": 41,
-   "option": {
-    "liquidity": "none",
-    "quote": "stale"
-   }
-  },
-  "SANM": {
-   "sym": "SANM",
-   "last": 159.39,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
-    {
-     "expiry": "2027-07-16",
-     "days_to_expiry": 219,
-     "calls": 5,
-     "with_bid": 0,
-     "stale": 5,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2028-01-21",
-     "days_to_expiry": 408,
+     "days_to_expiry": 407,
      "calls": 30,
      "with_bid": 7,
      "stale": 23,
@@ -1063,14 +820,14 @@
        "spread_pct": 5.1,
        "open_interest": 1,
        "volume": 1,
-       "iv": 0.5674,
-       "delta": 0.782,
+       "iv": 0.6072,
+       "delta": 0.771,
        "quote": "ok"
       }
      ]
     }
    ],
-   "n_contracts": 35,
+   "n_contracts": 36,
    "option": {
     "expiry": "2028-01-21",
     "strike": 125.0,
@@ -1078,31 +835,43 @@
     "ask": 54.7,
     "open_interest": 1,
     "volume": 1,
-    "days_to_expiry": 408,
+    "days_to_expiry": 407,
     "quote": "ok",
     "mid": 53.35,
     "spread_pct": 5.1,
-    "iv": 0.5674,
+    "iv": 0.6072,
     "iv_source": "chain",
-    "delta": 0.782,
+    "delta": 0.771,
     "cost_usd": 5470.0,
     "breakeven": 179.7,
-    "breakeven_pct_above_last": 12.7,
+    "breakeven_pct_above_last": 14.7,
     "liquidity": "thin"
    }
   },
   "OGE": {
    "sym": "OGE",
-   "last": 51.52,
-   "pulled_utc": "2026-12-10 11:39",
+   "last": 50.98,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 190,
+     "days_to_expiry": 189,
      "calls": 7,
      "with_bid": 1,
      "stale": 6,
-     "band_60_90": []
+     "band_60_90": [
+      {
+       "strike": 30.0,
+       "bid": 19.2,
+       "ask": 23.4,
+       "spread_pct": 19.7,
+       "open_interest": 0,
+       "volume": 0,
+       "iv": 0.8416,
+       "delta": 0.887,
+       "quote": "ok"
+      }
+     ]
     }
    ],
    "n_contracts": 7,
@@ -1110,331 +879,155 @@
     "liquidity": "none"
    }
   },
-  "REXR": {
-   "sym": "REXR",
-   "last": 36.02,
-   "pulled_utc": "2026-12-10 11:39",
+  "AAON": {
+   "sym": "AAON",
+   "last": 82.69,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
      "expiry": "2027-07-16",
-     "days_to_expiry": 219,
-     "calls": 3,
+     "days_to_expiry": 218,
+     "calls": 8,
      "with_bid": 0,
-     "stale": 3,
+     "stale": 8,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-10-15",
+     "days_to_expiry": 309,
+     "calls": 21,
+     "with_bid": 0,
+     "stale": 21,
      "band_60_90": []
     }
    ],
-   "n_contracts": 3,
+   "n_contracts": 29,
    "option": {
     "liquidity": "none",
     "quote": "stale"
    }
   },
-  "ARWR": {
-   "sym": "ARWR",
-   "last": 49.51,
-   "pulled_utc": "2026-12-10 11:39",
+  "NDAQ": {
+   "sym": "NDAQ",
+   "last": 112.17,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 190,
-     "calls": 15,
-     "with_bid": 0,
-     "stale": 15,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 40,
+     "days_to_expiry": 189,
+     "calls": 20,
      "with_bid": 6,
-     "stale": 34,
+     "stale": 14,
      "band_60_90": [
       {
-       "strike": 35.0,
-       "bid": 25.5,
-       "ask": 30.0,
-       "spread_pct": 16.2,
-       "open_interest": 9,
-       "volume": 2,
-       "iv": 1.1868,
-       "delta": 0.826,
+       "strike": 92.5,
+       "bid": 19.1,
+       "ask": 21.5,
+       "spread_pct": 11.8,
+       "open_interest": 0,
+       "volume": 10,
+       "iv": 0.2788,
+       "delta": 0.878,
        "quote": "ok"
       },
       {
-       "strike": 82.5,
-       "bid": 22.0,
-       "ask": 27.0,
-       "spread_pct": 20.4,
-       "open_interest": 10,
-       "volume": 2,
-       "iv": 1.5925,
-       "delta": 0.714,
+       "strike": 95.0,
+       "bid": 17.2,
+       "ask": 19.6,
+       "spread_pct": 13.0,
+       "open_interest": 0,
+       "volume": 1,
+       "iv": 0.2819,
+       "delta": 0.847,
        "quote": "ok"
       }
      ]
-    }
-   ],
-   "n_contracts": 55,
-   "option": {
-    "expiry": "2028-01-21",
-    "strike": 35.0,
-    "bid": 25.5,
-    "ask": 30.0,
-    "open_interest": 9,
-    "volume": 2,
-    "days_to_expiry": 408,
-    "quote": "ok",
-    "mid": 27.75,
-    "spread_pct": 16.2,
-    "iv": 1.1868,
-    "iv_source": "chain",
-    "delta": 0.826,
-    "cost_usd": 3000.0,
-    "breakeven": 65.0,
-    "breakeven_pct_above_last": 31.3,
-    "liquidity": "thin"
-   },
-   "option_alt": {
-    "expiry": "2028-01-21",
-    "strike": 82.5,
-    "bid": 22.0,
-    "ask": 27.0,
-    "open_interest": 10,
-    "volume": 2,
-    "days_to_expiry": 408,
-    "quote": "ok",
-    "mid": 24.5,
-    "spread_pct": 20.4,
-    "iv": 1.5925,
-    "iv_source": "chain",
-    "delta": 0.714,
-    "cost_usd": 2700.0,
-    "breakeven": 109.5,
-    "breakeven_pct_above_last": 121.2,
-    "liquidity": "thin"
-   }
-  },
-  "DELL": {
-   "sym": "DELL",
-   "last": 354.01,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
-    {
-     "expiry": "2027-06-17",
-     "days_to_expiry": 190,
-     "calls": 98,
-     "with_bid": 7,
-     "stale": 91,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-07-16",
-     "days_to_expiry": 219,
-     "calls": 31,
-     "with_bid": 0,
-     "stale": 31,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-08-20",
-     "days_to_expiry": 254,
-     "calls": 31,
-     "with_bid": 0,
-     "stale": 31,
-     "band_60_90": []
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 282,
-     "calls": 96,
-     "with_bid": 11,
-     "stale": 85,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-10-15",
-     "days_to_expiry": 310,
-     "calls": 26,
-     "with_bid": 0,
-     "stale": 26,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-11-19",
-     "days_to_expiry": 345,
-     "calls": 28,
-     "with_bid": 0,
-     "stale": 28,
-     "band_60_90": []
+     "days_to_expiry": 281,
+     "calls": 18,
+     "with_bid": 1,
+     "stale": 17,
+     "band_60_90": [
+      {
+       "strike": 110.0,
+       "bid": 8.9,
+       "ask": 13.5,
+       "spread_pct": 41.1,
+       "open_interest": 5,
+       "volume": 1,
+       "iv": 0.3195,
+       "delta": 0.625,
+       "quote": "ok"
+      }
+     ]
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 373,
-     "calls": 103,
-     "with_bid": 5,
-     "stale": 98,
+     "days_to_expiry": 372,
+     "calls": 8,
+     "with_bid": 0,
+     "stale": 8,
      "band_60_90": []
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 98,
+     "days_to_expiry": 407,
+     "calls": 30,
      "with_bid": 4,
-     "stale": 94,
+     "stale": 26,
      "band_60_90": []
     }
    ],
-   "n_contracts": 511,
+   "n_contracts": 76,
    "option": {
-    "liquidity": "none"
-   }
-  },
-  "GWRE": {
-   "sym": "GWRE",
-   "last": 135.9,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
-    {
-     "expiry": "2027-07-16",
-     "days_to_expiry": 219,
-     "calls": 4,
-     "with_bid": 0,
-     "stale": 4,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-11-19",
-     "days_to_expiry": 345,
-     "calls": 17,
-     "with_bid": 2,
-     "stale": 15,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-12-17",
-     "days_to_expiry": 373,
-     "calls": 29,
-     "with_bid": 12,
-     "stale": 17,
-     "band_60_90": [
-      {
-       "strike": 105.0,
-       "bid": 95.3,
-       "ask": 99.5,
-       "spread_pct": 4.3,
-       "open_interest": 0,
-       "volume": 0,
-       "iv": 1.9523,
-       "delta": 0.872,
-       "quote": "ok"
-      },
-      {
-       "strike": 120.0,
-       "bid": 61.5,
-       "ask": 66.0,
-       "spread_pct": 7.1,
-       "open_interest": 5,
-       "volume": 4,
-       "iv": 1.135,
-       "delta": 0.764,
-       "quote": "ok"
-      },
-      {
-       "strike": 130.0,
-       "bid": 47.6,
-       "ask": 52.0,
-       "spread_pct": 8.8,
-       "open_interest": 4,
-       "volume": 2,
-       "iv": 0.9031,
-       "delta": 0.709,
-       "quote": "ok"
-      },
-      {
-       "strike": 145.0,
-       "bid": 48.0,
-       "ask": 52.5,
-       "spread_pct": 9.0,
-       "open_interest": 2,
-       "volume": 1,
-       "iv": 1.0075,
-       "delta": 0.686,
-       "quote": "ok"
-      },
-      {
-       "strike": 155.0,
-       "bid": 64.0,
-       "ask": 68.5,
-       "spread_pct": 6.8,
-       "open_interest": 5,
-       "volume": 3,
-       "iv": 1.3949,
-       "delta": 0.739,
-       "quote": "ok"
-      },
-      {
-       "strike": 175.0,
-       "bid": 54.0,
-       "ask": 59.0,
-       "spread_pct": 8.8,
-       "open_interest": 1,
-       "volume": 1,
-       "iv": 1.2766,
-       "delta": 0.685,
-       "quote": "ok"
-      }
-     ]
-    }
-   ],
-   "n_contracts": 50,
-   "option": {
-    "expiry": "2027-12-17",
-    "strike": 120.0,
-    "bid": 61.5,
-    "ask": 66.0,
-    "open_interest": 5,
-    "volume": 4,
-    "days_to_expiry": 373,
+    "expiry": "2027-06-17",
+    "strike": 95.0,
+    "bid": 17.2,
+    "ask": 19.6,
+    "open_interest": 0,
+    "volume": 1,
+    "days_to_expiry": 189,
     "quote": "ok",
-    "mid": 63.75,
-    "spread_pct": 7.1,
-    "iv": 1.135,
+    "mid": 18.4,
+    "spread_pct": 13.0,
+    "iv": 0.2819,
     "iv_source": "chain",
-    "delta": 0.764,
-    "cost_usd": 6600.0,
-    "breakeven": 186.0,
-    "breakeven_pct_above_last": 36.9,
+    "delta": 0.847,
+    "cost_usd": 1960.0,
+    "breakeven": 114.6,
+    "breakeven_pct_above_last": 2.2,
     "liquidity": "thin"
    },
    "option_alt": {
-    "expiry": "2027-12-17",
-    "strike": 155.0,
-    "bid": 64.0,
-    "ask": 68.5,
+    "expiry": "2027-09-17",
+    "strike": 110.0,
+    "bid": 8.9,
+    "ask": 13.5,
     "open_interest": 5,
-    "volume": 3,
-    "days_to_expiry": 373,
+    "volume": 1,
+    "days_to_expiry": 281,
     "quote": "ok",
-    "mid": 66.25,
-    "spread_pct": 6.8,
-    "iv": 1.3949,
+    "mid": 11.2,
+    "spread_pct": 41.1,
+    "iv": 0.3195,
     "iv_source": "chain",
-    "delta": 0.739,
-    "cost_usd": 6850.0,
-    "breakeven": 223.5,
-    "breakeven_pct_above_last": 64.5,
+    "delta": 0.625,
+    "cost_usd": 1350.0,
+    "breakeven": 123.5,
+    "breakeven_pct_above_last": 10.1,
     "liquidity": "thin"
    }
   },
   "CHWY": {
    "sym": "CHWY",
-   "last": 26.38,
-   "pulled_utc": "2026-12-10 11:39",
+   "last": 25.78,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
      "expiry": "2027-07-16",
-     "days_to_expiry": 219,
+     "days_to_expiry": 218,
      "calls": 6,
      "with_bid": 0,
      "stale": 6,
@@ -1442,7 +1035,7 @@
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 408,
+     "days_to_expiry": 407,
      "calls": 20,
      "with_bid": 0,
      "stale": 20,
@@ -1455,255 +1048,17 @@
     "quote": "stale"
    }
   },
-  "VIAV": {
-   "sym": "VIAV",
-   "last": 32.46,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
-    {
-     "expiry": "2027-06-17",
-     "days_to_expiry": 190,
-     "calls": 26,
-     "with_bid": 22,
-     "stale": 2,
-     "band_60_90": [
-      {
-       "strike": 20.0,
-       "bid": 11.9,
-       "ask": 15.4,
-       "spread_pct": 25.6,
-       "open_interest": 2,
-       "volume": 2,
-       "iv": 0.7119,
-       "delta": 0.893,
-       "quote": "ok"
-      },
-      {
-       "strike": 25.0,
-       "bid": 9.2,
-       "ask": 11.5,
-       "spread_pct": 22.2,
-       "open_interest": 10,
-       "volume": 2,
-       "iv": 0.7234,
-       "delta": 0.788,
-       "quote": "ok"
-      },
-      {
-       "strike": 26.0,
-       "bid": 8.5,
-       "ask": 11.0,
-       "spread_pct": 25.6,
-       "open_interest": 3,
-       "volume": 1,
-       "iv": 0.7207,
-       "delta": 0.766,
-       "quote": "ok"
-      },
-      {
-       "strike": 27.0,
-       "bid": 7.4,
-       "ask": 11.0,
-       "spread_pct": 39.1,
-       "open_interest": 3,
-       "volume": 1,
-       "iv": 0.721,
-       "delta": 0.744,
-       "quote": "ok"
-      },
-      {
-       "strike": 29.0,
-       "bid": 6.3,
-       "ask": 10.2,
-       "spread_pct": 47.3,
-       "open_interest": 10,
-       "volume": 0,
-       "iv": 0.7293,
-       "delta": 0.697,
-       "quote": "ok"
-      },
-      {
-       "strike": 30.0,
-       "bid": 6.8,
-       "ask": 8.8,
-       "spread_pct": 25.6,
-       "open_interest": 103,
-       "volume": 9,
-       "iv": 0.7314,
-       "delta": 0.675,
-       "quote": "ok"
-      },
-      {
-       "strike": 33.0,
-       "bid": 4.6,
-       "ask": 8.0,
-       "spread_pct": 54.0,
-       "open_interest": 0,
-       "volume": 0,
-       "iv": 0.7045,
-       "delta": 0.604,
-       "quote": "ok"
-      }
-     ]
-    },
-    {
-     "expiry": "2027-12-17",
-     "days_to_expiry": 373,
-     "calls": 26,
-     "with_bid": 24,
-     "stale": 1,
-     "band_60_90": [
-      {
-       "strike": 25.0,
-       "bid": 10.6,
-       "ask": 14.7,
-       "spread_pct": 32.4,
-       "open_interest": 45,
-       "volume": 4,
-       "iv": 0.7461,
-       "delta": 0.782,
-       "quote": "ok"
-      },
-      {
-       "strike": 27.0,
-       "bid": 9.7,
-       "ask": 13.8,
-       "spread_pct": 34.9,
-       "open_interest": 33,
-       "volume": 20,
-       "iv": 0.7493,
-       "delta": 0.75,
-       "quote": "ok"
-      },
-      {
-       "strike": 30.0,
-       "bid": 8.5,
-       "ask": 12.5,
-       "spread_pct": 38.1,
-       "open_interest": 179,
-       "volume": 1,
-       "iv": 0.7498,
-       "delta": 0.704,
-       "quote": "ok"
-      },
-      {
-       "strike": 32.0,
-       "bid": 9.0,
-       "ask": 11.8,
-       "spread_pct": 26.9,
-       "open_interest": 12,
-       "volume": 1,
-       "iv": 0.8038,
-       "delta": 0.682,
-       "quote": "ok"
-      },
-      {
-       "strike": 35.0,
-       "bid": 6.7,
-       "ask": 10.8,
-       "spread_pct": 46.9,
-       "open_interest": 50,
-       "volume": 1,
-       "iv": 0.7507,
-       "delta": 0.631,
-       "quote": "ok"
-      },
-      {
-       "strike": 37.0,
-       "bid": 7.2,
-       "ask": 9.1,
-       "spread_pct": 23.3,
-       "open_interest": 16,
-       "volume": 10,
-       "iv": 0.7512,
-       "delta": 0.603,
-       "quote": "ok"
-      },
-      {
-       "strike": 85.0,
-       "bid": 12.5,
-       "ask": 17.0,
-       "spread_pct": 30.5,
-       "open_interest": 1,
-       "volume": 0,
-       "iv": 1.8073,
-       "delta": 0.659,
-       "quote": "ok"
-      }
-     ]
-    },
-    {
-     "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 23,
-     "with_bid": 3,
-     "stale": 20,
-     "band_60_90": [
-      {
-       "strike": 18.0,
-       "bid": 16.0,
-       "ask": 17.8,
-       "spread_pct": 10.7,
-       "open_interest": 15,
-       "volume": 1,
-       "iv": 0.7512,
-       "delta": 0.884,
-       "quote": "ok"
-      }
-     ]
-    }
-   ],
-   "n_contracts": 75,
-   "option": {
-    "expiry": "2027-06-17",
-    "strike": 25.0,
-    "bid": 9.2,
-    "ask": 11.5,
-    "open_interest": 10,
-    "volume": 2,
-    "days_to_expiry": 190,
-    "quote": "ok",
-    "mid": 10.35,
-    "spread_pct": 22.2,
-    "iv": 0.7234,
-    "iv_source": "chain",
-    "delta": 0.788,
-    "cost_usd": 1150.0,
-    "breakeven": 36.5,
-    "breakeven_pct_above_last": 12.4,
-    "liquidity": "thin"
-   },
-   "option_alt": {
-    "expiry": "2027-12-17",
-    "strike": 30.0,
-    "bid": 8.5,
-    "ask": 12.5,
-    "open_interest": 179,
-    "volume": 1,
-    "days_to_expiry": 373,
-    "quote": "ok",
-    "mid": 10.5,
-    "spread_pct": 38.1,
-    "iv": 0.7498,
-    "iv_source": "chain",
-    "delta": 0.704,
-    "cost_usd": 1250.0,
-    "breakeven": 42.5,
-    "breakeven_pct_above_last": 30.9,
-    "liquidity": "thin"
-   }
-  },
   "VRT": {
    "sym": "VRT",
-   "last": 185.03,
-   "pulled_utc": "2026-12-10 11:39",
+   "last": 170.46,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 190,
-     "calls": 51,
+     "days_to_expiry": 189,
+     "calls": 52,
      "with_bid": 3,
-     "stale": 48,
+     "stale": 49,
      "band_60_90": [
       {
        "strike": 115.0,
@@ -1712,8 +1067,8 @@
        "spread_pct": 3.9,
        "open_interest": 7,
        "volume": 1,
-       "iv": 0.7737,
-       "delta": 0.879,
+       "iv": 1.1646,
+       "delta": 0.819,
        "quote": "ok"
       },
       {
@@ -1723,8 +1078,8 @@
        "spread_pct": 4.5,
        "open_interest": 3,
        "volume": 1,
-       "iv": 0.7618,
-       "delta": 0.812,
+       "iv": 1.058,
+       "delta": 0.762,
        "quote": "ok"
       },
       {
@@ -1734,328 +1089,66 @@
        "spread_pct": 6.0,
        "open_interest": 2,
        "volume": 1,
-       "iv": 0.6907,
-       "delta": 0.782,
+       "iv": 0.9535,
+       "delta": 0.729,
        "quote": "ok"
       }
      ]
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 282,
-     "calls": 44,
+     "days_to_expiry": 281,
+     "calls": 46,
      "with_bid": 0,
-     "stale": 44,
+     "stale": 46,
      "band_60_90": []
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 373,
-     "calls": 34,
+     "days_to_expiry": 372,
+     "calls": 35,
      "with_bid": 0,
-     "stale": 34,
+     "stale": 35,
      "band_60_90": []
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 408,
+     "days_to_expiry": 407,
      "calls": 58,
-     "with_bid": 57,
-     "stale": 1,
-     "band_60_90": [
-      {
-       "strike": 90.0,
-       "bid": 111.05,
-       "ask": 114.25,
-       "spread_pct": 2.8,
-       "open_interest": 60,
-       "volume": 4,
-       "iv": 0.9736,
-       "delta": 0.896,
-       "quote": "ok"
-      },
-      {
-       "strike": 105.0,
-       "bid": 100.1,
-       "ask": 103.5,
-       "spread_pct": 3.3,
-       "open_interest": 43,
-       "volume": 1,
-       "iv": 0.9124,
-       "delta": 0.868,
-       "quote": "ok"
-      },
-      {
-       "strike": 110.0,
-       "bid": 96.65,
-       "ask": 100.5,
-       "spread_pct": 3.9,
-       "open_interest": 20,
-       "volume": 10,
-       "iv": 0.9002,
-       "delta": 0.858,
-       "quote": "ok"
-      },
-      {
-       "strike": 115.0,
-       "bid": 93.55,
-       "ask": 97.2,
-       "spread_pct": 3.8,
-       "open_interest": 52,
-       "volume": 1,
-       "iv": 0.8877,
-       "delta": 0.847,
-       "quote": "ok"
-      },
-      {
-       "strike": 120.0,
-       "bid": 90.2,
-       "ask": 93.95,
-       "spread_pct": 4.1,
-       "open_interest": 38,
-       "volume": 1,
-       "iv": 0.8725,
-       "delta": 0.836,
-       "quote": "ok"
-      },
-      {
-       "strike": 125.0,
-       "bid": 87.05,
-       "ask": 90.4,
-       "spread_pct": 3.8,
-       "open_interest": 246,
-       "volume": 4,
-       "iv": 0.8558,
-       "delta": 0.825,
-       "quote": "ok"
-      },
-      {
-       "strike": 130.0,
-       "bid": 84.0,
-       "ask": 87.9,
-       "spread_pct": 4.5,
-       "open_interest": 86,
-       "volume": 1,
-       "iv": 0.8493,
-       "delta": 0.814,
-       "quote": "ok"
-      },
-      {
-       "strike": 135.0,
-       "bid": 81.1,
-       "ask": 84.75,
-       "spread_pct": 4.4,
-       "open_interest": 54,
-       "volume": 1,
-       "iv": 0.8373,
-       "delta": 0.802,
-       "quote": "ok"
-      },
-      {
-       "strike": 140.0,
-       "bid": 78.0,
-       "ask": 81.45,
-       "spread_pct": 4.3,
-       "open_interest": 110,
-       "volume": 5,
-       "iv": 0.8217,
-       "delta": 0.79,
-       "quote": "ok"
-      },
-      {
-       "strike": 145.0,
-       "bid": 75.15,
-       "ask": 79.1,
-       "spread_pct": 5.1,
-       "open_interest": 67,
-       "volume": 4,
-       "iv": 0.8157,
-       "delta": 0.778,
-       "quote": "ok"
-      },
-      {
-       "strike": 150.0,
-       "bid": 72.65,
-       "ask": 76.45,
-       "spread_pct": 5.1,
-       "open_interest": 296,
-       "volume": 4,
-       "iv": 0.8091,
-       "delta": 0.766,
-       "quote": "ok"
-      },
-      {
-       "strike": 155.0,
-       "bid": 69.65,
-       "ask": 73.5,
-       "spread_pct": 5.4,
-       "open_interest": 78,
-       "volume": 1,
-       "iv": 0.7954,
-       "delta": 0.753,
-       "quote": "ok"
-      },
-      {
-       "strike": 160.0,
-       "bid": 67.1,
-       "ask": 71.1,
-       "spread_pct": 5.8,
-       "open_interest": 166,
-       "volume": 1,
-       "iv": 0.7889,
-       "delta": 0.741,
-       "quote": "ok"
-      },
-      {
-       "strike": 165.0,
-       "bid": 64.95,
-       "ask": 68.7,
-       "spread_pct": 5.6,
-       "open_interest": 70,
-       "volume": 1,
-       "iv": 0.7845,
-       "delta": 0.728,
-       "quote": "ok"
-      },
-      {
-       "strike": 170.0,
-       "bid": 62.6,
-       "ask": 66.35,
-       "spread_pct": 5.8,
-       "open_interest": 92,
-       "volume": 1,
-       "iv": 0.7783,
-       "delta": 0.715,
-       "quote": "ok"
-      },
-      {
-       "strike": 175.0,
-       "bid": 60.1,
-       "ask": 64.0,
-       "spread_pct": 6.3,
-       "open_interest": 158,
-       "volume": 2,
-       "iv": 0.7702,
-       "delta": 0.702,
-       "quote": "ok"
-      },
-      {
-       "strike": 180.0,
-       "bid": 57.9,
-       "ask": 61.75,
-       "spread_pct": 6.4,
-       "open_interest": 279,
-       "volume": 5,
-       "iv": 0.7643,
-       "delta": 0.689,
-       "quote": "ok"
-      },
-      {
-       "strike": 185.0,
-       "bid": 55.75,
-       "ask": 59.5,
-       "spread_pct": 6.5,
-       "open_interest": 78,
-       "volume": 1,
-       "iv": 0.7579,
-       "delta": 0.676,
-       "quote": "ok"
-      },
-      {
-       "strike": 190.0,
-       "bid": 53.5,
-       "ask": 57.5,
-       "spread_pct": 7.2,
-       "open_interest": 117,
-       "volume": 2,
-       "iv": 0.752,
-       "delta": 0.663,
-       "quote": "ok"
-      },
-      {
-       "strike": 195.0,
-       "bid": 51.5,
-       "ask": 54.8,
-       "spread_pct": 6.2,
-       "open_interest": 598,
-       "volume": 2,
-       "iv": 0.7424,
-       "delta": 0.649,
-       "quote": "ok"
-      },
-      {
-       "strike": 200.0,
-       "bid": 49.95,
-       "ask": 52.85,
-       "spread_pct": 5.6,
-       "open_interest": 619,
-       "volume": 7,
-       "iv": 0.7402,
-       "delta": 0.636,
-       "quote": "ok"
-      },
-      {
-       "strike": 210.0,
-       "bid": 45.7,
-       "ask": 49.7,
-       "spread_pct": 8.4,
-       "open_interest": 246,
-       "volume": 1,
-       "iv": 0.7311,
-       "delta": 0.61,
-       "quote": "ok"
-      }
-     ]
+     "with_bid": 1,
+     "stale": 57,
+     "band_60_90": []
     }
    ],
-   "n_contracts": 187,
+   "n_contracts": 191,
    "option": {
     "expiry": "2027-06-17",
-    "strike": 135.0,
-    "bid": 63.55,
-    "ask": 66.5,
-    "open_interest": 3,
+    "strike": 115.0,
+    "bid": 77.2,
+    "ask": 80.3,
+    "open_interest": 7,
     "volume": 1,
-    "days_to_expiry": 190,
+    "days_to_expiry": 189,
     "quote": "ok",
-    "mid": 65.03,
-    "spread_pct": 4.5,
-    "iv": 0.7618,
+    "mid": 78.75,
+    "spread_pct": 3.9,
+    "iv": 1.1646,
     "iv_source": "chain",
-    "delta": 0.812,
-    "cost_usd": 6650.0,
-    "breakeven": 201.5,
-    "breakeven_pct_above_last": 8.9,
+    "delta": 0.819,
+    "cost_usd": 8030.0,
+    "breakeven": 195.3,
+    "breakeven_pct_above_last": 14.6,
     "liquidity": "thin"
-   },
-   "option_alt": {
-    "expiry": "2028-01-21",
-    "strike": 200.0,
-    "bid": 49.95,
-    "ask": 52.85,
-    "open_interest": 619,
-    "volume": 7,
-    "days_to_expiry": 408,
-    "quote": "ok",
-    "mid": 51.4,
-    "spread_pct": 5.6,
-    "iv": 0.7402,
-    "iv_source": "chain",
-    "delta": 0.636,
-    "cost_usd": 5285.0,
-    "breakeven": 252.85,
-    "breakeven_pct_above_last": 36.7,
-    "liquidity": "ok"
    }
   },
   "SMCI": {
    "sym": "SMCI",
-   "last": 23.87,
-   "pulled_utc": "2026-12-10 11:39",
+   "last": 22.37,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 190,
+     "days_to_expiry": 189,
      "calls": 28,
      "with_bid": 1,
      "stale": 27,
@@ -2063,7 +1156,7 @@
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 282,
+     "days_to_expiry": 281,
      "calls": 26,
      "with_bid": 1,
      "stale": 25,
@@ -2071,7 +1164,7 @@
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 373,
+     "days_to_expiry": 372,
      "calls": 34,
      "with_bid": 2,
      "stale": 32,
@@ -2079,7 +1172,7 @@
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 408,
+     "days_to_expiry": 407,
      "calls": 34,
      "with_bid": 1,
      "stale": 33,
@@ -2093,20 +1186,20 @@
   },
   "FN": {
    "sym": "FN",
-   "last": 336.56,
-   "pulled_utc": "2026-12-10 11:39",
+   "last": 325.8,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
      "expiry": "2027-07-16",
-     "days_to_expiry": 219,
-     "calls": 41,
+     "days_to_expiry": 218,
+     "calls": 42,
      "with_bid": 1,
-     "stale": 40,
+     "stale": 41,
      "band_60_90": []
     },
     {
      "expiry": "2027-10-15",
-     "days_to_expiry": 310,
+     "days_to_expiry": 309,
      "calls": 41,
      "with_bid": 9,
      "stale": 32,
@@ -2118,8 +1211,8 @@
        "spread_pct": 11.3,
        "open_interest": 12,
        "volume": 11,
-       "iv": 0.6066,
-       "delta": 0.898,
+       "iv": 0.6314,
+       "delta": 0.883,
        "quote": "ok"
       },
       {
@@ -2129,15 +1222,15 @@
        "spread_pct": 9.8,
        "open_interest": 1,
        "volume": 1,
-       "iv": 0.7496,
-       "delta": 0.859,
+       "iv": 0.8713,
+       "delta": 0.839,
        "quote": "ok"
       }
      ]
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 373,
+     "days_to_expiry": 372,
      "calls": 38,
      "with_bid": 7,
      "stale": 31,
@@ -2149,8 +1242,8 @@
        "spread_pct": 9.9,
        "open_interest": 2,
        "volume": 0,
-       "iv": 0.7488,
-       "delta": 0.869,
+       "iv": 0.8658,
+       "delta": 0.851,
        "quote": "ok"
       },
       {
@@ -2160,8 +1253,8 @@
        "spread_pct": 10.3,
        "open_interest": 2,
        "volume": 0,
-       "iv": 0.7501,
-       "delta": 0.81,
+       "iv": 0.839,
+       "delta": 0.797,
        "quote": "ok"
       },
       {
@@ -2171,18 +1264,18 @@
        "spread_pct": 10.8,
        "open_interest": 1,
        "volume": 3,
-       "iv": 0.7492,
-       "delta": 0.78,
+       "iv": 0.8286,
+       "delta": 0.769,
        "quote": "ok"
       }
      ]
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 35,
+     "days_to_expiry": 407,
+     "calls": 37,
      "with_bid": 3,
-     "stale": 32,
+     "stale": 34,
      "band_60_90": [
       {
        "strike": 240.0,
@@ -2191,31 +1284,31 @@
        "spread_pct": 10.9,
        "open_interest": 3,
        "volume": 2,
-       "iv": 0.5943,
-       "delta": 0.822,
+       "iv": 0.6804,
+       "delta": 0.801,
        "quote": "ok"
       }
      ]
     }
    ],
-   "n_contracts": 155,
+   "n_contracts": 158,
    "option": {
-    "expiry": "2027-12-17",
-    "strike": 240.0,
-    "bid": 134.0,
-    "ask": 148.6,
-    "open_interest": 2,
-    "volume": 0,
-    "days_to_expiry": 373,
+    "expiry": "2027-10-15",
+    "strike": 210.0,
+    "bid": 145.2,
+    "ask": 160.2,
+    "open_interest": 1,
+    "volume": 1,
+    "days_to_expiry": 309,
     "quote": "ok",
-    "mid": 141.3,
-    "spread_pct": 10.3,
-    "iv": 0.7501,
+    "mid": 152.7,
+    "spread_pct": 9.8,
+    "iv": 0.8713,
     "iv_source": "chain",
-    "delta": 0.81,
-    "cost_usd": 14860.0,
-    "breakeven": 388.6,
-    "breakeven_pct_above_last": 15.5,
+    "delta": 0.839,
+    "cost_usd": 16020.0,
+    "breakeven": 370.2,
+    "breakeven_pct_above_last": 13.6,
     "liquidity": "thin"
    },
    "option_alt": {
@@ -2225,35 +1318,35 @@
     "ask": 150.0,
     "open_interest": 12,
     "volume": 11,
-    "days_to_expiry": 310,
+    "days_to_expiry": 309,
     "quote": "ok",
     "mid": 142.0,
     "spread_pct": 11.3,
-    "iv": 0.6066,
+    "iv": 0.6314,
     "iv_source": "chain",
-    "delta": 0.898,
+    "delta": 0.883,
     "cost_usd": 15000.0,
     "breakeven": 350.0,
-    "breakeven_pct_above_last": 4.0,
+    "breakeven_pct_above_last": 7.4,
     "liquidity": "thin"
    }
   },
   "HPE": {
    "sym": "HPE",
-   "last": 47.15,
-   "pulled_utc": "2026-12-10 11:39",
+   "last": 43.76,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 190,
-     "calls": 22,
+     "days_to_expiry": 189,
+     "calls": 23,
      "with_bid": 0,
-     "stale": 22,
+     "stale": 23,
      "band_60_90": []
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 282,
+     "days_to_expiry": 281,
      "calls": 17,
      "with_bid": 0,
      "stale": 17,
@@ -2261,7 +1354,7 @@
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 373,
+     "days_to_expiry": 372,
      "calls": 13,
      "with_bid": 0,
      "stale": 13,
@@ -2269,167 +1362,141 @@
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 408,
+     "days_to_expiry": 407,
      "calls": 26,
      "with_bid": 0,
      "stale": 26,
      "band_60_90": []
     }
    ],
-   "n_contracts": 78,
+   "n_contracts": 79,
    "option": {
     "liquidity": "none",
     "quote": "stale"
    }
   },
-  "FLEX": {
-   "sym": "FLEX",
-   "last": 71.66,
-   "pulled_utc": "2026-12-10 11:39",
+  "DELL": {
+   "sym": "DELL",
+   "last": 329.99,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
+     "expiry": "2027-06-17",
+     "days_to_expiry": 189,
+     "calls": 98,
+     "with_bid": 7,
+     "stale": 91,
+     "band_60_90": []
+    },
+    {
      "expiry": "2027-07-16",
-     "days_to_expiry": 219,
-     "calls": 12,
+     "days_to_expiry": 218,
+     "calls": 34,
      "with_bid": 0,
-     "stale": 12,
+     "stale": 34,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-08-20",
+     "days_to_expiry": 253,
+     "calls": 37,
+     "with_bid": 0,
+     "stale": 37,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-09-17",
+     "days_to_expiry": 281,
+     "calls": 96,
+     "with_bid": 10,
+     "stale": 86,
+     "band_60_90": [
+      {
+       "strike": 185.0,
+       "bid": 165.5,
+       "ask": 169.5,
+       "spread_pct": 2.4,
+       "open_interest": 21,
+       "volume": 11,
+       "iv": 0.8552,
+       "delta": 0.882,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2027-10-15",
+     "days_to_expiry": 309,
+     "calls": 27,
+     "with_bid": 0,
+     "stale": 27,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-11-19",
+     "days_to_expiry": 344,
+     "calls": 30,
+     "with_bid": 0,
+     "stale": 30,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-12-17",
+     "days_to_expiry": 372,
+     "calls": 103,
+     "with_bid": 4,
+     "stale": 99,
      "band_60_90": []
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 408,
+     "days_to_expiry": 407,
+     "calls": 98,
+     "with_bid": 4,
+     "stale": 94,
+     "band_60_90": []
+    }
+   ],
+   "n_contracts": 523,
+   "option": {
+    "liquidity": "none"
+   }
+  },
+  "FLEX": {
+   "sym": "FLEX",
+   "last": 66.63,
+   "pulled_utc": "2026-12-11 12:23",
+   "expiries_in_window": [
+    {
+     "expiry": "2027-07-16",
+     "days_to_expiry": 218,
+     "calls": 13,
+     "with_bid": 0,
+     "stale": 13,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2028-01-21",
+     "days_to_expiry": 407,
      "calls": 38,
      "with_bid": 2,
      "stale": 36,
      "band_60_90": []
     }
    ],
-   "n_contracts": 50,
+   "n_contracts": 51,
    "option": {
     "liquidity": "none"
    }
   },
-  "MCK": {
-   "sym": "MCK",
-   "last": 1073.41,
-   "pulled_utc": "2026-12-10 11:39",
-   "expiries_in_window": [
-    {
-     "expiry": "2027-06-17",
-     "days_to_expiry": 190,
-     "calls": 48,
-     "with_bid": 10,
-     "stale": 38,
-     "band_60_90": [
-      {
-       "strike": 880.0,
-       "bid": 226.2,
-       "ask": 233.6,
-       "spread_pct": 3.2,
-       "open_interest": 3,
-       "volume": 2,
-       "iv": 0.3978,
-       "delta": 0.818,
-       "quote": "ok"
-      }
-     ]
-    },
-    {
-     "expiry": "2027-09-17",
-     "days_to_expiry": 282,
-     "calls": 30,
-     "with_bid": 3,
-     "stale": 27,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2027-12-17",
-     "days_to_expiry": 373,
-     "calls": 20,
-     "with_bid": 0,
-     "stale": 20,
-     "band_60_90": []
-    },
-    {
-     "expiry": "2028-01-21",
-     "days_to_expiry": 408,
-     "calls": 77,
-     "with_bid": 25,
-     "stale": 52,
-     "band_60_90": [
-      {
-       "strike": 750.0,
-       "bid": 375.0,
-       "ask": 384.0,
-       "spread_pct": 2.4,
-       "open_interest": 0,
-       "volume": 1,
-       "iv": 0.4707,
-       "delta": 0.855,
-       "quote": "ok"
-      },
-      {
-       "strike": 840.0,
-       "bid": 298.0,
-       "ask": 307.0,
-       "spread_pct": 3.0,
-       "open_interest": 39,
-       "volume": 2,
-       "iv": 0.4131,
-       "delta": 0.811,
-       "quote": "ok"
-      }
-     ]
-    }
-   ],
-   "n_contracts": 175,
-   "option": {
-    "expiry": "2027-06-17",
-    "strike": 880.0,
-    "bid": 226.2,
-    "ask": 233.6,
-    "open_interest": 3,
-    "volume": 2,
-    "days_to_expiry": 190,
-    "quote": "ok",
-    "mid": 229.9,
-    "spread_pct": 3.2,
-    "iv": 0.3978,
-    "iv_source": "chain",
-    "delta": 0.818,
-    "cost_usd": 23360.0,
-    "breakeven": 1113.6,
-    "breakeven_pct_above_last": 3.7,
-    "liquidity": "thin"
-   },
-   "option_alt": {
-    "expiry": "2028-01-21",
-    "strike": 840.0,
-    "bid": 298.0,
-    "ask": 307.0,
-    "open_interest": 39,
-    "volume": 2,
-    "days_to_expiry": 408,
-    "quote": "ok",
-    "mid": 302.5,
-    "spread_pct": 3.0,
-    "iv": 0.4131,
-    "iv_source": "chain",
-    "delta": 0.811,
-    "cost_usd": 30700.0,
-    "breakeven": 1147.0,
-    "breakeven_pct_above_last": 6.9,
-    "liquidity": "thin"
-   }
-  },
   "NBIX": {
    "sym": "NBIX",
-   "last": 168.93,
-   "pulled_utc": "2026-12-10 11:39",
+   "last": 165.35,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 190,
+     "days_to_expiry": 189,
      "calls": 15,
      "with_bid": 2,
      "stale": 13,
@@ -2437,7 +1504,7 @@
     },
     {
      "expiry": "2027-07-16",
-     "days_to_expiry": 219,
+     "days_to_expiry": 218,
      "calls": 12,
      "with_bid": 2,
      "stale": 10,
@@ -2449,26 +1516,15 @@
        "spread_pct": 26.0,
        "open_interest": 1,
        "volume": 1,
-       "iv": 0.1841,
-       "delta": 0.8,
-       "quote": "ok"
-      },
-      {
-       "strike": 165.0,
-       "bid": 9.8,
-       "ask": 13.9,
-       "spread_pct": 34.6,
-       "open_interest": 2,
-       "volume": 1,
-       "iv": 0.2295,
-       "delta": 0.639,
+       "iv": 0.2416,
+       "delta": 0.715,
        "quote": "ok"
       }
      ]
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 282,
+     "days_to_expiry": 281,
      "calls": 2,
      "with_bid": 1,
      "stale": 1,
@@ -2480,15 +1536,15 @@
        "spread_pct": 11.6,
        "open_interest": 1,
        "volume": 0,
-       "iv": 0.4125,
-       "delta": 0.754,
+       "iv": 0.4644,
+       "delta": 0.726,
        "quote": "ok"
       }
      ]
     },
     {
      "expiry": "2027-10-15",
-     "days_to_expiry": 310,
+     "days_to_expiry": 309,
      "calls": 5,
      "with_bid": 1,
      "stale": 4,
@@ -2496,7 +1552,7 @@
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 373,
+     "days_to_expiry": 372,
      "calls": 30,
      "with_bid": 5,
      "stale": 25,
@@ -2508,8 +1564,8 @@
        "spread_pct": 5.2,
        "open_interest": 1,
        "volume": 1,
-       "iv": 0.6982,
-       "delta": 0.861,
+       "iv": 0.7728,
+       "delta": 0.847,
        "quote": "ok"
       },
       {
@@ -2519,8 +1575,8 @@
        "spread_pct": 13.3,
        "open_interest": 2,
        "volume": 2,
-       "iv": 0.2996,
-       "delta": 0.848,
+       "iv": 0.3585,
+       "delta": 0.803,
        "quote": "ok"
       }
      ]
@@ -2528,48 +1584,29 @@
    ],
    "n_contracts": 64,
    "option": {
-    "expiry": "2027-09-17",
-    "strike": 145.0,
-    "bid": 32.5,
-    "ask": 36.5,
-    "open_interest": 1,
-    "volume": 0,
-    "days_to_expiry": 282,
-    "quote": "ok",
-    "mid": 34.5,
-    "spread_pct": 11.6,
-    "iv": 0.4125,
-    "iv_source": "chain",
-    "delta": 0.754,
-    "cost_usd": 3650.0,
-    "breakeven": 181.5,
-    "breakeven_pct_above_last": 7.4,
-    "liquidity": "thin"
-   },
-   "option_alt": {
     "expiry": "2027-12-17",
     "strike": 135.0,
     "bid": 35.0,
     "ask": 40.0,
     "open_interest": 2,
     "volume": 2,
-    "days_to_expiry": 373,
+    "days_to_expiry": 372,
     "quote": "ok",
     "mid": 37.5,
     "spread_pct": 13.3,
-    "iv": 0.2996,
+    "iv": 0.3585,
     "iv_source": "chain",
-    "delta": 0.848,
+    "delta": 0.803,
     "cost_usd": 4000.0,
     "breakeven": 175.0,
-    "breakeven_pct_above_last": 3.6,
+    "breakeven_pct_above_last": 5.8,
     "liquidity": "thin"
    }
   },
   "ALSN": {
    "sym": "ALSN",
-   "last": 129.62,
-   "pulled_utc": "2026-12-10 11:40",
+   "last": 123.01,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [],
    "n_contracts": 0,
    "option": {
@@ -2579,39 +1616,39 @@
   },
   "BTSG": {
    "sym": "BTSG",
-   "last": 67.92,
-   "pulled_utc": "2026-12-10 11:40",
+   "last": 68.06,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
      "expiry": "2027-07-16",
-     "days_to_expiry": 219,
-     "calls": 5,
+     "days_to_expiry": 218,
+     "calls": 6,
      "with_bid": 0,
-     "stale": 5,
+     "stale": 6,
      "band_60_90": []
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 373,
+     "days_to_expiry": 372,
      "calls": 15,
      "with_bid": 1,
      "stale": 14,
      "band_60_90": []
     }
    ],
-   "n_contracts": 20,
+   "n_contracts": 21,
    "option": {
     "liquidity": "none"
    }
   },
   "EOG": {
    "sym": "EOG",
-   "last": 150.11,
-   "pulled_utc": "2026-12-10 11:40",
+   "last": 147.93,
+   "pulled_utc": "2026-12-11 12:23",
    "expiries_in_window": [
     {
      "expiry": "2027-06-17",
-     "days_to_expiry": 190,
+     "days_to_expiry": 189,
      "calls": 23,
      "with_bid": 2,
      "stale": 21,
@@ -2619,15 +1656,15 @@
     },
     {
      "expiry": "2027-07-16",
-     "days_to_expiry": 219,
-     "calls": 4,
+     "days_to_expiry": 218,
+     "calls": 6,
      "with_bid": 0,
-     "stale": 4,
+     "stale": 6,
      "band_60_90": []
     },
     {
      "expiry": "2027-09-17",
-     "days_to_expiry": 282,
+     "days_to_expiry": 281,
      "calls": 16,
      "with_bid": 0,
      "stale": 16,
@@ -2635,15 +1672,15 @@
     },
     {
      "expiry": "2027-12-17",
-     "days_to_expiry": 373,
-     "calls": 6,
+     "days_to_expiry": 372,
+     "calls": 7,
      "with_bid": 0,
-     "stale": 6,
+     "stale": 7,
      "band_60_90": []
     },
     {
      "expiry": "2028-01-21",
-     "days_to_expiry": 408,
+     "days_to_expiry": 407,
      "calls": 35,
      "with_bid": 7,
      "stale": 28,
@@ -2655,14 +1692,14 @@
        "spread_pct": 6.5,
        "open_interest": 27,
        "volume": 1,
-       "iv": 0.7289,
-       "delta": 0.842,
+       "iv": 0.774,
+       "delta": 0.835,
        "quote": "ok"
       }
      ]
     }
    ],
-   "n_contracts": 84,
+   "n_contracts": 87,
    "option": {
     "expiry": "2028-01-21",
     "strike": 97.5,
@@ -2670,17 +1707,1693 @@
     "ask": 71.0,
     "open_interest": 27,
     "volume": 1,
-    "days_to_expiry": 408,
+    "days_to_expiry": 407,
     "quote": "ok",
     "mid": 68.75,
     "spread_pct": 6.5,
-    "iv": 0.7289,
+    "iv": 0.774,
     "iv_source": "chain",
-    "delta": 0.842,
+    "delta": 0.835,
     "cost_usd": 7100.0,
     "breakeven": 168.5,
-    "breakeven_pct_above_last": 12.3,
+    "breakeven_pct_above_last": 13.9,
     "liquidity": "thin"
+   }
+  },
+  "MAR": {
+   "sym": "MAR",
+   "last": 421.29,
+   "pulled_utc": "2026-12-11 12:23",
+   "expiries_in_window": [
+    {
+     "expiry": "2027-06-17",
+     "days_to_expiry": 189,
+     "calls": 33,
+     "with_bid": 0,
+     "stale": 33,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-07-16",
+     "days_to_expiry": 218,
+     "calls": 13,
+     "with_bid": 0,
+     "stale": 13,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-09-17",
+     "days_to_expiry": 281,
+     "calls": 28,
+     "with_bid": 0,
+     "stale": 28,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-12-17",
+     "days_to_expiry": 372,
+     "calls": 22,
+     "with_bid": 0,
+     "stale": 22,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2028-01-21",
+     "days_to_expiry": 407,
+     "calls": 49,
+     "with_bid": 1,
+     "stale": 48,
+     "band_60_90": []
+    }
+   ],
+   "n_contracts": 145,
+   "option": {
+    "liquidity": "none",
+    "quote": "stale"
+   }
+  },
+  "ALL": {
+   "sym": "ALL",
+   "last": 260.53,
+   "pulled_utc": "2026-12-11 12:23",
+   "expiries_in_window": [
+    {
+     "expiry": "2027-06-17",
+     "days_to_expiry": 189,
+     "calls": 29,
+     "with_bid": 6,
+     "stale": 22,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-07-16",
+     "days_to_expiry": 218,
+     "calls": 2,
+     "with_bid": 0,
+     "stale": 2,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-09-17",
+     "days_to_expiry": 281,
+     "calls": 26,
+     "with_bid": 1,
+     "stale": 25,
+     "band_60_90": [
+      {
+       "strike": 220.0,
+       "bid": 47.6,
+       "ask": 51.0,
+       "spread_pct": 6.9,
+       "open_interest": 41,
+       "volume": 22,
+       "iv": 0.3087,
+       "delta": 0.809,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2027-12-17",
+     "days_to_expiry": 372,
+     "calls": 12,
+     "with_bid": 0,
+     "stale": 12,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2028-01-21",
+     "days_to_expiry": 407,
+     "calls": 24,
+     "with_bid": 1,
+     "stale": 23,
+     "band_60_90": [
+      {
+       "strike": 240.0,
+       "bid": 41.7,
+       "ask": 44.5,
+       "spread_pct": 6.5,
+       "open_interest": 44,
+       "volume": 3,
+       "iv": 0.3167,
+       "delta": 0.707,
+       "quote": "ok"
+      }
+     ]
+    }
+   ],
+   "n_contracts": 93,
+   "option": {
+    "expiry": "2027-09-17",
+    "strike": 220.0,
+    "bid": 47.6,
+    "ask": 51.0,
+    "open_interest": 41,
+    "volume": 22,
+    "days_to_expiry": 281,
+    "quote": "ok",
+    "mid": 49.3,
+    "spread_pct": 6.9,
+    "iv": 0.3087,
+    "iv_source": "chain",
+    "delta": 0.809,
+    "cost_usd": 5100.0,
+    "breakeven": 271.0,
+    "breakeven_pct_above_last": 4.0,
+    "liquidity": "thin"
+   },
+   "option_alt": {
+    "expiry": "2028-01-21",
+    "strike": 240.0,
+    "bid": 41.7,
+    "ask": 44.5,
+    "open_interest": 44,
+    "volume": 3,
+    "days_to_expiry": 407,
+    "quote": "ok",
+    "mid": 43.1,
+    "spread_pct": 6.5,
+    "iv": 0.3167,
+    "iv_source": "chain",
+    "delta": 0.707,
+    "cost_usd": 4450.0,
+    "breakeven": 284.5,
+    "breakeven_pct_above_last": 9.2,
+    "liquidity": "thin"
+   }
+  },
+  "URI": {
+   "sym": "URI",
+   "last": 1048.82,
+   "pulled_utc": "2026-12-11 12:23",
+   "expiries_in_window": [
+    {
+     "expiry": "2027-06-17",
+     "days_to_expiry": 189,
+     "calls": 63,
+     "with_bid": 15,
+     "stale": 48,
+     "band_60_90": [
+      {
+       "strike": 740.0,
+       "bid": 338.0,
+       "ask": 356.0,
+       "spread_pct": 5.2,
+       "open_interest": 0,
+       "volume": 1,
+       "iv": 0.5638,
+       "delta": 0.867,
+       "quote": "ok"
+      },
+      {
+       "strike": 800.0,
+       "bid": 348.0,
+       "ask": 364.0,
+       "spread_pct": 4.5,
+       "open_interest": 1,
+       "volume": 1,
+       "iv": 0.8009,
+       "delta": 0.786,
+       "quote": "ok"
+      },
+      {
+       "strike": 840.0,
+       "bid": 267.3,
+       "ask": 280.0,
+       "spread_pct": 4.6,
+       "open_interest": 2,
+       "volume": 0,
+       "iv": 0.5445,
+       "delta": 0.793,
+       "quote": "ok"
+      },
+      {
+       "strike": 1040.0,
+       "bid": 140.2,
+       "ask": 156.1,
+       "spread_pct": 10.7,
+       "open_interest": 3,
+       "volume": 2,
+       "iv": 0.5085,
+       "delta": 0.604,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2027-09-17",
+     "days_to_expiry": 281,
+     "calls": 44,
+     "with_bid": 8,
+     "stale": 36,
+     "band_60_90": [
+      {
+       "strike": 660.0,
+       "bid": 422.0,
+       "ask": 438.0,
+       "spread_pct": 3.7,
+       "open_interest": 2,
+       "volume": 0,
+       "iv": 0.5812,
+       "delta": 0.889,
+       "quote": "ok"
+      },
+      {
+       "strike": 740.0,
+       "bid": 356.0,
+       "ask": 368.0,
+       "spread_pct": 3.3,
+       "open_interest": 14,
+       "volume": 2,
+       "iv": 0.531,
+       "delta": 0.853,
+       "quote": "ok"
+      },
+      {
+       "strike": 760.0,
+       "bid": 342.0,
+       "ask": 362.0,
+       "spread_pct": 5.7,
+       "open_interest": 2,
+       "volume": 2,
+       "iv": 0.5465,
+       "delta": 0.835,
+       "quote": "ok"
+      },
+      {
+       "strike": 880.0,
+       "bid": 258.0,
+       "ask": 276.0,
+       "spread_pct": 6.7,
+       "open_interest": 4,
+       "volume": 3,
+       "iv": 0.507,
+       "delta": 0.754,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2027-12-17",
+     "days_to_expiry": 372,
+     "calls": 17,
+     "with_bid": 5,
+     "stale": 12,
+     "band_60_90": [
+      {
+       "strike": 720.0,
+       "bid": 470.0,
+       "ask": 488.0,
+       "spread_pct": 3.8,
+       "open_interest": 1,
+       "volume": 0,
+       "iv": 0.8331,
+       "delta": 0.82,
+       "quote": "ok"
+      },
+      {
+       "strike": 800.0,
+       "bid": 408.0,
+       "ask": 428.0,
+       "spread_pct": 4.8,
+       "open_interest": 6,
+       "volume": 0,
+       "iv": 0.764,
+       "delta": 0.785,
+       "quote": "ok"
+      },
+      {
+       "strike": 960.0,
+       "bid": 304.5,
+       "ask": 320.0,
+       "spread_pct": 5.0,
+       "open_interest": 1,
+       "volume": 2,
+       "iv": 0.6691,
+       "delta": 0.702,
+       "quote": "ok"
+      },
+      {
+       "strike": 980.0,
+       "bid": 291.4,
+       "ask": 308.0,
+       "spread_pct": 5.5,
+       "open_interest": 3,
+       "volume": 10,
+       "iv": 0.6579,
+       "delta": 0.69,
+       "quote": "ok"
+      },
+      {
+       "strike": 1020.0,
+       "bid": 268.8,
+       "ask": 286.0,
+       "spread_pct": 6.2,
+       "open_interest": 5,
+       "volume": 10,
+       "iv": 0.6417,
+       "delta": 0.666,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2028-01-21",
+     "days_to_expiry": 407,
+     "calls": 89,
+     "with_bid": 40,
+     "stale": 49,
+     "band_60_90": [
+      {
+       "strike": 570.0,
+       "bid": 596.0,
+       "ask": 616.0,
+       "spread_pct": 3.3,
+       "open_interest": 36,
+       "volume": 0,
+       "iv": 0.9768,
+       "delta": 0.875,
+       "quote": "ok"
+      },
+      {
+       "strike": 640.0,
+       "bid": 502.0,
+       "ask": 518.0,
+       "spread_pct": 3.1,
+       "open_interest": 1,
+       "volume": 0,
+       "iv": 0.7509,
+       "delta": 0.859,
+       "quote": "ok"
+      },
+      {
+       "strike": 660.0,
+       "bid": 490.0,
+       "ask": 504.0,
+       "spread_pct": 2.8,
+       "open_interest": 1,
+       "volume": 1,
+       "iv": 0.7459,
+       "delta": 0.85,
+       "quote": "ok"
+      },
+      {
+       "strike": 670.0,
+       "bid": 406.0,
+       "ask": 422.0,
+       "spread_pct": 3.9,
+       "open_interest": 1,
+       "volume": 1,
+       "iv": 0.4802,
+       "delta": 0.89,
+       "quote": "ok"
+      },
+      {
+       "strike": 700.0,
+       "bid": 410.0,
+       "ask": 428.0,
+       "spread_pct": 4.3,
+       "open_interest": 0,
+       "volume": 1,
+       "iv": 0.5509,
+       "delta": 0.856,
+       "quote": "ok"
+      },
+      {
+       "strike": 740.0,
+       "bid": 382.0,
+       "ask": 400.0,
+       "spread_pct": 4.6,
+       "open_interest": 13,
+       "volume": 3,
+       "iv": 0.5427,
+       "delta": 0.835,
+       "quote": "ok"
+      },
+      {
+       "strike": 750.0,
+       "bid": 416.0,
+       "ask": 434.0,
+       "spread_pct": 4.2,
+       "open_interest": 1,
+       "volume": 1,
+       "iv": 0.6728,
+       "delta": 0.813,
+       "quote": "ok"
+      },
+      {
+       "strike": 760.0,
+       "bid": 431.9,
+       "ask": 449.9,
+       "spread_pct": 4.1,
+       "open_interest": 1,
+       "volume": 1,
+       "iv": 0.7396,
+       "delta": 0.805,
+       "quote": "ok"
+      },
+      {
+       "strike": 800.0,
+       "bid": 340.0,
+       "ask": 358.0,
+       "spread_pct": 5.2,
+       "open_interest": 24,
+       "volume": 1,
+       "iv": 0.5245,
+       "delta": 0.801,
+       "quote": "ok"
+      },
+      {
+       "strike": 830.0,
+       "bid": 390.0,
+       "ask": 406.0,
+       "spread_pct": 4.0,
+       "open_interest": 5,
+       "volume": 1,
+       "iv": 0.7141,
+       "delta": 0.772,
+       "quote": "ok"
+      },
+      {
+       "strike": 860.0,
+       "bid": 372.0,
+       "ask": 388.0,
+       "spread_pct": 4.2,
+       "open_interest": 5,
+       "volume": 1,
+       "iv": 0.7028,
+       "delta": 0.758,
+       "quote": "ok"
+      },
+      {
+       "strike": 870.0,
+       "bid": 366.0,
+       "ask": 382.0,
+       "spread_pct": 4.3,
+       "open_interest": 8,
+       "volume": 1,
+       "iv": 0.6988,
+       "delta": 0.753,
+       "quote": "ok"
+      },
+      {
+       "strike": 880.0,
+       "bid": 326.0,
+       "ask": 342.0,
+       "spread_pct": 4.8,
+       "open_interest": 0,
+       "volume": 2,
+       "iv": 0.6027,
+       "delta": 0.747,
+       "quote": "ok"
+      },
+      {
+       "strike": 900.0,
+       "bid": 274.0,
+       "ask": 292.0,
+       "spread_pct": 6.4,
+       "open_interest": 0,
+       "volume": 1,
+       "iv": 0.5169,
+       "delta": 0.737,
+       "quote": "ok"
+      },
+      {
+       "strike": 910.0,
+       "bid": 342.0,
+       "ask": 358.0,
+       "spread_pct": 4.6,
+       "open_interest": 1,
+       "volume": 1,
+       "iv": 0.6821,
+       "delta": 0.732,
+       "quote": "ok"
+      },
+      {
+       "strike": 920.0,
+       "bid": 266.0,
+       "ask": 280.0,
+       "spread_pct": 5.1,
+       "open_interest": 1,
+       "volume": 1,
+       "iv": 0.5115,
+       "delta": 0.724,
+       "quote": "ok"
+      },
+      {
+       "strike": 930.0,
+       "bid": 122.0,
+       "ask": 133.9,
+       "spread_pct": 9.3,
+       "open_interest": 2,
+       "volume": 1,
+       "iv": 0.1328,
+       "delta": 0.894,
+       "quote": "ok"
+      },
+      {
+       "strike": 960.0,
+       "bid": 276.0,
+       "ask": 294.0,
+       "spread_pct": 6.3,
+       "open_interest": 20,
+       "volume": 1,
+       "iv": 0.5712,
+       "delta": 0.699,
+       "quote": "ok"
+      },
+      {
+       "strike": 990.0,
+       "bid": 229.7,
+       "ask": 244.0,
+       "spread_pct": 6.0,
+       "open_interest": 8,
+       "volume": 1,
+       "iv": 0.5025,
+       "delta": 0.677,
+       "quote": "ok"
+      },
+      {
+       "strike": 1020.0,
+       "bid": 278.0,
+       "ask": 296.0,
+       "spread_pct": 6.3,
+       "open_interest": 6,
+       "volume": 6,
+       "iv": 0.6367,
+       "delta": 0.671,
+       "quote": "ok"
+      },
+      {
+       "strike": 1030.0,
+       "bid": 273.5,
+       "ask": 290.0,
+       "spread_pct": 5.9,
+       "open_interest": 4,
+       "volume": 8,
+       "iv": 0.6332,
+       "delta": 0.666,
+       "quote": "ok"
+      },
+      {
+       "strike": 1050.0,
+       "bid": 200.2,
+       "ask": 218.0,
+       "spread_pct": 8.5,
+       "open_interest": 2,
+       "volume": 1,
+       "iv": 0.5001,
+       "delta": 0.635,
+       "quote": "ok"
+      },
+      {
+       "strike": 1070.0,
+       "bid": 244.0,
+       "ask": 260.0,
+       "spread_pct": 6.3,
+       "open_interest": 9,
+       "volume": 6,
+       "iv": 0.5978,
+       "delta": 0.639,
+       "quote": "ok"
+      }
+     ]
+    }
+   ],
+   "n_contracts": 213,
+   "option": {
+    "expiry": "2027-09-17",
+    "strike": 880.0,
+    "bid": 258.0,
+    "ask": 276.0,
+    "open_interest": 4,
+    "volume": 3,
+    "days_to_expiry": 281,
+    "quote": "ok",
+    "mid": 267.0,
+    "spread_pct": 6.7,
+    "iv": 0.507,
+    "iv_source": "chain",
+    "delta": 0.754,
+    "cost_usd": 27600.0,
+    "breakeven": 1156.0,
+    "breakeven_pct_above_last": 10.2,
+    "liquidity": "thin"
+   },
+   "option_alt": {
+    "expiry": "2028-01-21",
+    "strike": 570.0,
+    "bid": 596.0,
+    "ask": 616.0,
+    "open_interest": 36,
+    "volume": 0,
+    "days_to_expiry": 407,
+    "quote": "ok",
+    "mid": 606.0,
+    "spread_pct": 3.3,
+    "iv": 0.9768,
+    "iv_source": "chain",
+    "delta": 0.875,
+    "cost_usd": 61600.0,
+    "breakeven": 1186.0,
+    "breakeven_pct_above_last": 13.1,
+    "liquidity": "thin"
+   }
+  },
+  "AFL": {
+   "sym": "AFL",
+   "last": 119.77,
+   "pulled_utc": "2026-12-11 12:23",
+   "expiries_in_window": [
+    {
+     "expiry": "2027-06-17",
+     "days_to_expiry": 189,
+     "calls": 19,
+     "with_bid": 1,
+     "stale": 18,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-09-17",
+     "days_to_expiry": 281,
+     "calls": 15,
+     "with_bid": 2,
+     "stale": 13,
+     "band_60_90": [
+      {
+       "strike": 115.0,
+       "bid": 16.2,
+       "ask": 19.4,
+       "spread_pct": 18.0,
+       "open_interest": 39,
+       "volume": 1,
+       "iv": 0.4137,
+       "delta": 0.647,
+       "quote": "ok"
+      },
+      {
+       "strike": 120.0,
+       "bid": 11.7,
+       "ask": 15.7,
+       "spread_pct": 29.2,
+       "open_interest": 5,
+       "volume": 1,
+       "iv": 0.3785,
+       "delta": 0.6,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2027-12-17",
+     "days_to_expiry": 372,
+     "calls": 10,
+     "with_bid": 0,
+     "stale": 10,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2028-01-21",
+     "days_to_expiry": 407,
+     "calls": 25,
+     "with_bid": 7,
+     "stale": 18,
+     "band_60_90": [
+      {
+       "strike": 85.0,
+       "bid": 44.0,
+       "ask": 48.1,
+       "spread_pct": 8.9,
+       "open_interest": 4,
+       "volume": 1,
+       "iv": 0.5922,
+       "delta": 0.824,
+       "quote": "ok"
+      }
+     ]
+    }
+   ],
+   "n_contracts": 69,
+   "option": {
+    "expiry": "2028-01-21",
+    "strike": 85.0,
+    "bid": 44.0,
+    "ask": 48.1,
+    "open_interest": 4,
+    "volume": 1,
+    "days_to_expiry": 407,
+    "quote": "ok",
+    "mid": 46.05,
+    "spread_pct": 8.9,
+    "iv": 0.5922,
+    "iv_source": "chain",
+    "delta": 0.824,
+    "cost_usd": 4810.0,
+    "breakeven": 133.1,
+    "breakeven_pct_above_last": 11.1,
+    "liquidity": "thin"
+   },
+   "option_alt": {
+    "expiry": "2027-09-17",
+    "strike": 115.0,
+    "bid": 16.2,
+    "ask": 19.4,
+    "open_interest": 39,
+    "volume": 1,
+    "days_to_expiry": 281,
+    "quote": "ok",
+    "mid": 17.8,
+    "spread_pct": 18.0,
+    "iv": 0.4137,
+    "iv_source": "chain",
+    "delta": 0.647,
+    "cost_usd": 1940.0,
+    "breakeven": 134.4,
+    "breakeven_pct_above_last": 12.2,
+    "liquidity": "thin"
+   }
+  },
+  "ROP": {
+   "sym": "ROP",
+   "last": 472.56,
+   "pulled_utc": "2026-12-11 12:23",
+   "expiries_in_window": [],
+   "n_contracts": 0,
+   "option": {
+    "liquidity": "none"
+   },
+   "note": "no expiry 180 to 460 days out"
+  },
+  "APP": {
+   "sym": "APP",
+   "last": 438.37,
+   "pulled_utc": "2026-12-11 12:23",
+   "expiries_in_window": [
+    {
+     "expiry": "2027-06-17",
+     "days_to_expiry": 189,
+     "calls": 111,
+     "with_bid": 6,
+     "stale": 105,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-09-17",
+     "days_to_expiry": 281,
+     "calls": 54,
+     "with_bid": 1,
+     "stale": 53,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-12-17",
+     "days_to_expiry": 372,
+     "calls": 54,
+     "with_bid": 0,
+     "stale": 54,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2028-01-21",
+     "days_to_expiry": 407,
+     "calls": 105,
+     "with_bid": 1,
+     "stale": 104,
+     "band_60_90": []
+    }
+   ],
+   "n_contracts": 324,
+   "option": {
+    "liquidity": "none"
+   }
+  },
+  "TOST": {
+   "sym": "TOST",
+   "last": 32.41,
+   "pulled_utc": "2026-12-11 12:23",
+   "expiries_in_window": [
+    {
+     "expiry": "2027-06-17",
+     "days_to_expiry": 189,
+     "calls": 21,
+     "with_bid": 2,
+     "stale": 19,
+     "band_60_90": [
+      {
+       "strike": 20.0,
+       "bid": 14.45,
+       "ask": 18.0,
+       "spread_pct": 21.9,
+       "open_interest": 1,
+       "volume": 0,
+       "iv": 1.2073,
+       "delta": 0.845,
+       "quote": "ok"
+      },
+      {
+       "strike": 27.0,
+       "bid": 8.7,
+       "ask": 10.4,
+       "spread_pct": 17.8,
+       "open_interest": 10,
+       "volume": 0,
+       "iv": 0.773,
+       "delta": 0.74,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2028-01-21",
+     "days_to_expiry": 407,
+     "calls": 17,
+     "with_bid": 0,
+     "stale": 17,
+     "band_60_90": []
+    }
+   ],
+   "n_contracts": 38,
+   "option": {
+    "expiry": "2027-06-17",
+    "strike": 20.0,
+    "bid": 14.45,
+    "ask": 18.0,
+    "open_interest": 1,
+    "volume": 0,
+    "days_to_expiry": 189,
+    "quote": "ok",
+    "mid": 16.23,
+    "spread_pct": 21.9,
+    "iv": 1.2073,
+    "iv_source": "chain",
+    "delta": 0.845,
+    "cost_usd": 1800.0,
+    "breakeven": 38.0,
+    "breakeven_pct_above_last": 17.2,
+    "liquidity": "thin"
+   },
+   "option_alt": {
+    "expiry": "2027-06-17",
+    "strike": 27.0,
+    "bid": 8.7,
+    "ask": 10.4,
+    "open_interest": 10,
+    "volume": 0,
+    "days_to_expiry": 189,
+    "quote": "ok",
+    "mid": 9.55,
+    "spread_pct": 17.8,
+    "iv": 0.773,
+    "iv_source": "chain",
+    "delta": 0.74,
+    "cost_usd": 1040.0,
+    "breakeven": 37.4,
+    "breakeven_pct_above_last": 15.4,
+    "liquidity": "thin"
+   }
+  },
+  "ABNB": {
+   "sym": "ABNB",
+   "last": 184.07,
+   "pulled_utc": "2026-12-11 12:23",
+   "expiries_in_window": [
+    {
+     "expiry": "2027-06-17",
+     "days_to_expiry": 189,
+     "calls": 36,
+     "with_bid": 2,
+     "stale": 34,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-07-16",
+     "days_to_expiry": 218,
+     "calls": 16,
+     "with_bid": 0,
+     "stale": 16,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2027-09-17",
+     "days_to_expiry": 281,
+     "calls": 27,
+     "with_bid": 1,
+     "stale": 26,
+     "band_60_90": [
+      {
+       "strike": 145.0,
+       "bid": 42.4,
+       "ask": 45.9,
+       "spread_pct": 7.9,
+       "open_interest": 2,
+       "volume": 2,
+       "iv": 0.3638,
+       "delta": 0.842,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2027-12-17",
+     "days_to_expiry": 372,
+     "calls": 37,
+     "with_bid": 4,
+     "stale": 33,
+     "band_60_90": [
+      {
+       "strike": 95.0,
+       "bid": 100.5,
+       "ask": 104.5,
+       "spread_pct": 3.9,
+       "open_interest": 16,
+       "volume": 6,
+       "iv": 0.8449,
+       "delta": 0.894,
+       "quote": "ok"
+      },
+      {
+       "strike": 155.0,
+       "bid": 53.5,
+       "ask": 58.0,
+       "spread_pct": 8.1,
+       "open_interest": 32,
+       "volume": 2,
+       "iv": 0.5887,
+       "delta": 0.744,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2028-01-21",
+     "days_to_expiry": 407,
+     "calls": 37,
+     "with_bid": 3,
+     "stale": 34,
+     "band_60_90": []
+    }
+   ],
+   "n_contracts": 153,
+   "option": {
+    "expiry": "2027-09-17",
+    "strike": 145.0,
+    "bid": 42.4,
+    "ask": 45.9,
+    "open_interest": 2,
+    "volume": 2,
+    "days_to_expiry": 281,
+    "quote": "ok",
+    "mid": 44.15,
+    "spread_pct": 7.9,
+    "iv": 0.3638,
+    "iv_source": "chain",
+    "delta": 0.842,
+    "cost_usd": 4590.0,
+    "breakeven": 190.9,
+    "breakeven_pct_above_last": 3.7,
+    "liquidity": "thin"
+   },
+   "option_alt": {
+    "expiry": "2027-12-17",
+    "strike": 155.0,
+    "bid": 53.5,
+    "ask": 58.0,
+    "open_interest": 32,
+    "volume": 2,
+    "days_to_expiry": 372,
+    "quote": "ok",
+    "mid": 55.75,
+    "spread_pct": 8.1,
+    "iv": 0.5887,
+    "iv_source": "chain",
+    "delta": 0.744,
+    "cost_usd": 5800.0,
+    "breakeven": 213.0,
+    "breakeven_pct_above_last": 15.7,
+    "liquidity": "thin"
+   }
+  },
+  "JPM": {
+   "sym": "JPM",
+   "last": 303.18,
+   "pulled_utc": "2026-12-11 12:23",
+   "expiries_in_window": [
+    {
+     "expiry": "2027-06-17",
+     "days_to_expiry": 189,
+     "calls": 69,
+     "with_bid": 6,
+     "stale": 63,
+     "band_60_90": [
+      {
+       "strike": 145.0,
+       "bid": 189.5,
+       "ask": 192.95,
+       "spread_pct": 1.8,
+       "open_interest": 10,
+       "volume": 1,
+       "iv": 1.5574,
+       "delta": 0.892,
+       "quote": "ok"
+      },
+      {
+       "strike": 155.0,
+       "bid": 179.4,
+       "ask": 183.15,
+       "spread_pct": 2.1,
+       "open_interest": 41,
+       "volume": 20,
+       "iv": 1.4518,
+       "delta": 0.882,
+       "quote": "ok"
+      },
+      {
+       "strike": 180.0,
+       "bid": 155.5,
+       "ask": 159.2,
+       "spread_pct": 2.4,
+       "open_interest": 215,
+       "volume": 1,
+       "iv": 1.2391,
+       "delta": 0.854,
+       "quote": "ok"
+      },
+      {
+       "strike": 195.0,
+       "bid": 141.55,
+       "ask": 144.9,
+       "spread_pct": 2.3,
+       "open_interest": 135,
+       "volume": 1,
+       "iv": 1.1303,
+       "delta": 0.835,
+       "quote": "ok"
+      },
+      {
+       "strike": 215.0,
+       "bid": 111.75,
+       "ask": 114.5,
+       "spread_pct": 2.4,
+       "open_interest": 0,
+       "volume": 0,
+       "iv": 0.8098,
+       "delta": 0.82,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2027-09-17",
+     "days_to_expiry": 281,
+     "calls": 42,
+     "with_bid": 4,
+     "stale": 38,
+     "band_60_90": [
+      {
+       "strike": 180.0,
+       "bid": 157.0,
+       "ask": 160.8,
+       "spread_pct": 2.4,
+       "open_interest": 1,
+       "volume": 0,
+       "iv": 1.041,
+       "delta": 0.856,
+       "quote": "ok"
+      },
+      {
+       "strike": 230.0,
+       "bid": 100.1,
+       "ask": 103.35,
+       "spread_pct": 3.2,
+       "open_interest": 6,
+       "volume": 1,
+       "iv": 0.6326,
+       "delta": 0.797,
+       "quote": "ok"
+      },
+      {
+       "strike": 240.0,
+       "bid": 100.4,
+       "ask": 103.65,
+       "spread_pct": 3.2,
+       "open_interest": 3,
+       "volume": 1,
+       "iv": 0.7047,
+       "delta": 0.769,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2027-12-17",
+     "days_to_expiry": 372,
+     "calls": 52,
+     "with_bid": 10,
+     "stale": 42,
+     "band_60_90": [
+      {
+       "strike": 145.0,
+       "bid": 205.0,
+       "ask": 210.0,
+       "spread_pct": 2.4,
+       "open_interest": 9,
+       "volume": 15,
+       "iv": 1.3899,
+       "delta": 0.895,
+       "quote": "ok"
+      },
+      {
+       "strike": 155.0,
+       "bid": 180.0,
+       "ask": 185.0,
+       "spread_pct": 2.7,
+       "open_interest": 28,
+       "volume": 20,
+       "iv": 1.0545,
+       "delta": 0.885,
+       "quote": "ok"
+      },
+      {
+       "strike": 165.0,
+       "bid": 171.0,
+       "ask": 175.5,
+       "spread_pct": 2.6,
+       "open_interest": 27,
+       "volume": 1,
+       "iv": 0.9945,
+       "delta": 0.875,
+       "quote": "ok"
+      },
+      {
+       "strike": 180.0,
+       "bid": 147.0,
+       "ask": 150.25,
+       "spread_pct": 2.2,
+       "open_interest": 52,
+       "volume": 2,
+       "iv": 0.7599,
+       "delta": 0.868,
+       "quote": "ok"
+      },
+      {
+       "strike": 195.0,
+       "bid": 144.0,
+       "ask": 148.5,
+       "spread_pct": 3.1,
+       "open_interest": 93,
+       "volume": 8,
+       "iv": 0.8443,
+       "delta": 0.839,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2028-01-21",
+     "days_to_expiry": 407,
+     "calls": 44,
+     "with_bid": 4,
+     "stale": 40,
+     "band_60_90": [
+      {
+       "strike": 155.0,
+       "bid": 202.0,
+       "ask": 207.0,
+       "spread_pct": 2.4,
+       "open_interest": 30,
+       "volume": 2,
+       "iv": 1.3478,
+       "delta": 0.888,
+       "quote": "ok"
+      },
+      {
+       "strike": 165.0,
+       "bid": 169.0,
+       "ask": 173.5,
+       "spread_pct": 2.6,
+       "open_interest": 42,
+       "volume": 12,
+       "iv": 0.9218,
+       "delta": 0.876,
+       "quote": "ok"
+      },
+      {
+       "strike": 180.0,
+       "bid": 156.0,
+       "ask": 160.0,
+       "spread_pct": 2.5,
+       "open_interest": 38,
+       "volume": 15,
+       "iv": 0.853,
+       "delta": 0.86,
+       "quote": "ok"
+      }
+     ]
+    }
+   ],
+   "n_contracts": 207,
+   "option": {
+    "expiry": "2027-09-17",
+    "strike": 230.0,
+    "bid": 100.1,
+    "ask": 103.35,
+    "open_interest": 6,
+    "volume": 1,
+    "days_to_expiry": 281,
+    "quote": "ok",
+    "mid": 101.72,
+    "spread_pct": 3.2,
+    "iv": 0.6326,
+    "iv_source": "chain",
+    "delta": 0.797,
+    "cost_usd": 10335.0,
+    "breakeven": 333.35,
+    "breakeven_pct_above_last": 10.0,
+    "liquidity": "thin"
+   },
+   "option_alt": {
+    "expiry": "2027-06-17",
+    "strike": 180.0,
+    "bid": 155.5,
+    "ask": 159.2,
+    "open_interest": 215,
+    "volume": 1,
+    "days_to_expiry": 189,
+    "quote": "ok",
+    "mid": 157.35,
+    "spread_pct": 2.4,
+    "iv": 1.2391,
+    "iv_source": "chain",
+    "delta": 0.854,
+    "cost_usd": 15920.0,
+    "breakeven": 339.2,
+    "breakeven_pct_above_last": 11.9,
+    "liquidity": "ok"
+   }
+  },
+  "TMUS": {
+   "sym": "TMUS",
+   "last": 161.43,
+   "pulled_utc": "2026-12-11 12:23",
+   "expiries_in_window": [
+    {
+     "expiry": "2027-06-17",
+     "days_to_expiry": 189,
+     "calls": 32,
+     "with_bid": 1,
+     "stale": 30,
+     "band_60_90": [
+      {
+       "strike": 105.0,
+       "bid": 57.1,
+       "ask": 60.9,
+       "spread_pct": 6.4,
+       "open_interest": 2,
+       "volume": 1,
+       "iv": 0.5917,
+       "delta": 0.898,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2027-09-17",
+     "days_to_expiry": 281,
+     "calls": 30,
+     "with_bid": 2,
+     "stale": 28,
+     "band_60_90": [
+      {
+       "strike": 110.0,
+       "bid": 62.0,
+       "ask": 64.9,
+       "spread_pct": 4.6,
+       "open_interest": 0,
+       "volume": 3,
+       "iv": 0.6749,
+       "delta": 0.84,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2027-12-17",
+     "days_to_expiry": 372,
+     "calls": 17,
+     "with_bid": 0,
+     "stale": 17,
+     "band_60_90": []
+    },
+    {
+     "expiry": "2028-01-21",
+     "days_to_expiry": 407,
+     "calls": 40,
+     "with_bid": 2,
+     "stale": 38,
+     "band_60_90": [
+      {
+       "strike": 90.0,
+       "bid": 80.5,
+       "ask": 84.5,
+       "spread_pct": 4.8,
+       "open_interest": 0,
+       "volume": 0,
+       "iv": 0.7172,
+       "delta": 0.887,
+       "quote": "ok"
+      }
+     ]
+    }
+   ],
+   "n_contracts": 119,
+   "option": {
+    "expiry": "2027-09-17",
+    "strike": 110.0,
+    "bid": 62.0,
+    "ask": 64.9,
+    "open_interest": 0,
+    "volume": 3,
+    "days_to_expiry": 281,
+    "quote": "ok",
+    "mid": 63.45,
+    "spread_pct": 4.6,
+    "iv": 0.6749,
+    "iv_source": "chain",
+    "delta": 0.84,
+    "cost_usd": 6490.0,
+    "breakeven": 174.9,
+    "breakeven_pct_above_last": 8.3,
+    "liquidity": "thin"
+   },
+   "option_alt": {
+    "expiry": "2027-06-17",
+    "strike": 105.0,
+    "bid": 57.1,
+    "ask": 60.9,
+    "open_interest": 2,
+    "volume": 1,
+    "days_to_expiry": 189,
+    "quote": "ok",
+    "mid": 59.0,
+    "spread_pct": 6.4,
+    "iv": 0.5917,
+    "iv_source": "chain",
+    "delta": 0.898,
+    "cost_usd": 6090.0,
+    "breakeven": 165.9,
+    "breakeven_pct_above_last": 2.8,
+    "liquidity": "thin"
+   }
+  },
+  "MET": {
+   "sym": "MET",
+   "last": 91.56,
+   "pulled_utc": "2026-12-11 12:23",
+   "expiries_in_window": [
+    {
+     "expiry": "2027-06-17",
+     "days_to_expiry": 189,
+     "calls": 25,
+     "with_bid": 3,
+     "stale": 22,
+     "band_60_90": [
+      {
+       "strike": 60.0,
+       "bid": 38.1,
+       "ask": 41.2,
+       "spread_pct": 7.8,
+       "open_interest": 11,
+       "volume": 1,
+       "iv": 0.9531,
+       "delta": 0.839,
+       "quote": "ok"
+      },
+      {
+       "strike": 70.0,
+       "bid": 31.2,
+       "ask": 33.9,
+       "spread_pct": 8.3,
+       "open_interest": 9,
+       "volume": 1,
+       "iv": 0.8795,
+       "delta": 0.78,
+       "quote": "ok"
+      },
+      {
+       "strike": 72.5,
+       "bid": 27.8,
+       "ask": 30.5,
+       "spread_pct": 9.3,
+       "open_interest": 8,
+       "volume": 1,
+       "iv": 0.7795,
+       "delta": 0.768,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2027-09-17",
+     "days_to_expiry": 281,
+     "calls": 19,
+     "with_bid": 3,
+     "stale": 16,
+     "band_60_90": [
+      {
+       "strike": 65.0,
+       "bid": 36.0,
+       "ask": 40.0,
+       "spread_pct": 10.5,
+       "open_interest": 0,
+       "volume": 0,
+       "iv": 0.838,
+       "delta": 0.809,
+       "quote": "ok"
+      },
+      {
+       "strike": 87.5,
+       "bid": 16.0,
+       "ask": 19.7,
+       "spread_pct": 20.7,
+       "open_interest": 9,
+       "volume": 0,
+       "iv": 0.5063,
+       "delta": 0.653,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2027-12-17",
+     "days_to_expiry": 372,
+     "calls": 34,
+     "with_bid": 18,
+     "stale": 16,
+     "band_60_90": [
+      {
+       "strike": 50.0,
+       "bid": 50.0,
+       "ask": 54.0,
+       "spread_pct": 7.7,
+       "open_interest": 10,
+       "volume": 1,
+       "iv": 0.983,
+       "delta": 0.874,
+       "quote": "ok"
+      },
+      {
+       "strike": 55.0,
+       "bid": 45.5,
+       "ask": 49.5,
+       "spread_pct": 8.4,
+       "open_interest": 0,
+       "volume": 3,
+       "iv": 0.8984,
+       "delta": 0.856,
+       "quote": "ok"
+      },
+      {
+       "strike": 65.0,
+       "bid": 35.1,
+       "ask": 38.0,
+       "spread_pct": 7.9,
+       "open_interest": 84,
+       "volume": 1,
+       "iv": 0.6725,
+       "delta": 0.817,
+       "quote": "ok"
+      },
+      {
+       "strike": 67.5,
+       "bid": 32.4,
+       "ask": 36.5,
+       "spread_pct": 11.9,
+       "open_interest": 1,
+       "volume": 1,
+       "iv": 0.646,
+       "delta": 0.804,
+       "quote": "ok"
+      },
+      {
+       "strike": 70.0,
+       "bid": 30.5,
+       "ask": 34.2,
+       "spread_pct": 11.4,
+       "open_interest": 5,
+       "volume": 4,
+       "iv": 0.6197,
+       "delta": 0.79,
+       "quote": "ok"
+      },
+      {
+       "strike": 77.5,
+       "bid": 25.0,
+       "ask": 27.6,
+       "spread_pct": 9.9,
+       "open_interest": 2,
+       "volume": 1,
+       "iv": 0.5492,
+       "delta": 0.743,
+       "quote": "ok"
+      },
+      {
+       "strike": 85.0,
+       "bid": 15.5,
+       "ask": 18.6,
+       "spread_pct": 18.2,
+       "open_interest": 18,
+       "volume": 1,
+       "iv": 0.4279,
+       "delta": 0.685,
+       "quote": "ok"
+      },
+      {
+       "strike": 87.5,
+       "bid": 17.0,
+       "ask": 20.4,
+       "spread_pct": 18.2,
+       "open_interest": 113,
+       "volume": 12,
+       "iv": 0.5131,
+       "delta": 0.665,
+       "quote": "ok"
+      }
+     ]
+    },
+    {
+     "expiry": "2028-01-21",
+     "days_to_expiry": 407,
+     "calls": 35,
+     "with_bid": 10,
+     "stale": 25,
+     "band_60_90": [
+      {
+       "strike": 55.0,
+       "bid": 44.5,
+       "ask": 47.5,
+       "spread_pct": 6.5,
+       "open_interest": 2,
+       "volume": 2,
+       "iv": 0.7933,
+       "delta": 0.86,
+       "quote": "ok"
+      },
+      {
+       "strike": 65.0,
+       "bid": 35.0,
+       "ask": 39.0,
+       "spread_pct": 10.8,
+       "open_interest": 24,
+       "volume": 6,
+       "iv": 0.6595,
+       "delta": 0.817,
+       "quote": "ok"
+      },
+      {
+       "strike": 67.5,
+       "bid": 33.9,
+       "ask": 37.0,
+       "spread_pct": 8.7,
+       "open_interest": 1,
+       "volume": 1,
+       "iv": 0.653,
+       "delta": 0.803,
+       "quote": "ok"
+      },
+      {
+       "strike": 70.0,
+       "bid": 31.8,
+       "ask": 33.9,
+       "spread_pct": 6.4,
+       "open_interest": 134,
+       "volume": 2,
+       "iv": 0.6095,
+       "delta": 0.791,
+       "quote": "ok"
+      },
+      {
+       "strike": 77.5,
+       "bid": 26.0,
+       "ask": 28.0,
+       "spread_pct": 7.4,
+       "open_interest": 100,
+       "volume": 1,
+       "iv": 0.5465,
+       "delta": 0.744,
+       "quote": "ok"
+      },
+      {
+       "strike": 92.5,
+       "bid": 14.5,
+       "ask": 18.1,
+       "spread_pct": 22.1,
+       "open_interest": 3,
+       "volume": 1,
+       "iv": 0.484,
+       "delta": 0.627,
+       "quote": "ok"
+      }
+     ]
+    }
+   ],
+   "n_contracts": 113,
+   "option": {
+    "expiry": "2027-09-17",
+    "strike": 65.0,
+    "bid": 36.0,
+    "ask": 40.0,
+    "open_interest": 0,
+    "volume": 0,
+    "days_to_expiry": 281,
+    "quote": "ok",
+    "mid": 38.0,
+    "spread_pct": 10.5,
+    "iv": 0.838,
+    "iv_source": "chain",
+    "delta": 0.809,
+    "cost_usd": 4000.0,
+    "breakeven": 105.0,
+    "breakeven_pct_above_last": 14.7,
+    "liquidity": "thin"
+   },
+   "option_alt": {
+    "expiry": "2028-01-21",
+    "strike": 70.0,
+    "bid": 31.8,
+    "ask": 33.9,
+    "open_interest": 134,
+    "volume": 2,
+    "days_to_expiry": 407,
+    "quote": "ok",
+    "mid": 32.85,
+    "spread_pct": 6.4,
+    "iv": 0.6095,
+    "iv_source": "chain",
+    "delta": 0.791,
+    "cost_usd": 3390.0,
+    "breakeven": 103.9,
+    "breakeven_pct_above_last": 13.5,
+    "liquidity": "ok"
    }
   }
  }
