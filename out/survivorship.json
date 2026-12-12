@@ -30,10 +30,10 @@
   "n": 314,
   "stocks": 138,
   "months": 67,
-  "edge120": 5.42,
+  "edge120": 5.41,
   "t_clustered": 1.0,
   "median": 1.54,
-  "baseline_median": -2.41,
+  "baseline_median": -2.4,
   "pct_beat_spy": 53.0,
   "baseline_pct_beat_spy": 44.0
  },
@@ -42,10 +42,10 @@
   "n": 193,
   "stocks": 92,
   "months": 54,
-  "edge120": 3.32,
+  "edge120": 3.31,
   "t_clustered": 1.4,
   "median": -1.12,
-  "baseline_median": -2.88,
+  "baseline_median": -2.87,
   "pct_beat_spy": 49.0,
   "baseline_pct_beat_spy": 43.0
  },
@@ -76,11 +76,11 @@
   },
   "2022": {
    "n": 43,
-   "edge120": -4.29
+   "edge120": -4.32
   },
   "2023": {
    "n": 15,
-   "edge120": 1.61
+   "edge120": 1.56
   },
   "2024": {
    "n": 17,

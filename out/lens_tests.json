@@ -2,22 +2,22 @@
  "_note": "Fundamental signals from SEC XBRL frames, entered when the data was public (quarter end + 45 days, or the day after a detected earnings reaction). Each lens is scored on all stocks and on the point-in-time S&P 500 subset. WORKS needs a clustered t of 2+ on the 6-month edge. Survivorship: former S&P 500 members are included where Yahoo has prices and SEC maps their ticker; former mid caps are not, so the all-stocks line is flattered. Trust a lens only if the S&P 500 point-in-time line agrees.",
  "DELETION_REBOUND": {
   "all": {
-   "n": 164,
-   "stocks": 157,
-   "months": 55,
+   "n": 163,
+   "stocks": 156,
+   "months": 54,
    "e60": {
-    "edge": 0.83,
+    "edge": 0.82,
     "t_clustered": -0.3,
-    "median": -1.0,
-    "baseline_median": -1.83,
+    "median": -0.91,
+    "baseline_median": -1.81,
     "pct_beat_spy": 46.0,
-    "baseline_pct_beat_spy": 45.0
+    "baseline_pct_beat_spy": 46.0
    },
    "e120": {
-    "edge": 1.36,
+    "edge": 1.29,
     "t_clustered": 0.1,
-    "median": 1.83,
-    "baseline_median": -3.88,
+    "median": 1.81,
+    "baseline_median": -3.84,
     "pct_beat_spy": 52.0,
     "baseline_pct_beat_spy": 43.0
    },
@@ -26,18 +26,18 @@
   "note": "no SEC data needed; former members without Yahoo prices are missing"
  },
  "_coverage": {
-  "rev": 3648,
+  "rev": 3649,
   "ni": 4847,
   "gp": 1980,
-  "oi": 3887,
+  "oi": 3888,
   "shares": 3389,
   "inv": 2441,
   "cwl": 1303,
   "cwln": 578,
-  "ltd": 2496,
-  "assets": 6015,
-  "ni_fy": 5798,
-  "cfo_fy": 5869
+  "ltd": 2497,
+  "assets": 6016,
+  "ni_fy": 5799,
+  "cfo_fy": 5870
  },
  "_drift_dates": "8-K Item 2.02 dates found for 955 companies",
  "_drift_stats": {
@@ -63,7 +63,7 @@
     "edge": -0.62,
     "t_clustered": 0.4,
     "median": -0.55,
-    "baseline_median": -0.05,
+    "baseline_median": -0.06,
     "pct_beat_spy": 50.0,
     "baseline_pct_beat_spy": 50.0
    },
