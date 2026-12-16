@@ -2,22 +2,22 @@
  "_note": "Fundamental signals from SEC XBRL frames, entered when the data was public (quarter end + 45 days, or the day after a detected earnings reaction). Each lens is scored on all stocks and on the point-in-time S&P 500 subset. WORKS needs a clustered t of 2+ on the 6-month edge. Survivorship: former S&P 500 members are included where Yahoo has prices and SEC maps their ticker; former mid caps are not, so the all-stocks line is flattered. Trust a lens only if the S&P 500 point-in-time line agrees.",
  "DELETION_REBOUND": {
   "all": {
-   "n": 164,
-   "stocks": 157,
-   "months": 55,
+   "n": 163,
+   "stocks": 156,
+   "months": 54,
    "e60": {
-    "edge": 1.59,
-    "t_clustered": -0.1,
-    "median": -1.09,
+    "edge": 1.39,
+    "t_clustered": -0.2,
+    "median": -1.08,
     "baseline_median": -1.79,
     "pct_beat_spy": 46.0,
     "baseline_pct_beat_spy": 45.0
    },
    "e120": {
-    "edge": 2.54,
-    "t_clustered": 0.5,
-    "median": 1.8,
-    "baseline_median": -3.86,
+    "edge": 2.11,
+    "t_clustered": 0.1,
+    "median": 1.78,
+    "baseline_median": -3.95,
     "pct_beat_spy": 53.0,
     "baseline_pct_beat_spy": 43.0
    },
@@ -29,20 +29,20 @@
   "rev": 3649,
   "ni": 4848,
   "gp": 1980,
-  "oi": 3888,
+  "oi": 3889,
   "shares": 3390,
   "inv": 2441,
   "cwl": 1303,
   "cwln": 578,
   "ltd": 2497,
-  "assets": 6016,
-  "ni_fy": 5800,
+  "assets": 6017,
+  "ni_fy": 5801,
   "cfo_fy": 5871
  },
  "_drift_dates": "8-K Item 2.02 dates found for 954 companies",
  "_drift_stats": {
-  "qualified": 2053,
-  "no_date": 68,
+  "qualified": 2054,
+  "no_date": 69,
   "failed_reaction": 1489,
   "events": 492
  },
@@ -52,18 +52,18 @@
    "stocks": 243,
    "months": 82,
    "e60": {
-    "edge": 0.53,
-    "t_clustered": 1.5,
+    "edge": 0.49,
+    "t_clustered": 1.6,
     "median": 1.59,
-    "baseline_median": 0.23,
+    "baseline_median": 0.25,
     "pct_beat_spy": 55.0,
     "baseline_pct_beat_spy": 51.0
    },
    "e120": {
     "edge": -0.58,
-    "t_clustered": 0.4,
+    "t_clustered": 0.5,
     "median": -0.55,
-    "baseline_median": 0.0,
+    "baseline_median": -0.09,
     "pct_beat_spy": 50.0,
     "baseline_pct_beat_spy": 50.0
    },
@@ -82,28 +82,28 @@
    "stocks": 95,
    "months": 59,
    "e60": {
-    "edge": 2.29,
-    "t_clustered": 1.8,
+    "edge": 2.25,
+    "t_clustered": 1.9,
     "median": 0.74,
-    "baseline_median": -0.52,
+    "baseline_median": -0.48,
     "pct_beat_spy": 52.0,
     "baseline_pct_beat_spy": 49.0
    },
    "e120": {
-    "edge": 1.96,
+    "edge": 1.98,
     "t_clustered": 1.0,
     "median": -0.7,
-    "baseline_median": -1.08,
+    "baseline_median": -1.14,
     "pct_beat_spy": 47.0,
     "baseline_pct_beat_spy": 48.0
    },
    "e120_high_accrual": {
     "n": 24,
-    "mean": 6.06
+    "mean": 6.1
    },
    "e120_clean_earnings": {
     "n": 103,
-    "mean": 1.88
+    "mean": 1.9
    },
    "verdict": "NOT SHOWN"
   }
@@ -114,28 +114,28 @@
    "stocks": 625,
    "months": 37,
    "e60": {
-    "edge": 1.22,
-    "t_clustered": 1.5,
+    "edge": 1.18,
+    "t_clustered": 1.4,
     "median": 0.0,
-    "baseline_median": -0.91,
+    "baseline_median": -0.89,
     "pct_beat_spy": 50.0,
     "baseline_pct_beat_spy": 47.0
    },
    "e120": {
-    "edge": 0.86,
+    "edge": 0.87,
     "t_clustered": 1.4,
     "median": -0.47,
-    "baseline_median": -2.08,
+    "baseline_median": -2.11,
     "pct_beat_spy": 49.0,
-    "baseline_pct_beat_spy": 46.0
+    "baseline_pct_beat_spy": 45.0
    },
    "e120_high_accrual": {
     "n": 753,
-    "mean": 0.81
+    "mean": 0.82
    },
    "e120_clean_earnings": {
     "n": 2243,
-    "mean": 0.87
+    "mean": 0.88
    },
    "verdict": "NOT SHOWN"
   },
@@ -144,28 +144,28 @@
    "stocks": 344,
    "months": 37,
    "e60": {
-    "edge": 1.31,
+    "edge": 1.28,
     "t_clustered": 2.1,
     "median": -0.28,
-    "baseline_median": -1.17,
+    "baseline_median": -1.13,
     "pct_beat_spy": 49.0,
     "baseline_pct_beat_spy": 46.0
    },
    "e120": {
-    "edge": 0.89,
+    "edge": 0.91,
     "t_clustered": 2.7,
     "median": -0.66,
-    "baseline_median": -2.52,
+    "baseline_median": -2.51,
     "pct_beat_spy": 48.0,
     "baseline_pct_beat_spy": 44.0
    },
    "e120_high_accrual": {
     "n": 381,
-    "mean": 0.62
+    "mean": 0.63
    },
    "e120_clean_earnings": {
     "n": 1206,
-    "mean": 0.77
+    "mean": 0.78
    },
    "verdict": "WORKS"
   }
@@ -186,10 +186,10 @@
    "stocks": 203,
    "months": 36,
    "e60": {
-    "edge": 2.75,
-    "t_clustered": 1.7,
+    "edge": 2.7,
+    "t_clustered": 1.8,
     "median": 0.61,
-    "baseline_median": -0.47,
+    "baseline_median": -0.49,
     "pct_beat_spy": 51.0,
     "baseline_pct_beat_spy": 49.0
    },
@@ -197,13 +197,13 @@
     "edge": 2.69,
     "t_clustered": 1.3,
     "median": -0.3,
-    "baseline_median": -1.28,
+    "baseline_median": -1.25,
     "pct_beat_spy": 49.0,
     "baseline_pct_beat_spy": 48.0
    },
    "e120_high_accrual": {
     "n": 49,
-    "mean": 6.84
+    "mean": 6.85
    },
    "e120_clean_earnings": {
     "n": 238,
@@ -216,24 +216,24 @@
    "stocks": 87,
    "months": 34,
    "e60": {
-    "edge": 1.51,
+    "edge": 1.49,
     "t_clustered": 1.7,
     "median": -0.33,
-    "baseline_median": -1.04,
+    "baseline_median": -1.02,
     "pct_beat_spy": 50.0,
     "baseline_pct_beat_spy": 47.0
    },
    "e120": {
-    "edge": -1.47,
+    "edge": -1.46,
     "t_clustered": 0.4,
     "median": -2.55,
-    "baseline_median": -2.53,
+    "baseline_median": -2.64,
     "pct_beat_spy": 44.0,
     "baseline_pct_beat_spy": 44.0
    },
    "e120_high_accrual": {
     "n": 25,
-    "mean": 5.25
+    "mean": 5.32
    },
    "e120_clean_earnings": {
     "n": 92,

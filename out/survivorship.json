@@ -6,10 +6,10 @@
   "n": 469,
   "stocks": 148,
   "months": 85,
-  "edge120": 14.16,
+  "edge120": 14.25,
   "t_clustered": 4.8,
   "median": 7.1,
-  "baseline_median": -1.26,
+  "baseline_median": -1.28,
   "pct_beat_spy": 59.0,
   "baseline_pct_beat_spy": 47.0
  },
@@ -18,10 +18,10 @@
   "n": 285,
   "stocks": 120,
   "months": 64,
-  "edge120": 5.78,
+  "edge120": 5.86,
   "t_clustered": 1.6,
   "median": 1.6,
-  "baseline_median": -1.93,
+  "baseline_median": -1.95,
   "pct_beat_spy": 53.0,
   "baseline_pct_beat_spy": 45.0
  },
@@ -30,10 +30,10 @@
   "n": 315,
   "stocks": 138,
   "months": 67,
-  "edge120": 5.29,
+  "edge120": 5.36,
   "t_clustered": 1.0,
   "median": 1.53,
-  "baseline_median": -2.33,
+  "baseline_median": -2.36,
   "pct_beat_spy": 53.0,
   "baseline_pct_beat_spy": 44.0
  },
@@ -42,10 +42,10 @@
   "n": 194,
   "stocks": 92,
   "months": 54,
-  "edge120": 3.11,
+  "edge120": 3.07,
   "t_clustered": 1.4,
   "median": -1.61,
-  "baseline_median": -2.82,
+  "baseline_median": -2.83,
   "pct_beat_spy": 48.0,
   "baseline_pct_beat_spy": 43.0
  },
@@ -57,26 +57,26 @@
   "edge120": 6.48,
   "t_clustered": 2.6,
   "median": 1.4,
-  "baseline_median": -2.11,
+  "baseline_median": -2.18,
   "pct_beat_spy": 52.0,
-  "baseline_pct_beat_spy": 46.0
+  "baseline_pct_beat_spy": 45.0
  },
  "C_by_year": {
   "2019": {
    "n": 11,
-   "edge120": 8.47
+   "edge120": 8.28
   },
   "2020": {
    "n": 45,
-   "edge120": 10.29
+   "edge120": 10.37
   },
   "2021": {
    "n": 76,
-   "edge120": 6.02
+   "edge120": 6.05
   },
   "2022": {
    "n": 43,
-   "edge120": -4.54
+   "edge120": -4.5
   },
   "2023": {
    "n": 15,
@@ -88,11 +88,11 @@
   },
   "2025": {
    "n": 44,
-   "edge120": 42.51
+   "edge120": 42.78
   },
   "2026": {
    "n": 56,
-   "edge120": 13.88
+   "edge120": 13.54
   }
  },
  "_read": "If the edge in B and C is close to A, survivorship was not driving it. If it shrinks toward zero in B or C, it was. C is still incomplete: former members Yahoo no longer carries are missing, and those are disproportionately the failures."

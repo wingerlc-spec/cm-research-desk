@@ -1,23 +1,23 @@
 {
- "generated_utc": "2026-12-15 17:18",
+ "generated_utc": "2026-12-16 10:39",
  "datasets": {
   "estimates": {
-   "rows": 5669,
+   "rows": 5913,
    "first_date": "2026-11-14",
-   "last_date": "2026-12-15",
-   "tickers": 830,
+   "last_date": "2026-12-16",
+   "tickers": 831,
    "files": 2
   },
   "iv": {
-   "rows": 2851,
+   "rows": 2889,
    "first_date": "2026-11-14",
-   "last_date": "2026-12-15",
-   "tickers": 691,
+   "last_date": "2026-12-16",
+   "tickers": 696,
    "files": 2
   },
   "earnings_dates_seen.csv": {
-   "rows": 1347,
-   "tickers": 830
+   "rows": 1350,
+   "tickers": 831
   },
   "earnings_reactions.csv": {
    "rows": 54,

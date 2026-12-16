@@ -4,7 +4,7 @@
   "notes": [
    "Cash paid for property and equipment, $ millions, single quarters. Fiscal quarters are mapped to the calendar quarter holding their midpoint. A quarter not yet filed is absent."
   ],
-  "pulled_utc": "2026-12-15 17:07"
+  "pulled_utc": "2026-12-16 10:30"
  },
  "rows": [
   {
@@ -586,15 +586,6 @@
   {
    "company": "Oracle",
    "sym": "ORCL",
-   "quarter": "2022 Q4",
-   "capex_musd": 2435.0,
-   "form": "10-Q",
-   "filed": "2022-12-13",
-   "note": "fiscal quarter 2022-09-01 to 2022-11-30; PaymentsToAcquirePropertyPlantAndEquipment; year to date minus prior year to date"
-  },
-  {
-   "company": "Oracle",
-   "sym": "ORCL",
    "quarter": "2023 Q1",
    "capex_musd": 2628.0,
    "form": "10-Q",
@@ -726,6 +717,15 @@
    "form": "10-Q",
    "filed": "2026-09-11",
    "note": "fiscal quarter 2026-06-01 to 2026-08-31; PaymentsToAcquirePropertyPlantAndEquipment"
+  },
+  {
+   "company": "Oracle",
+   "sym": "ORCL",
+   "quarter": "2026 Q4",
+   "capex_musd": 30825.0,
+   "form": "10-Q",
+   "filed": "2026-12-15",
+   "note": "fiscal quarter 2026-09-01 to 2026-11-30; PaymentsToAcquirePropertyPlantAndEquipment; year to date minus prior year to date"
   },
   {
    "company": "CoreWeave",

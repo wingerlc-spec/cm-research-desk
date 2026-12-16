@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "out/history/iv",
-  "pulled_utc": "2026-12-15 17:14",
+  "pulled_utc": "2026-12-16 10:36",
   "notes": [
    "iv_rank = percentile of today's 30-day at-the-money iv in the ticker's own snapshots; needs 60 observations"
   ]
@@ -198,10 +198,10 @@
   },
   {
    "ticker": "AIT",
-   "date": "2026-11-18",
-   "iv_atm_30d": 0.3486,
-   "n_obs": 1,
-   "status": "building, 1 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 2,
+   "status": "building, 2 days"
   },
   {
    "ticker": "AIZ",
@@ -590,10 +590,10 @@
   },
   {
    "ticker": "AYI",
-   "date": "2026-12-02",
-   "iv_atm_30d": 0.4296,
-   "n_obs": 2,
-   "status": "building, 2 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 3,
+   "status": "building, 3 days"
   },
   {
    "ticker": "AZO",
@@ -702,10 +702,10 @@
   },
   {
    "ticker": "BIO",
-   "date": "2026-12-15",
-   "iv_atm_30d": 0.636,
-   "n_obs": 3,
-   "status": "building, 3 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.125,
+   "n_obs": 4,
+   "status": "building, 4 days"
   },
   {
    "ticker": "BJ",
@@ -821,10 +821,10 @@
   },
   {
    "ticker": "BTSG",
-   "date": "2026-12-15",
-   "iv_atm_30d": 0.4902,
-   "n_obs": 12,
-   "status": "building, 12 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 13,
+   "status": "building, 13 days"
   },
   {
    "ticker": "BURL",
@@ -947,10 +947,10 @@
   },
   {
    "ticker": "CBSH",
-   "date": "2026-12-09",
-   "iv_atm_30d": 0.7554,
-   "n_obs": 4,
-   "status": "building, 4 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 1.0852,
+   "n_obs": 5,
+   "status": "building, 5 days"
   },
   {
    "ticker": "CCI",
@@ -1073,10 +1073,10 @@
   },
   {
    "ticker": "CHRD",
-   "date": "2026-12-02",
-   "iv_atm_30d": 0.4111,
-   "n_obs": 2,
-   "status": "building, 2 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 2.7258,
+   "n_obs": 3,
+   "status": "building, 3 days"
   },
   {
    "ticker": "CHRW",
@@ -1094,10 +1094,10 @@
   },
   {
    "ticker": "CHWY",
-   "date": "2026-12-15",
-   "iv_atm_30d": 0.4583,
-   "n_obs": 5,
-   "status": "building, 5 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 6,
+   "status": "building, 6 days"
   },
   {
    "ticker": "CHYM",
@@ -1780,10 +1780,10 @@
   },
   {
    "ticker": "EAT",
-   "date": "2026-12-02",
-   "iv_atm_30d": 0.4685,
-   "n_obs": 2,
-   "status": "building, 2 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 3,
+   "status": "building, 3 days"
   },
   {
    "ticker": "EBAY",
@@ -2067,10 +2067,10 @@
   },
   {
    "ticker": "F",
-   "date": "2026-12-03",
-   "iv_atm_30d": 0.3579,
-   "n_obs": 3,
-   "status": "building, 3 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 4,
+   "status": "building, 4 days"
   },
   {
    "ticker": "FAF",
@@ -2186,10 +2186,10 @@
   },
   {
    "ticker": "FISV",
-   "date": "2026-12-05",
-   "iv_atm_30d": 0.6151,
-   "n_obs": 3,
-   "status": "building, 3 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 4,
+   "status": "building, 4 days"
   },
   {
    "ticker": "FITB",
@@ -2214,10 +2214,10 @@
   },
   {
    "ticker": "FLEX",
-   "date": "2026-12-15",
-   "iv_atm_30d": 0.7236,
-   "n_obs": 12,
-   "status": "building, 12 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 13,
+   "status": "building, 13 days"
   },
   {
    "ticker": "FLR",
@@ -2690,10 +2690,10 @@
   },
   {
    "ticker": "HRB",
-   "date": "2026-12-02",
-   "iv_atm_30d": 0.3487,
-   "n_obs": 2,
-   "status": "building, 2 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 3,
+   "status": "building, 3 days"
   },
   {
    "ticker": "HRL",
@@ -3264,10 +3264,10 @@
   },
   {
    "ticker": "LOW",
-   "date": "2026-12-02",
-   "iv_atm_30d": 0.2783,
-   "n_obs": 2,
-   "status": "building, 2 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 3,
+   "status": "building, 3 days"
   },
   {
    "ticker": "LPX",
@@ -3439,10 +3439,10 @@
   },
   {
    "ticker": "MIDD",
-   "date": "2026-12-10",
+   "date": "2026-12-16",
    "iv_atm_30d": 0.0625,
-   "n_obs": 7,
-   "status": "building, 7 days"
+   "n_obs": 8,
+   "status": "building, 8 days"
   },
   {
    "ticker": "MKC",
@@ -3922,10 +3922,10 @@
   },
   {
    "ticker": "ORCL",
-   "date": "2026-12-15",
-   "iv_atm_30d": 0.6199,
-   "n_obs": 12,
-   "status": "building, 12 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 13,
+   "status": "building, 13 days"
   },
   {
    "ticker": "ORLY",
@@ -4006,10 +4006,10 @@
   },
   {
    "ticker": "PCG",
-   "date": "2026-11-19",
-   "iv_atm_30d": 0.4937,
-   "n_obs": 2,
-   "status": "building, 2 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 3,
+   "status": "building, 3 days"
   },
   {
    "ticker": "PCTY",
@@ -4031,6 +4031,13 @@
    "iv_atm_30d": 0.3412,
    "n_obs": 5,
    "status": "building, 5 days"
+  },
+  {
+   "ticker": "PFE",
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 1,
+   "status": "building, 1 days"
   },
   {
    "ticker": "PFG",
@@ -4197,6 +4204,13 @@
    "ticker": "RGLD",
    "date": "2026-11-19",
    "iv_atm_30d": 0.4842,
+   "n_obs": 1,
+   "status": "building, 1 days"
+  },
+  {
+   "ticker": "RKT",
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.0625,
    "n_obs": 1,
    "status": "building, 1 days"
   },
@@ -4433,10 +4447,10 @@
   },
   {
    "ticker": "SYF",
-   "date": "2026-12-15",
-   "iv_atm_30d": 0.3816,
-   "n_obs": 14,
-   "status": "building, 14 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 15,
+   "status": "building, 15 days"
   },
   {
    "ticker": "SYY",
@@ -4762,10 +4776,10 @@
   },
   {
    "ticker": "WEX",
-   "date": "2026-12-12",
-   "iv_atm_30d": 0.4884,
-   "n_obs": 1,
-   "status": "building, 1 days"
+   "date": "2026-12-16",
+   "iv_atm_30d": 0.0625,
+   "n_obs": 2,
+   "status": "building, 2 days"
   },
   {
    "ticker": "WFC",
