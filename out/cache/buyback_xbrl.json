@@ -52,7 +52,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "OKTA": {
-  "refreshed": "2026-12-09",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 505000000.0,
   "buyback_last_end": "2026-10-31",
   "shares": null,
@@ -85,7 +85,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "PODD": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 300000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -98,7 +98,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "EXLS": {
-  "refreshed": "2026-12-08",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 322021000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -111,7 +111,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "GMED": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 324001000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -137,7 +137,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "HLI": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": null,
@@ -170,7 +170,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "LSCC": {
-  "refreshed": "2026-12-08",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 29145000.0,
   "buyback_last_end": "2026-10-03",
   "shares": {
@@ -248,7 +248,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "BURL": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 364271000.0,
   "buyback_last_end": "2026-10-31",
   "shares": {
@@ -261,15 +261,15 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "AVGO": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 8450000000.0,
-  "buyback_last_end": "2026-08-02",
+  "buyback_last_end": "2026-11-01",
   "shares": {
-   "now": 4773629865.0,
-   "year_ago": 4722365022.0,
-   "end": "2026-08-28",
-   "end_year_ago": "2025-08-29",
-   "change_pct": 1.09
+   "now": 4783976303.0,
+   "year_ago": 4741273799.0,
+   "end": "2026-11-27",
+   "end_year_ago": "2025-11-28",
+   "change_pct": 0.9
   },
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
@@ -313,7 +313,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "NYT": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 226340000.0,
   "buyback_last_end": "2026-09-30",
   "shares": null,
@@ -333,7 +333,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "DVN": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 930000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -411,7 +411,7 @@
   "shares_source": "us-gaap:CommonStockSharesOutstanding"
  },
  "MP": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -463,7 +463,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "IBM": {
-  "refreshed": "2026-12-08",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -548,7 +548,7 @@
   "shares_source": "us-gaap:CommonStockSharesOutstanding"
  },
  "LYB": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 0.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -574,7 +574,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ARWR": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -587,7 +587,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CYTK": {
-  "refreshed": "2026-12-12",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -620,7 +620,7 @@
   "shares_source": null
  },
  "ARE": {
-  "refreshed": "2026-12-08",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 0.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -646,7 +646,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "HALO": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -698,7 +698,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "C": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -861,7 +861,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ZBRA": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 946000000.0,
   "buyback_last_end": "2026-10-03",
   "shares": {
@@ -1121,7 +1121,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ELV": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 2159000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -1213,7 +1213,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "MMM": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 3777000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -1226,20 +1226,20 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "HPE": {
-  "refreshed": "2026-12-08",
-  "ttm_buyback": 547000000.0,
-  "buyback_last_end": "2026-07-31",
+  "refreshed": "2026-12-17",
+  "ttm_buyback": 1237000000.0,
+  "buyback_last_end": "2026-10-31",
   "shares": {
-   "now": 1327464779.0,
-   "year_ago": 1319450062.0,
-   "end": "2026-08-27",
-   "end_year_ago": "2025-08-28",
-   "change_pct": 0.61
+   "now": 1313576841.0,
+   "year_ago": 1334533171.0,
+   "end": "2026-12-07",
+   "end_year_ago": "2025-12-10",
+   "change_pct": -1.57
   },
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "TWLO": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 646763000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -1650,7 +1650,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "A": {
-  "refreshed": "2026-12-12",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 380000000.0,
   "buyback_last_end": "2026-07-31",
   "shares": {
@@ -2060,7 +2060,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CVLT": {
-  "refreshed": "2026-12-09",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 417905000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -2151,7 +2151,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ELS": {
-  "refreshed": "2026-12-12",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -2262,7 +2262,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "FOX": {
-  "refreshed": "2026-12-12",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1750000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": null,
@@ -2471,7 +2471,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "JBL": {
-  "refreshed": "2026-12-12",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1060000000.0,
   "buyback_last_end": "2026-08-31",
   "shares": {
@@ -2758,7 +2758,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "PPG": {
-  "refreshed": "2026-12-12",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 425000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -3136,7 +3136,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "TXNM": {
-  "refreshed": "2026-12-12",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -3214,7 +3214,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "WAT": {
-  "refreshed": "2026-12-12",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 14667000.0,
   "buyback_last_end": "2026-10-03",
   "shares": {
@@ -3240,7 +3240,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "WEX": {
-  "refreshed": "2026-12-12",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 267400000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -3253,7 +3253,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "WLK": {
-  "refreshed": "2026-12-12",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 63000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -3318,7 +3318,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "AA": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -3344,7 +3344,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ABBV": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1506000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -3396,7 +3396,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ADI": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 3324371000.0,
   "buyback_last_end": "2026-10-31",
   "shares": {
@@ -3409,7 +3409,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ADM": {
-  "refreshed": "2026-12-09",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -3565,7 +3565,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "AKAM": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 615744000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -3578,7 +3578,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ALGM": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -3708,7 +3708,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "AMH": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": null,
@@ -3819,7 +3819,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "APPF": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 129190000.0,
   "buyback_last_end": "2026-09-30",
   "shares": null,
@@ -3839,7 +3839,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "AR": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -3865,7 +3865,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ATR": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 354973000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -3930,7 +3930,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "AXP": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 6704000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -4086,7 +4086,7 @@
   "shares_source": "us-gaap:CommonStockSharesOutstanding"
  },
  "BG": {
-  "refreshed": "2026-12-09",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -4099,7 +4099,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "BIIB": {
-  "refreshed": "2026-12-09",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -4145,7 +4145,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "BLK": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -4171,7 +4171,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "BR": {
-  "refreshed": "2026-12-11",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 653400000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -4243,7 +4243,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "BX": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -4269,7 +4269,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "BYD": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 660319000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -4282,7 +4282,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CAH": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -4360,7 +4360,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CBOE": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 132000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -4425,7 +4425,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CDNS": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1000034000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -4451,7 +4451,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CGNX": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 130231000.0,
   "buyback_last_end": "2026-10-04",
   "shares": {
@@ -4516,7 +4516,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CHRW": {
-  "refreshed": "2026-12-08",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 754317000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -4529,7 +4529,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CHTR": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 2665000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -4568,7 +4568,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CL": {
-  "refreshed": "2026-12-08",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1333000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -4633,7 +4633,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CME": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": null,
@@ -4679,7 +4679,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CNC": {
-  "refreshed": "2026-12-11",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 59000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -4692,7 +4692,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CNH": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -4790,7 +4790,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "COLB": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 721000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -4829,15 +4829,15 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "COST": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
-   "now": 443129349.0,
-   "year_ago": 443179176.0,
-   "end": "2026-09-29",
-   "end_year_ago": "2025-09-30",
-   "change_pct": -0.01
+   "now": 443773236.0,
+   "year_ago": 443869411.0,
+   "end": "2026-12-09",
+   "end_year_ago": "2025-12-10",
+   "change_pct": -0.02
   },
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
@@ -4907,7 +4907,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CRUS": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 299977000.0,
   "buyback_last_end": "2026-09-26",
   "shares": {
@@ -4946,7 +4946,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CSGP": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1053000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -4985,7 +4985,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CTAS": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1001717000.0,
   "buyback_last_end": "2026-08-31",
   "shares": {
@@ -5011,7 +5011,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CTVA": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 801000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -5037,7 +5037,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CVNA": {
-  "refreshed": "2026-12-11",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": null,
@@ -5090,7 +5090,7 @@
   "shares_source": null
  },
  "DCI": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 58600000.0,
   "buyback_last_end": "2026-10-31",
   "shares": {
@@ -5129,7 +5129,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "DECK": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1247576000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -5142,7 +5142,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "DG": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -5155,7 +5155,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "DGX": {
-  "refreshed": "2026-12-11",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -5253,7 +5253,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "DOCN": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 0.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -5266,7 +5266,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "DOCS": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 433235000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -5331,7 +5331,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "DTE": {
-  "refreshed": "2026-12-08",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -5422,7 +5422,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "EBAY": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 2108000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -5435,7 +5435,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ECHO": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": null,
@@ -5507,7 +5507,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "EIX": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -5527,7 +5527,7 @@
   "shares_source": null
  },
  "EME": {
-  "refreshed": "2026-12-08",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 610594000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -5566,7 +5566,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ENTG": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -5592,7 +5592,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "EQH": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1028000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -5625,7 +5625,7 @@
   "shares_source": null
  },
  "ES": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -5651,7 +5651,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ESNT": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 563307000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -5664,7 +5664,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ESS": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -5677,7 +5677,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ETN": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 193000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -5807,7 +5807,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "FAST": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -5820,7 +5820,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "FBIN": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 94400000.0,
   "buyback_last_end": "2026-09-26",
   "shares": {
@@ -5833,7 +5833,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "FCFS": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 276540000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -5970,7 +5970,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "FLR": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1505000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -6009,7 +6009,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "FNF": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 174000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -6042,7 +6042,7 @@
   "shares_source": null
  },
  "FR": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -6094,7 +6094,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "G": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -6133,7 +6133,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "GDDY": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1523900000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -6218,7 +6218,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "GIS": {
-  "refreshed": "2026-12-09",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 300000.0,
   "buyback_last_end": "2026-08-30",
   "shares": {
@@ -6231,7 +6231,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "GKOS": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -6348,7 +6348,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "HAS": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -6361,7 +6361,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "HD": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -6374,7 +6374,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "HIG": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1791000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -6413,7 +6413,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "HON": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1100000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -6426,7 +6426,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "HONA": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": null,
@@ -6472,7 +6472,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "HR": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 3194000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -6700,7 +6700,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "INGR": {
-  "refreshed": "2026-12-09",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -6778,7 +6778,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ISRG": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 4620200000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -6830,7 +6830,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "J": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 721110000.0,
   "buyback_last_end": "2026-10-02",
   "shares": {
@@ -6856,7 +6856,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "JBHT": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 491591000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -6869,7 +6869,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "JCI": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1505000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -6941,7 +6941,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "KDP": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -6954,7 +6954,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "KEX": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 325810000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -7045,7 +7045,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "KNX": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -7169,7 +7169,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "LECO": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 284009000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -7182,7 +7182,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "LEN": {
-  "refreshed": "2026-12-11",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 992754000.0,
   "buyback_last_end": "2026-08-31",
   "shares": null,
@@ -7241,7 +7241,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "LLY": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 5842000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -7410,7 +7410,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "MAS": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1069000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -7449,7 +7449,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "MDLZ": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1337000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -7462,7 +7462,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "MDT": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 986000000.0,
   "buyback_last_end": "2026-10-30",
   "shares": {
@@ -7540,7 +7540,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "MLM": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 200000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -7592,7 +7592,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "MOS": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -7605,7 +7605,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "MPWR": {
-  "refreshed": "2026-12-11",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -7644,7 +7644,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "MRVL": {
-  "refreshed": "2026-12-11",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 800100000.0,
   "buyback_last_end": "2026-10-31",
   "shares": {
@@ -7657,7 +7657,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "MS": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -7683,7 +7683,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "MSCI": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 2042605000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -7826,7 +7826,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "NEU": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 126427000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -7839,7 +7839,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "NFG": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 0.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -7852,7 +7852,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "NI": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -7865,7 +7865,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "NJR": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -7943,7 +7943,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "NRG": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1326000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -8008,7 +8008,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "NVR": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1744878000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -8126,7 +8126,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "OGS": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -8152,7 +8152,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "OKE": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -8204,7 +8204,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ORA": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -8322,7 +8322,7 @@
   "shares_source": null
  },
  "UMBF": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 37980000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -8348,7 +8348,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "SSB": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 466221000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -8374,7 +8374,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ULS": {
-  "refreshed": "2026-12-09",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -9014,7 +9014,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "PEN": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -9053,7 +9053,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "PFGC": {
-  "refreshed": "2026-12-08",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1500000.0,
   "buyback_last_end": "2026-06-27",
   "shares": {
@@ -9079,7 +9079,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "PGR": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -9138,7 +9138,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "PNW": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -9190,7 +9190,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "PSN": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 169987000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -9255,7 +9255,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "R": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 541000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -9281,7 +9281,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "RBC": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -9405,7 +9405,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ROK": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1256000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -9418,7 +9418,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "ROL": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 360697000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -9457,7 +9457,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "RSG": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1127000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -9490,7 +9490,7 @@
   "shares_source": null
  },
  "SARO": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -9588,7 +9588,7 @@
   "shares_source": null
  },
  "SLB": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -9601,7 +9601,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "SMTC": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -9640,7 +9640,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "SOLS": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -9653,7 +9653,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "SOLV": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -9796,7 +9796,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "TDG": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 2750000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -9835,7 +9835,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "TGT": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 253000000.0,
   "buyback_last_end": "2026-10-31",
   "shares": {
@@ -9868,7 +9868,7 @@
   "shares_source": null
  },
  "TKR": {
-  "refreshed": "2026-12-09",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 123500000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -9894,7 +9894,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "TPL": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 0.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -9920,7 +9920,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "TT": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 1569800000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -9933,7 +9933,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "TTEK": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 302010000.0,
   "buyback_last_end": "2026-09-27",
   "shares": {
@@ -9972,7 +9972,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "UDR": {
-  "refreshed": "2026-12-11",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 393112000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -9985,7 +9985,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "UGI": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 23000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -10005,7 +10005,7 @@
   "shares_source": null
  },
  "UNH": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 5031000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -10051,7 +10051,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "UTHR": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 2000000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -10123,7 +10123,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "VICR": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -10136,7 +10136,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "VLTO": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -10175,7 +10175,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "VMI": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 272109000.0,
   "buyback_last_end": "2026-09-26",
   "shares": {
@@ -10214,7 +10214,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "VRSN": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 874400000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -10260,7 +10260,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "WAL": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 203200000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -10273,7 +10273,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "WCC": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 75000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -10397,7 +10397,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "WWD": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 707838000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -10423,7 +10423,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "WYNN": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 224092000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -10449,7 +10449,7 @@
   "shares_source": "us-gaap:CommonStockSharesOutstanding"
  },
  "XPO": {
-  "refreshed": "2026-12-08",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 318000000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -10488,7 +10488,7 @@
   "shares_source": "dei:EntityCommonStockSharesOutstanding"
  },
  "CHYM": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": 299612000.0,
   "buyback_last_end": "2026-09-30",
   "shares": {
@@ -10501,7 +10501,7 @@
   "shares_source": "us-gaap:CommonStockSharesOutstanding"
  },
  "HZN": {
-  "refreshed": "2026-12-10",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {
@@ -10606,7 +10606,7 @@
   "shares_source": null
  },
  "RIG": {
-  "refreshed": "2026-12-09",
+  "refreshed": "2026-12-17",
   "ttm_buyback": null,
   "buyback_last_end": null,
   "shares": {

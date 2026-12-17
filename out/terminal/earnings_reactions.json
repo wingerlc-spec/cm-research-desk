@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "SEC 8-K Item 2.02 dates (backfill) and Yahoo earnings dates (nightly); prices from Yahoo",
-  "pulled_utc": "2026-12-16 10:36",
+  "pulled_utc": "2026-12-17 03:41",
   "notes": [
    "Reaction day = whichever of the earnings date and the next session traded more volume (timing is not known). move_pct is close-to-close on that day; move5_pct runs from the close before it through 4 sessions after.",
    "implied_move_pct = at-the-money straddle mid of the first expiry after the print / price, from the last iv snapshot before it; backfilled rows have no implied move."
@@ -1354,7 +1354,7 @@
      "source": "nightly",
      "reaction_date": "2026-12-10",
      "move_pct": -1.96,
-     "move5_pct": null,
+     "move5_pct": -3.28,
      "implied_move_pct": 10.2
     }
    ],
@@ -7981,7 +7981,7 @@
      "source": "nightly",
      "reaction_date": "2026-12-10",
      "move_pct": 1.99,
-     "move5_pct": null,
+     "move5_pct": 14.01,
      "implied_move_pct": 9.8
     }
    ],
@@ -46839,14 +46839,6 @@
    "ticker": "LEN",
    "moves": [
     {
-     "earnings_date": "2023-12-14",
-     "source": "8-K Item 2.02 backfill",
-     "reaction_date": "2023-12-15",
-     "move_pct": -3.57,
-     "move5_pct": -4.46,
-     "implied_move_pct": null
-    },
-    {
      "earnings_date": "2024-03-13",
      "source": "8-K Item 2.02 backfill",
      "reaction_date": "2024-03-14",
@@ -46932,6 +46924,14 @@
      "reaction_date": "2026-09-17",
      "move_pct": 1.71,
      "move5_pct": 4.03,
+     "implied_move_pct": null
+    },
+    {
+     "earnings_date": "2026-12-15",
+     "source": "nightly",
+     "reaction_date": "2026-12-16",
+     "move_pct": -2.14,
+     "move5_pct": null,
      "implied_move_pct": null
     }
    ],
@@ -59339,19 +59339,19 @@
     {
      "earnings_date": "2026-12-14",
      "source": "nightly",
-     "reaction_date": "2026-12-14",
-     "move_pct": 1.46,
+     "reaction_date": "2026-12-15",
+     "move_pct": 9.86,
      "move5_pct": null,
      "implied_move_pct": 15.0
     }
    ],
-   "median_abs_move_pct": 10.0,
+   "median_abs_move_pct": 10.34,
    "n": 12,
    "implied_vs_actual": [
     {
      "earnings_date": "2026-12-14",
      "implied": 15.0,
-     "actual_abs": 1.46
+     "actual_abs": 9.86
     }
    ]
   },
