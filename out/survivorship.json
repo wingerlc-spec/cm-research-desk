@@ -1,15 +1,15 @@
 {
- "former_members_in_window": 189,
- "former_members_with_prices": 75,
+ "former_members_in_window": 190,
+ "former_members_with_prices": 76,
  "A_current_members": {
   "test": "today's S&P 500 members, any date (original, biased)",
   "n": 472,
   "stocks": 149,
   "months": 85,
-  "edge120": 14.12,
+  "edge120": 14.14,
   "t_clustered": 4.8,
   "median": 6.97,
-  "baseline_median": -1.29,
+  "baseline_median": -1.28,
   "pct_beat_spy": 59.0,
   "baseline_pct_beat_spy": 47.0
  },
@@ -18,10 +18,10 @@
   "n": 288,
   "stocks": 122,
   "months": 64,
-  "edge120": 5.74,
+  "edge120": 5.73,
   "t_clustered": 1.6,
   "median": 1.56,
-  "baseline_median": -1.98,
+  "baseline_median": -1.96,
   "pct_beat_spy": 53.0,
   "baseline_pct_beat_spy": 45.0
  },
@@ -30,7 +30,7 @@
   "n": 318,
   "stocks": 140,
   "months": 67,
-  "edge120": 5.24,
+  "edge120": 5.23,
   "t_clustered": 1.1,
   "median": 1.48,
   "baseline_median": -2.38,
@@ -42,7 +42,7 @@
   "n": 197,
   "stocks": 94,
   "months": 54,
-  "edge120": 3.0,
+  "edge120": 2.99,
   "t_clustered": 1.4,
   "median": -2.11,
   "baseline_median": -2.87,
@@ -54,7 +54,7 @@
   "n": 631,
   "stocks": 186,
   "months": 93,
-  "edge120": 6.37,
+  "edge120": 6.36,
   "t_clustered": 2.6,
   "median": 1.36,
   "baseline_median": -2.2,
@@ -92,7 +92,7 @@
   },
   "2026": {
    "n": 59,
-   "edge120": 12.59
+   "edge120": 12.55
   }
  },
  "_read": "If the edge in B and C is close to A, survivorship was not driving it. If it shrinks toward zero in B or C, it was. C is still incomplete: former members Yahoo no longer carries are missing, and those are disproportionately the failures."

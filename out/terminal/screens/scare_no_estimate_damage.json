@@ -1,8 +1,8 @@
 {
  "meta": {
   "rule": "One-day drop of 10 percent or more on at least 2.5 times the prior 20-day volume in the last 15 sessions, $5B+ names, where next-year EPS estimates have fallen less than 2 percent since the day before the drop.",
-  "asof": "2026-12-17",
-  "generated_utc": "2026-12-18 03:00",
+  "asof": "2026-12-18",
+  "generated_utc": "2026-12-19 02:44",
   "caveats": [
    "Until estimate snapshots cover the drop date, the estimate change uses Yahoo's 7 or 30 day trend fields and is flagged 'estimate history building'.",
    "gap_left_pct = how far the pre-drop close is above today's price."
@@ -17,9 +17,9 @@
    "volume_multiple": 5.0,
    "est_change_pct": 0.24,
    "est_basis": "estimate snapshots",
-   "last": 21.23,
+   "last": 21.43,
    "pre_drop_close": 25.23,
-   "gap_left_pct": 18.8,
+   "gap_left_pct": 17.7,
    "next_earnings": "2027-03-23"
   },
   {
@@ -30,23 +30,10 @@
    "volume_multiple": 4.6,
    "est_change_pct": 0.02,
    "est_basis": "estimate snapshots",
-   "last": 79.5,
+   "last": 79.15,
    "pre_drop_close": 85.09,
-   "gap_left_pct": 7.0,
+   "gap_left_pct": 7.5,
    "next_earnings": "2027-02-11"
-  },
-  {
-   "ticker": "NTNX",
-   "name": "Nutanix",
-   "drop_date": "2026-11-25",
-   "drop_pct": -15.2,
-   "volume_multiple": 5.4,
-   "est_change_pct": 0.93,
-   "est_basis": "estimate snapshots",
-   "last": 47.74,
-   "pre_drop_close": 54.59,
-   "gap_left_pct": 14.3,
-   "next_earnings": "2027-02-24"
   }
  ]
 }

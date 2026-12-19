@@ -1,7 +1,7 @@
 {
  "meta": {
   "source": "SEC 8-K Item 2.02 dates (backfill) and Yahoo earnings dates (nightly); prices from Yahoo",
-  "pulled_utc": "2026-12-18 02:58",
+  "pulled_utc": "2026-12-19 02:43",
   "notes": [
    "Reaction day = whichever of the earnings date and the next session traded more volume (timing is not known). move_pct is close-to-close on that day; move5_pct runs from the close before it through 4 sessions after.",
    "implied_move_pct = at-the-money straddle mid of the first expiry after the print / price, from the last iv snapshot before it; backfilled rows have no implied move."
@@ -1159,14 +1159,6 @@
    "ticker": "ACN",
    "moves": [
     {
-     "earnings_date": "2023-12-19",
-     "source": "8-K Item 2.02 backfill",
-     "reaction_date": "2023-12-20",
-     "move_pct": -0.59,
-     "move5_pct": 3.6,
-     "implied_move_pct": null
-    },
-    {
      "earnings_date": "2024-03-21",
      "source": "8-K Item 2.02 backfill",
      "reaction_date": "2024-03-21",
@@ -1253,10 +1245,25 @@
      "move_pct": 15.78,
      "move5_pct": 7.24,
      "implied_move_pct": null
+    },
+    {
+     "earnings_date": "2026-12-17",
+     "source": "nightly",
+     "reaction_date": "2026-12-18",
+     "move_pct": 3.82,
+     "move5_pct": null,
+     "implied_move_pct": 8.4
     }
    ],
-   "median_abs_move_pct": 4.15,
-   "n": 12
+   "median_abs_move_pct": 4.7,
+   "n": 12,
+   "implied_vs_actual": [
+    {
+     "earnings_date": "2026-12-17",
+     "implied": 8.4,
+     "actual_abs": 3.82
+    }
+   ]
   },
   {
    "ticker": "ADBE",
@@ -48689,7 +48696,7 @@
      "source": "nightly",
      "reaction_date": "2026-12-10",
      "move_pct": -5.48,
-     "move5_pct": null,
+     "move5_pct": -9.17,
      "implied_move_pct": null
     }
    ],
@@ -76901,22 +76908,6 @@
    "ticker": "TTC",
    "moves": [
     {
-     "earnings_date": "2023-12-20",
-     "source": "8-K Item 2.02 backfill",
-     "reaction_date": "2023-12-20",
-     "move_pct": 8.94,
-     "move5_pct": 9.91,
-     "implied_move_pct": null
-    },
-    {
-     "earnings_date": "2024-03-07",
-     "source": "8-K Item 2.02 backfill",
-     "reaction_date": "2024-03-07",
-     "move_pct": -5.54,
-     "move5_pct": -4.38,
-     "implied_move_pct": null
-    },
-    {
      "earnings_date": "2024-06-06",
      "source": "8-K Item 2.02 backfill",
      "reaction_date": "2024-06-06",
@@ -76995,9 +76986,25 @@
      "move_pct": -6.84,
      "move5_pct": -6.49,
      "implied_move_pct": null
+    },
+    {
+     "earnings_date": "2026-12-16",
+     "source": "nightly",
+     "reaction_date": "2026-12-16",
+     "move_pct": -3.43,
+     "move5_pct": null,
+     "implied_move_pct": null
+    },
+    {
+     "earnings_date": "2026-12-17",
+     "source": "nightly",
+     "reaction_date": "2026-12-18",
+     "move_pct": -0.19,
+     "move5_pct": null,
+     "implied_move_pct": null
     }
    ],
-   "median_abs_move_pct": 6.04,
+   "median_abs_move_pct": 4.72,
    "n": 12
   },
   {
