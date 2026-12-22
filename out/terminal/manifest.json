@@ -1,29 +1,29 @@
 {
- "generated_utc": "2026-12-19 02:46",
+ "generated_utc": "2026-12-22 04:17",
  "files": {
   "dc_spend.json": {
-   "pulled_utc": "2026-12-19 02:37",
+   "pulled_utc": "2026-12-22 04:16",
    "rows": 154,
    "status": "ok"
   },
   "dc_capex.json": {
-   "pulled_utc": "2026-12-19 02:37",
+   "pulled_utc": "2026-12-22 04:16",
    "rows": 91,
    "status": "ok"
   },
   "earnings_dates.json": {
-   "pulled_utc": "2026-12-19 02:37",
-   "rows": 73,
+   "pulled_utc": "2026-12-22 04:16",
+   "rows": 84,
    "status": "ok"
   },
   "chains.json": {
-   "pulled_utc": "2026-12-19 02:38",
+   "pulled_utc": "2026-12-22 04:17",
    "rows": 18,
    "status": "ok"
   },
   "screen.json": {
-   "pulled_utc": "2026-12-19 02:37",
-   "rows": 58,
+   "pulled_utc": "2026-12-22 04:16",
+   "rows": 69,
    "status": "ok",
    "written_by": "screen.py"
   },
@@ -136,6 +136,5 @@
    "written_by": "datasets.py",
    "verdict": "WORKS"
   }
- },
- "datasets_runtime_s": 473
+ }
 }
