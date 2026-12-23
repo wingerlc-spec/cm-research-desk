@@ -1,7 +1,7 @@
 {
  "meta": {
   "asof": "2026-12-21",
-  "generated_utc": "2026-12-22 04:19",
+  "generated_utc": "2026-12-23 03:43",
   "thresholds": {
    "trend": "stress below the 200-day; caution below the 50-day or 7%+ off the 52-week high",
    "breadth": "caution under 50% above the 200-day, stress under 35%",
@@ -1099,11 +1099,11 @@
  "backfill": {
   "by_state": {
    "green": {
-    "days": 778,
+    "days": 777,
     "months": 66,
-    "fwd60_spy_mean_pct": 1.56,
+    "fwd60_spy_mean_pct": 1.55,
     "fwd60_spy_median_pct": 3.37,
-    "worst_drawdown_60d_mean_pct": -4.51,
+    "worst_drawdown_60d_mean_pct": -4.52,
     "pct_drawdown_worse_than_10": 7.7
    },
    "yellow": {
@@ -1123,7 +1123,7 @@
     "pct_drawdown_worse_than_10": 24.3
    }
   },
-  "summary": "Over 2313 sessions, red days (848 days in 69 months) were followed by a 60-session SPY return of +3.9% on average vs +1.6% after green, and an average worst drawdown of -5.9% vs -4.5%. A drawdown worse than 10% followed 24% of red days vs 8% of green days. Red covers 37% of all days, and the days overlap heavily (few independent episodes). Red has marked a fatter tail of drawdowns but not a lower average return, so it reads as a risk gauge for sizing, not a timing signal. Credit and leadership gauges are in the history too; the universe is today's index members, which flatters breadth in the past.",
-  "first_date": "2017-10-09"
+  "summary": "Over 2312 sessions, red days (848 days in 69 months) were followed by a 60-session SPY return of +3.9% on average vs +1.6% after green, and an average worst drawdown of -5.9% vs -4.5%. A drawdown worse than 10% followed 24% of red days vs 8% of green days. Red covers 37% of all days, and the days overlap heavily (few independent episodes). Red has marked a fatter tail of drawdowns but not a lower average return, so it reads as a risk gauge for sizing, not a timing signal. Credit and leadership gauges are in the history too; the universe is today's index members, which flatters breadth in the past.",
+  "first_date": "2017-10-10"
  }
 }
