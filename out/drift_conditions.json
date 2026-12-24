@@ -1,29 +1,29 @@
 {
- "n_events": 343,
- "n_discovery": 156,
+ "n_events": 344,
+ "n_discovery": 157,
  "n_confirmation": 187,
- "all_events_mean_6m_vs_spy": 2.04,
+ "all_events_mean_6m_vs_spy": 2.02,
  "conditions": {
   "held5": {
    "label": "reaction held: close 5 sessions later at or above the reaction-day close",
    "full": {
-    "gap": -0.89,
-    "t": -0.29,
-    "n_yes": 204,
+    "gap": -0.92,
+    "t": -0.3,
+    "n_yes": 205,
     "n_no": 139,
-    "yes_mean": 1.76,
+    "yes_mean": 1.73,
     "no_mean": 2.65,
-    "yes_beat": 48,
+    "yes_beat": 47,
     "no_beat": 47
    },
    "discovery": {
-    "gap": -4.55,
-    "t": -1.18,
-    "n_yes": 91,
+    "gap": -4.57,
+    "t": -1.19,
+    "n_yes": 92,
     "n_no": 65,
-    "yes_mean": -2.23,
+    "yes_mean": -2.25,
     "no_mean": 2.32,
-    "yes_beat": 43,
+    "yes_beat": 42,
     "no_beat": 48
    },
    "confirmation": {
@@ -41,24 +41,24 @@
   "big_reaction": {
    "label": "reaction day up 10% or more (vs 5 to 10%)",
    "full": {
-    "gap": -0.15,
-    "t": -0.05,
+    "gap": -0.11,
+    "t": -0.04,
     "n_yes": 195,
-    "n_no": 148,
+    "n_no": 149,
     "yes_mean": 1.97,
-    "no_mean": 2.12,
+    "no_mean": 2.08,
     "yes_beat": 49,
     "no_beat": 47
    },
    "discovery": {
-    "gap": 2.56,
-    "t": 0.69,
+    "gap": 2.6,
+    "t": 0.7,
     "n_yes": 80,
-    "n_no": 76,
+    "n_no": 77,
     "yes_mean": 0.94,
-    "no_mean": -1.62,
+    "no_mean": -1.66,
     "yes_beat": 48,
-    "no_beat": 41
+    "no_beat": 40
    },
    "confirmation": {
     "gap": -3.39,
@@ -75,22 +75,22 @@
   "heavy_volume": {
    "label": "reaction volume 4x or more (vs 2 to 4x)",
    "full": {
-    "gap": 0.91,
-    "t": 0.28,
+    "gap": 0.94,
+    "t": 0.29,
     "n_yes": 110,
-    "n_no": 233,
+    "n_no": 234,
     "yes_mean": 2.66,
-    "no_mean": 1.74,
+    "no_mean": 1.72,
     "yes_beat": 46,
     "no_beat": 49
    },
    "discovery": {
-    "gap": 1.94,
-    "t": 0.5,
+    "gap": 1.97,
+    "t": 0.51,
     "n_yes": 57,
-    "n_no": 99,
+    "n_no": 100,
     "yes_mean": 0.92,
-    "no_mean": -1.01,
+    "no_mean": -1.05,
     "yes_beat": 44,
     "no_beat": 44
    },
@@ -109,24 +109,24 @@
   "small_cap": {
    "label": "market value under $10B at the reaction",
    "full": {
-    "gap": 6.08,
-    "t": 2.03,
+    "gap": 6.1,
+    "t": 2.04,
     "n_yes": 149,
-    "n_no": 194,
+    "n_no": 195,
     "yes_mean": 5.48,
-    "no_mean": -0.61,
+    "no_mean": -0.63,
     "yes_beat": 56,
     "no_beat": 42
    },
    "discovery": {
-    "gap": 6.3,
-    "t": 1.71,
+    "gap": 6.31,
+    "t": 1.73,
     "n_yes": 79,
-    "n_no": 77,
+    "n_no": 78,
     "yes_mean": 2.8,
-    "no_mean": -3.5,
+    "no_mean": -3.51,
     "yes_beat": 51,
-    "no_beat": 38
+    "no_beat": 37
    },
    "confirmation": {
     "gap": 7.2,
@@ -143,27 +143,27 @@
   "market_up": {
    "label": "SPY above its 200-day at entry",
    "full": {
-    "gap": -1.58,
-    "t": -0.47,
-    "n_yes": 265,
+    "gap": -1.61,
+    "t": -0.48,
+    "n_yes": 266,
     "n_no": 78,
-    "yes_mean": 1.68,
+    "yes_mean": 1.65,
     "no_mean": 3.26,
     "yes_beat": 47,
     "no_beat": 51
    },
    "discovery": {
-    "gap": 0.85,
+    "gap": 0.82,
     "t": 0.16,
-    "n_yes": 141,
+    "n_yes": 142,
     "n_no": 15,
-    "yes_mean": -0.22,
+    "yes_mean": -0.26,
     "no_mean": -1.08,
-    "yes_beat": 45,
+    "yes_beat": 44,
     "no_beat": 40
    },
    "confirmation": {
-    "gap": -0.45,
+    "gap": -0.46,
     "t": -0.1,
     "n_yes": 124,
     "n_no": 63,
@@ -177,23 +177,23 @@
   "ran_up_before": {
    "label": "3-month return before the print above the median event",
    "full": {
-    "gap": -0.67,
-    "t": -0.23,
-    "n_yes": 171,
+    "gap": -0.81,
+    "t": -0.27,
+    "n_yes": 172,
     "n_no": 172,
-    "yes_mean": 1.7,
-    "no_mean": 2.37,
+    "yes_mean": 1.61,
+    "no_mean": 2.42,
     "yes_beat": 48,
     "no_beat": 48
    },
    "discovery": {
-    "gap": -1.85,
-    "t": -0.5,
-    "n_yes": 76,
+    "gap": -2.11,
+    "t": -0.58,
+    "n_yes": 77,
     "n_no": 80,
-    "yes_mean": -1.25,
-    "no_mean": 0.59,
-    "yes_beat": 45,
+    "yes_mean": -1.41,
+    "no_mean": 0.7,
+    "yes_beat": 44,
     "no_beat": 44
    },
    "confirmation": {
@@ -211,21 +211,21 @@
   "near_high": {
    "label": "within 10% of the 52-week high after the reaction",
    "full": {
-    "gap": -0.95,
+    "gap": -0.98,
     "t": -0.26,
-    "n_yes": 254,
+    "n_yes": 255,
     "n_no": 89,
-    "yes_mean": 1.79,
+    "yes_mean": 1.76,
     "no_mean": 2.74,
     "yes_beat": 48,
     "no_beat": 48
    },
    "discovery": {
-    "gap": 5.47,
-    "t": 0.76,
-    "n_yes": 132,
+    "gap": 5.43,
+    "t": 0.75,
+    "n_yes": 133,
     "n_no": 24,
-    "yes_mean": 0.53,
+    "yes_mean": 0.5,
     "no_mean": -4.93,
     "yes_beat": 47,
     "no_beat": 29
@@ -245,23 +245,23 @@
   "cheap_sales": {
    "label": "price-to-sales below the median event",
    "full": {
-    "gap": 6.56,
-    "t": 2.19,
-    "n_yes": 120,
+    "gap": 6.47,
+    "t": 2.17,
+    "n_yes": 121,
     "n_no": 223,
-    "yes_mean": 6.3,
+    "yes_mean": 6.21,
     "no_mean": -0.26,
     "yes_beat": 54,
     "no_beat": 45
    },
    "discovery": {
-    "gap": 9.2,
-    "t": 2.41,
-    "n_yes": 68,
+    "gap": 9.06,
+    "t": 2.39,
+    "n_yes": 69,
     "n_no": 88,
-    "yes_mean": 4.88,
+    "yes_mean": 4.74,
     "no_mean": -4.31,
-    "yes_beat": 49,
+    "yes_beat": 48,
     "no_beat": 41
    },
    "confirmation": {
@@ -279,24 +279,24 @@
   "accelerating": {
    "label": "revenue growth faster than the prior quarter's",
    "full": {
-    "gap": 5.78,
-    "t": 1.59,
+    "gap": 5.83,
+    "t": 1.62,
     "n_yes": 189,
-    "n_no": 71,
+    "n_no": 72,
     "yes_mean": 4.62,
-    "no_mean": -1.16,
+    "no_mean": -1.21,
     "yes_beat": 52,
     "no_beat": 46
    },
    "discovery": {
-    "gap": 9.88,
-    "t": 2.38,
+    "gap": 9.82,
+    "t": 2.41,
     "n_yes": 102,
-    "n_no": 41,
+    "n_no": 42,
     "yes_mean": 2.94,
-    "no_mean": -6.94,
+    "no_mean": -6.88,
     "yes_beat": 50,
-    "no_beat": 37
+    "no_beat": 36
    },
    "confirmation": {
     "gap": -0.14,

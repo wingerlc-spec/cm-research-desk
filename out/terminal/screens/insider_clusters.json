@@ -1,30 +1,14 @@
 {
  "meta": {
   "rule": "Open-market purchases (Form 4, transaction code P) by 3 or more distinct insiders in the last 30 days totalling $500,000 or more.",
-  "asof": "2026-12-21",
-  "generated_utc": "2026-12-23 03:50",
+  "asof": "2026-12-23",
+  "generated_utc": "2026-12-24 03:56",
   "caveats": [
    "Scope: the ranked names, lens candidates and terminal_watch.txt only, not the whole universe, to stay inside the SEC call budget.",
    "Route: the SEC submissions API per company (one call each) plus each new Form 4 XML once; parsed filings are cached in out/cache/form4.json."
   ],
-  "names_scanned": 141,
-  "form4_fetched_this_run": 24
+  "names_scanned": 132,
+  "form4_fetched_this_run": 73
  },
- "rows": [
-  {
-   "ticker": "IESC",
-   "insiders": [
-    "Fouts John Louis",
-    "Gendell David B.",
-    "Simmes Matthew J"
-   ],
-   "n_insiders": 3,
-   "total_usd": 2093050.0,
-   "first_date": "2026-11-24",
-   "last_date": "2026-12-16",
-   "avg_price": 178.18,
-   "last": 182.88,
-   "avg_price_vs_last_pct": -2.6
-  }
- ]
+ "rows": []
 }
