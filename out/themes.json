@@ -7,7 +7,7 @@
    "shock": "2026-02-27",
    "curve_change": -0.176,
    "note": "Hormuz: US/Israel strikes on Iran 28 Feb 2026. Curve: Brent Dec-27 82.62 vs front 100.32 (5 Oct settles).",
-   "n_exposed": 210,
+   "n_exposed": 211,
    "names": [
     {
      "ticker": "OXY",
@@ -368,7 +368,7 @@
      "curve_driver_pct": 39.2,
      "priced": "FAIR",
      "reading": "stock prices the driver at +83% since shock; spot +69%, curve +39%",
-     "fwd_pe": 26.39,
+     "fwd_pe": 26.41,
      "eps_next_fy": 13.13,
      "rev30_pct": -0.3,
      "rev90_pct": -3.4,
@@ -466,7 +466,7 @@
    "shock": "2026-09-15",
    "curve_change": null,
    "note": "Fed hiked 16 Sep 2026; TLT up = yields down.",
-   "n_exposed": 228,
+   "n_exposed": 229,
    "names": [
     {
      "ticker": "TOL",
@@ -1016,7 +1016,7 @@
      "curve_driver_pct": 4.2,
      "priced": "CHEAP",
      "reading": "stock prices the driver at -19% since shock; spot +4%, curve +4%",
-     "fwd_pe": 14.55,
+     "fwd_pe": 14.43,
      "eps_next_fy": 16.23,
      "rev30_pct": 0.9,
      "rev90_pct": 2.7,
@@ -2060,7 +2060,7 @@
    "shock": null,
    "curve_change": null,
    "note": "exposure only",
-   "n_exposed": 147,
+   "n_exposed": 149,
    "names": [
     {
      "ticker": "AGNC",
