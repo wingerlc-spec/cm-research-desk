@@ -7,13 +7,13 @@
   "gp": 1981,
   "oi": 3890,
   "shares": 3391,
-  "inv": 2442,
+  "inv": 2443,
   "cwl": 1304,
   "cwln": 579,
   "ltd": 2498,
-  "assets": 6019,
-  "ni_fy": 5806,
-  "cfo_fy": 5876
+  "assets": 6020,
+  "ni_fy": 5807,
+  "cfo_fy": 5877
  },
  "_drift_dates": "8-K Item 2.02 dates found for 898 companies",
  "_drift_stats": {
@@ -28,28 +28,28 @@
    "stocks": 228,
    "months": 80,
    "e60": {
-    "edge": 0.51,
+    "edge": 0.52,
     "t_clustered": 1.3,
     "median": 1.52,
-    "baseline_median": 0.36,
+    "baseline_median": 0.37,
     "pct_beat_spy": 54.0,
     "baseline_pct_beat_spy": 51.0
    },
    "e120": {
-    "edge": -0.58,
+    "edge": -0.56,
     "t_clustered": 0.4,
     "median": -0.83,
-    "baseline_median": 0.29,
+    "baseline_median": 0.35,
     "pct_beat_spy": 49.0,
     "baseline_pct_beat_spy": 51.0
    },
    "e120_high_accrual": {
     "n": 73,
-    "mean": 5.61
+    "mean": 5.63
    },
    "e120_clean_earnings": {
     "n": 291,
-    "mean": -1.42
+    "mean": -1.39
    },
    "verdict": "NOT SHOWN"
   },
@@ -61,16 +61,16 @@
    "stocks": 579,
    "months": 37,
    "e60": {
-    "edge": 1.33,
-    "t_clustered": 2.1,
+    "edge": 1.34,
+    "t_clustered": 2.0,
     "median": 0.3,
-    "baseline_median": -0.68,
+    "baseline_median": -0.72,
     "pct_beat_spy": 51.0,
     "baseline_pct_beat_spy": 48.0
    },
    "e120": {
-    "edge": 1.19,
-    "t_clustered": 2.2,
+    "edge": 1.22,
+    "t_clustered": 2.1,
     "median": 0.27,
     "baseline_median": -1.65,
     "pct_beat_spy": 50.0,
@@ -78,11 +78,11 @@
    },
    "e120_high_accrual": {
     "n": 702,
-    "mean": 0.92
+    "mean": 0.95
    },
    "e120_clean_earnings": {
     "n": 2070,
-    "mean": 1.36
+    "mean": 1.38
    },
    "verdict": "WORKS"
   },
@@ -101,28 +101,28 @@
    "stocks": 187,
    "months": 36,
    "e60": {
-    "edge": 2.14,
+    "edge": 2.13,
     "t_clustered": 1.7,
     "median": 0.61,
-    "baseline_median": -0.2,
+    "baseline_median": -0.18,
     "pct_beat_spy": 51.0,
     "baseline_pct_beat_spy": 49.0
    },
    "e120": {
-    "edge": 1.82,
+    "edge": 1.84,
     "t_clustered": 1.3,
     "median": -0.26,
-    "baseline_median": -0.79,
+    "baseline_median": -0.73,
     "pct_beat_spy": 50.0,
     "baseline_pct_beat_spy": 49.0
    },
    "e120_high_accrual": {
     "n": 44,
-    "mean": 7.31
+    "mean": 7.32
    },
    "e120_clean_earnings": {
     "n": 216,
-    "mean": 1.13
+    "mean": 1.15
    },
    "verdict": "NOT SHOWN"
   },

@@ -1,8 +1,8 @@
 {
  "meta": {
   "rule": "Groups = GICS sub-industries with 5 or more names in the universe, plus the sector ETFs. Equal-weight 1 and 2 month return vs SPY, percent of members above their 50-day now and a month ago, rank change of the 1-month relative return (month ago rank minus rank now). Top 10 most improving groups; inside each, $5B+ members within 8 percent of their 50-day.",
-  "asof": "2026-12-28",
-  "generated_utc": "2026-12-29 05:12",
+  "asof": "2026-12-29",
+  "generated_utc": "2026-12-30 03:58",
   "caveats": [
    "Descriptive only: screen.py's own tests found chart patterns alone showed no reliable edge, so this is a place to look, not a signal."
   ],
@@ -10,469 +10,523 @@
  },
  "rows": [
   {
-   "group": "Communications Equipment",
-   "members": 8,
-   "rel_1m_pct": 21.71,
-   "rel_2m_pct": 2.57,
-   "rel_1m_month_ago_pct": -13.56,
-   "pct_above_50d": 62.5,
-   "pct_above_50d_month_ago": 12.5,
-   "rank_now": 1,
-   "rank_month_ago": 83,
-   "rank_change": 82,
-   "breadth_change": 50.0,
-   "candidates": [
-    {
-     "ticker": "CIEN",
-     "name": "Ciena",
-     "mcap_busd": 37.75,
-     "vs_50d_pct": -6.4
-    },
-    {
-     "ticker": "LITE",
-     "name": "Lumentum",
-     "mcap_busd": 57.45,
-     "vs_50d_pct": -1.3
-    },
-    {
-     "ticker": "IDCC",
-     "name": "InterDigital",
-     "mcap_busd": 6.83,
-     "vs_50d_pct": -6.6
-    },
-    {
-     "ticker": "VIAV",
-     "name": "Viavi Solutions",
-     "mcap_busd": 8.1,
-     "vs_50d_pct": 4.6
-    }
-   ]
-  },
-  {
    "group": "Technology Hardware, Storage & Peripherals",
    "members": 10,
-   "rel_1m_pct": 17.47,
-   "rel_2m_pct": -10.75,
-   "rel_1m_month_ago_pct": -21.51,
+   "rel_1m_pct": 11.51,
+   "rel_2m_pct": -11.33,
+   "rel_1m_month_ago_pct": -19.25,
    "pct_above_50d": 60.0,
    "pct_above_50d_month_ago": 20.0,
-   "rank_now": 2,
+   "rank_now": 3,
    "rank_month_ago": 84,
-   "rank_change": 82,
+   "rank_change": 81,
    "breadth_change": 40.0,
    "candidates": [
     {
      "ticker": "AAPL",
      "name": "Apple Inc.",
-     "mcap_busd": 4995.58,
-     "vs_50d_pct": -0.6
+     "mcap_busd": 4990.35,
+     "vs_50d_pct": -0.7
     },
     {
      "ticker": "DELL",
      "name": "Dell Technologies",
-     "mcap_busd": 222.99,
-     "vs_50d_pct": -2.6
+     "mcap_busd": 222.71,
+     "vs_50d_pct": -2.2
     },
     {
      "ticker": "HPE",
      "name": "Hewlett Packard Enterprise",
-     "mcap_busd": 65.57,
-     "vs_50d_pct": 2.2
+     "mcap_busd": 64.5,
+     "vs_50d_pct": 0.7
     },
     {
-     "ticker": "NTAP",
-     "name": "NetApp",
-     "mcap_busd": 39.23,
-     "vs_50d_pct": 7.6
+     "ticker": "HPQ",
+     "name": "HP Inc.",
+     "mcap_busd": 28.95,
+     "vs_50d_pct": 8.0
     },
     {
      "ticker": "STX",
      "name": "Seagate Technology",
-     "mcap_busd": 139.23,
-     "vs_50d_pct": 6.8
+     "mcap_busd": 138.37,
+     "vs_50d_pct": 6.3
     },
     {
      "ticker": "SMCI",
      "name": "Supermicro",
-     "mcap_busd": 17.62,
-     "vs_50d_pct": -1.8
+     "mcap_busd": 17.36,
+     "vs_50d_pct": -2.8
+    },
+    {
+     "ticker": "WDC",
+     "name": "Western Digital",
+     "mcap_busd": 131.34,
+     "vs_50d_pct": 7.7
     }
    ]
   },
   {
    "group": "Electronic Manufacturing Services",
    "members": 7,
-   "rel_1m_pct": 16.23,
-   "rel_2m_pct": 0.87,
-   "rel_1m_month_ago_pct": -11.74,
+   "rel_1m_pct": 11.62,
+   "rel_2m_pct": -3.13,
+   "rel_1m_month_ago_pct": -12.19,
    "pct_above_50d": 71.4,
-   "pct_above_50d_month_ago": 0.0,
-   "rank_now": 3,
-   "rank_month_ago": 80,
-   "rank_change": 77,
-   "breadth_change": 71.4,
+   "pct_above_50d_month_ago": 14.3,
+   "rank_now": 2,
+   "rank_month_ago": 82,
+   "rank_change": 80,
+   "breadth_change": 57.10000000000001,
    "candidates": [
     {
      "ticker": "TEL",
      "name": "TE Connectivity",
-     "mcap_busd": 63.44,
-     "vs_50d_pct": 3.7
+     "mcap_busd": 62.89,
+     "vs_50d_pct": 2.7
     },
     {
      "ticker": "FN",
      "name": "Fabrinet",
-     "mcap_busd": 12.46,
-     "vs_50d_pct": 3.5
+     "mcap_busd": 12.16,
+     "vs_50d_pct": 1.2
     },
     {
      "ticker": "TTMI",
      "name": "TTM Technologies",
-     "mcap_busd": 7.22,
-     "vs_50d_pct": -5.9
+     "mcap_busd": 7.08,
+     "vs_50d_pct": -7.0
     }
    ]
   },
   {
-   "group": "Semiconductors",
-   "members": 26,
-   "rel_1m_pct": 11.02,
-   "rel_2m_pct": -2.51,
-   "rel_1m_month_ago_pct": -10.91,
-   "pct_above_50d": 53.8,
-   "pct_above_50d_month_ago": 11.5,
-   "rank_now": 4,
+   "group": "Communications Equipment",
+   "members": 8,
+   "rel_1m_pct": 18.9,
+   "rel_2m_pct": 5.66,
+   "rel_1m_month_ago_pct": -10.25,
+   "pct_above_50d": 62.5,
+   "pct_above_50d_month_ago": 12.5,
+   "rank_now": 1,
    "rank_month_ago": 79,
-   "rank_change": 75,
-   "breadth_change": 42.3,
+   "rank_change": 78,
+   "breadth_change": 50.0,
    "candidates": [
     {
-     "ticker": "AMD",
-     "name": "Advanced Micro Devices",
-     "mcap_busd": 801.27,
-     "vs_50d_pct": 0.1
+     "ticker": "CIEN",
+     "name": "Ciena",
+     "mcap_busd": 37.56,
+     "vs_50d_pct": -6.4
     },
     {
-     "ticker": "ADI",
-     "name": "Analog Devices",
-     "mcap_busd": 174.94,
-     "vs_50d_pct": -3.1
+     "ticker": "LITE",
+     "name": "Lumentum",
+     "mcap_busd": 56.85,
+     "vs_50d_pct": -1.8
     },
     {
-     "ticker": "FSLR",
-     "name": "First Solar",
-     "mcap_busd": 16.12,
-     "vs_50d_pct": -7.1
+     "ticker": "IDCC",
+     "name": "InterDigital",
+     "mcap_busd": 6.73,
+     "vs_50d_pct": -7.6
     },
     {
-     "ticker": "MRVL",
-     "name": "Marvell Technology",
-     "mcap_busd": 145.6,
-     "vs_50d_pct": -4.9
-    },
-    {
-     "ticker": "MCHP",
-     "name": "Microchip Technology",
-     "mcap_busd": 37.03,
-     "vs_50d_pct": 3.7
-    },
-    {
-     "ticker": "MU",
-     "name": "Micron Technology",
-     "mcap_busd": 843.76,
-     "vs_50d_pct": -3.4
-    },
-    {
-     "ticker": "NXPI",
-     "name": "NXP Semiconductors",
-     "mcap_busd": 68.55,
-     "vs_50d_pct": 6.4
-    },
-    {
-     "ticker": "ON",
-     "name": "ON Semiconductor",
-     "mcap_busd": 26.93,
-     "vs_50d_pct": 0.5
-    },
-    {
-     "ticker": "QCOM",
-     "name": "Qualcomm",
-     "mcap_busd": 175.92,
-     "vs_50d_pct": -1.6
-    },
-    {
-     "ticker": "SWKS",
-     "name": "Skyworks Solutions",
-     "mcap_busd": 18.56,
-     "vs_50d_pct": -3.4
-    },
-    {
-     "ticker": "TXN",
-     "name": "Texas Instruments",
-     "mcap_busd": 269.74,
-     "vs_50d_pct": 2.3
-    },
-    {
-     "ticker": "ALGM",
-     "name": "Allegro MicroSystems",
-     "mcap_busd": 6.22,
-     "vs_50d_pct": 7.8
-    },
-    {
-     "ticker": "CRUS",
-     "name": "Cirrus Logic",
-     "mcap_busd": 5.44,
-     "vs_50d_pct": -3.0
-    },
-    {
-     "ticker": "MTSI",
-     "name": "MACOM Technology Solutions",
-     "mcap_busd": 18.41,
-     "vs_50d_pct": 1.8
-    },
-    {
-     "ticker": "SITM",
-     "name": "SiTime",
-     "mcap_busd": 14.33,
-     "vs_50d_pct": 6.0
-    },
-    {
-     "ticker": "SLAB",
-     "name": "Silicon Labs",
-     "mcap_busd": 7.46,
-     "vs_50d_pct": 0.5
-    },
-    {
-     "ticker": "SMTC",
-     "name": "Semtech",
-     "mcap_busd": 10.27,
-     "vs_50d_pct": -4.6
-    }
-   ]
-  },
-  {
-   "group": "Systems Software",
-   "members": 11,
-   "rel_1m_pct": 8.3,
-   "rel_2m_pct": -3.1,
-   "rel_1m_month_ago_pct": -9.84,
-   "pct_above_50d": 54.5,
-   "pct_above_50d_month_ago": 27.3,
-   "rank_now": 8,
-   "rank_month_ago": 77,
-   "rank_change": 69,
-   "breadth_change": 27.2,
-   "candidates": [
-    {
-     "ticker": "MSFT",
-     "name": "Microsoft",
-     "mcap_busd": 3443.75,
-     "vs_50d_pct": -6.2
+     "ticker": "VIAV",
+     "name": "Viavi Solutions",
+     "mcap_busd": 7.98,
+     "vs_50d_pct": 3.1
     }
    ]
   },
   {
    "group": "Oil & Gas Refining & Marketing",
    "members": 5,
-   "rel_1m_pct": 4.66,
-   "rel_2m_pct": -9.22,
-   "rel_1m_month_ago_pct": -12.65,
-   "pct_above_50d": 20.0,
+   "rel_1m_pct": 7.68,
+   "rel_2m_pct": -5.91,
+   "rel_1m_month_ago_pct": -12.13,
+   "pct_above_50d": 40.0,
    "pct_above_50d_month_ago": 0.0,
-   "rank_now": 12,
+   "rank_now": 6,
    "rank_month_ago": 81,
-   "rank_change": 69,
-   "breadth_change": 20.0,
+   "rank_change": 75,
+   "breadth_change": 40.0,
    "candidates": [
     {
      "ticker": "MPC",
      "name": "Marathon Petroleum",
-     "mcap_busd": 99.49,
-     "vs_50d_pct": -6.9
+     "mcap_busd": 102.53,
+     "vs_50d_pct": -3.5
     },
     {
      "ticker": "PSX",
      "name": "Phillips 66",
-     "mcap_busd": 99.06,
-     "vs_50d_pct": -1.1
+     "mcap_busd": 102.14,
+     "vs_50d_pct": 2.3
     },
     {
      "ticker": "VLO",
      "name": "Valero Energy",
-     "mcap_busd": 102.09,
-     "vs_50d_pct": 0.0
+     "mcap_busd": 105.34,
+     "vs_50d_pct": 3.6
+    },
+    {
+     "ticker": "DINO",
+     "name": "HF Sinclair",
+     "mcap_busd": 15.23,
+     "vs_50d_pct": -7.7
     },
     {
      "ticker": "PBF",
      "name": "PBF Energy",
-     "mcap_busd": 7.43,
-     "vs_50d_pct": -7.6
+     "mcap_busd": 7.86,
+     "vs_50d_pct": -1.7
     }
    ]
   },
   {
-   "group": "Electronic Components",
-   "members": 5,
-   "rel_1m_pct": 8.63,
-   "rel_2m_pct": 2.91,
-   "rel_1m_month_ago_pct": -4.41,
-   "pct_above_50d": 80.0,
-   "pct_above_50d_month_ago": 0.0,
-   "rank_now": 6,
-   "rank_month_ago": 73,
-   "rank_change": 67,
-   "breadth_change": 80.0,
+   "group": "Systems Software",
+   "members": 11,
+   "rel_1m_pct": 8.67,
+   "rel_2m_pct": 0.19,
+   "rel_1m_month_ago_pct": -7.77,
+   "pct_above_50d": 54.5,
+   "pct_above_50d_month_ago": 36.4,
+   "rank_now": 5,
+   "rank_month_ago": 77,
+   "rank_change": 72,
+   "breadth_change": 18.1,
    "candidates": [
     {
-     "ticker": "APH",
-     "name": "Amphenol",
-     "mcap_busd": 195.07,
-     "vs_50d_pct": 2.1
-    },
-    {
-     "ticker": "GLW",
-     "name": "Corning Inc.",
-     "mcap_busd": 92.23,
-     "vs_50d_pct": -5.8
-    },
-    {
-     "ticker": "LFUS",
-     "name": "Littelfuse",
-     "mcap_busd": 10.08,
-     "vs_50d_pct": 3.8
+     "ticker": "MSFT",
+     "name": "Microsoft",
+     "mcap_busd": 3429.71,
+     "vs_50d_pct": -6.3
     }
    ]
   },
   {
-   "group": "Electrical Components & Equipment",
-   "members": 14,
-   "rel_1m_pct": 5.7,
-   "rel_2m_pct": -2.52,
-   "rel_1m_month_ago_pct": -6.87,
-   "pct_above_50d": 50.0,
-   "pct_above_50d_month_ago": 14.3,
-   "rank_now": 10,
-   "rank_month_ago": 75,
-   "rank_change": 65,
-   "breadth_change": 35.7,
+   "group": "Semiconductors",
+   "members": 26,
+   "rel_1m_pct": 6.04,
+   "rel_2m_pct": -4.41,
+   "rel_1m_month_ago_pct": -9.34,
+   "pct_above_50d": 38.5,
+   "pct_above_50d_month_ago": 23.1,
+   "rank_now": 9,
+   "rank_month_ago": 78,
+   "rank_change": 69,
+   "breadth_change": 15.399999999999999,
    "candidates": [
     {
-     "ticker": "AME",
-     "name": "Ametek",
-     "mcap_busd": 55.57,
-     "vs_50d_pct": 1.9
+     "ticker": "AMD",
+     "name": "Advanced Micro Devices",
+     "mcap_busd": 789.38,
+     "vs_50d_pct": -1.2
     },
     {
-     "ticker": "ETN",
-     "name": "Eaton Corporation",
-     "mcap_busd": 130.56,
-     "vs_50d_pct": -3.3
+     "ticker": "ADI",
+     "name": "Analog Devices",
+     "mcap_busd": 173.11,
+     "vs_50d_pct": -3.9
     },
     {
-     "ticker": "EMR",
-     "name": "Emerson Electric",
-     "mcap_busd": 90.46,
-     "vs_50d_pct": 1.4
+     "ticker": "FSLR",
+     "name": "First Solar",
+     "mcap_busd": 16.08,
+     "vs_50d_pct": -7.0
     },
     {
-     "ticker": "ROK",
-     "name": "Rockwell Automation",
-     "mcap_busd": 44.45,
-     "vs_50d_pct": 0.2
+     "ticker": "MRVL",
+     "name": "Marvell Technology",
+     "mcap_busd": 143.54,
+     "vs_50d_pct": -5.5
     },
     {
-     "ticker": "VRT",
-     "name": "Vertiv",
-     "mcap_busd": 72.23,
-     "vs_50d_pct": -3.6
+     "ticker": "MCHP",
+     "name": "Microchip Technology",
+     "mcap_busd": 36.66,
+     "vs_50d_pct": 2.9
     },
     {
-     "ticker": "AYI",
-     "name": "Acuity Inc.[3]",
-     "mcap_busd": 9.42,
-     "vs_50d_pct": -1.0
+     "ticker": "MU",
+     "name": "Micron Technology",
+     "mcap_busd": 805.42,
+     "vs_50d_pct": -7.4
     },
     {
-     "ticker": "NVT",
-     "name": "nVent Electricplc",
-     "mcap_busd": 19.56,
-     "vs_50d_pct": 2.4
+     "ticker": "NXPI",
+     "name": "NXP Semiconductors",
+     "mcap_busd": 67.84,
+     "vs_50d_pct": 5.0
     },
     {
-     "ticker": "NXT",
-     "name": "Nextpower",
-     "mcap_busd": 11.76,
-     "vs_50d_pct": -4.0
+     "ticker": "ON",
+     "name": "ON Semiconductor",
+     "mcap_busd": 26.3,
+     "vs_50d_pct": -1.8
     },
     {
-     "ticker": "RRX",
-     "name": "Regal Rexnord",
-     "mcap_busd": 11.55,
-     "vs_50d_pct": 4.7
+     "ticker": "QCOM",
+     "name": "Qualcomm",
+     "mcap_busd": 174.5,
+     "vs_50d_pct": -2.3
     },
     {
-     "ticker": "ST",
-     "name": "Sensata Technologies",
-     "mcap_busd": 5.51,
-     "vs_50d_pct": -2.7
+     "ticker": "SWKS",
+     "name": "Skyworks Solutions",
+     "mcap_busd": 18.44,
+     "vs_50d_pct": -3.9
+    },
+    {
+     "ticker": "TXN",
+     "name": "Texas Instruments",
+     "mcap_busd": 266.83,
+     "vs_50d_pct": 1.1
+    },
+    {
+     "ticker": "ALGM",
+     "name": "Allegro MicroSystems",
+     "mcap_busd": 6.04,
+     "vs_50d_pct": 4.6
+    },
+    {
+     "ticker": "CRUS",
+     "name": "Cirrus Logic",
+     "mcap_busd": 5.35,
+     "vs_50d_pct": -4.6
+    },
+    {
+     "ticker": "MTSI",
+     "name": "MACOM Technology Solutions",
+     "mcap_busd": 17.7,
+     "vs_50d_pct": -1.8
+    },
+    {
+     "ticker": "SITM",
+     "name": "SiTime",
+     "mcap_busd": 13.58,
+     "vs_50d_pct": 0.5
+    },
+    {
+     "ticker": "SLAB",
+     "name": "Silicon Labs",
+     "mcap_busd": 7.45,
+     "vs_50d_pct": 0.3
+    },
+    {
+     "ticker": "SMTC",
+     "name": "Semtech",
+     "mcap_busd": 10.04,
+     "vs_50d_pct": -6.3
     }
    ]
   },
   {
    "group": "XLK (Information Technology ETF)",
    "members": 1,
-   "rel_1m_pct": 4.36,
-   "rel_2m_pct": -7.65,
-   "rel_1m_month_ago_pct": -10.9,
+   "rel_1m_pct": 2.75,
+   "rel_2m_pct": -8.27,
+   "rel_1m_month_ago_pct": -10.46,
    "pct_above_50d": 0.0,
    "pct_above_50d_month_ago": 0.0,
-   "rank_now": 13,
-   "rank_month_ago": 78,
+   "rank_now": 15,
+   "rank_month_ago": 80,
    "rank_change": 65,
    "breadth_change": 0.0,
    "candidates": []
   },
   {
-   "group": "Semiconductor Materials & Equipment",
-   "members": 10,
-   "rel_1m_pct": 1.64,
-   "rel_2m_pct": -11.68,
-   "rel_1m_month_ago_pct": -12.68,
-   "pct_above_50d": 20.0,
-   "pct_above_50d_month_ago": 0.0,
-   "rank_now": 20,
-   "rank_month_ago": 82,
+   "group": "Electrical Components & Equipment",
+   "members": 14,
+   "rel_1m_pct": 2.99,
+   "rel_2m_pct": -4.61,
+   "rel_1m_month_ago_pct": -6.97,
+   "pct_above_50d": 50.0,
+   "pct_above_50d_month_ago": 28.6,
+   "rank_now": 14,
+   "rank_month_ago": 76,
    "rank_change": 62,
-   "breadth_change": 20.0,
+   "breadth_change": 21.4,
    "candidates": [
     {
-     "ticker": "KLAC",
-     "name": "KLA Corporation",
-     "mcap_busd": 184.71,
-     "vs_50d_pct": -3.7
+     "ticker": "AME",
+     "name": "Ametek",
+     "mcap_busd": 55.4,
+     "vs_50d_pct": 1.7
     },
     {
-     "ticker": "Q",
-     "name": "Qnity Electronics",
-     "mcap_busd": 22.93,
-     "vs_50d_pct": -4.0
+     "ticker": "BE",
+     "name": "Bloom Energy",
+     "mcap_busd": 61.65,
+     "vs_50d_pct": 5.9
     },
     {
-     "ticker": "AEIS",
-     "name": "Advanced Energy",
-     "mcap_busd": 8.91,
-     "vs_50d_pct": 0.2
+     "ticker": "ETN",
+     "name": "Eaton Corporation",
+     "mcap_busd": 129.43,
+     "vs_50d_pct": -3.8
     },
     {
-     "ticker": "ENTG",
-     "name": "Entegris",
-     "mcap_busd": 22.54,
-     "vs_50d_pct": 1.8
+     "ticker": "EMR",
+     "name": "Emerson Electric",
+     "mcap_busd": 90.56,
+     "vs_50d_pct": 1.5
     },
     {
-     "ticker": "MKSI",
-     "name": "MKS Inc.[18]",
-     "mcap_busd": 12.9,
-     "vs_50d_pct": -6.3
+     "ticker": "ROK",
+     "name": "Rockwell Automation",
+     "mcap_busd": 44.36,
+     "vs_50d_pct": 0.1
+    },
+    {
+     "ticker": "VRT",
+     "name": "Vertiv",
+     "mcap_busd": 70.64,
+     "vs_50d_pct": -5.5
+    },
+    {
+     "ticker": "AYI",
+     "name": "Acuity Inc.[3]",
+     "mcap_busd": 9.4,
+     "vs_50d_pct": -1.3
+    },
+    {
+     "ticker": "NVT",
+     "name": "nVent Electricplc",
+     "mcap_busd": 19.35,
+     "vs_50d_pct": 1.7
+    },
+    {
+     "ticker": "NXT",
+     "name": "Nextpower",
+     "mcap_busd": 11.82,
+     "vs_50d_pct": -3.4
+    },
+    {
+     "ticker": "RRX",
+     "name": "Regal Rexnord",
+     "mcap_busd": 11.35,
+     "vs_50d_pct": 2.6
+    },
+    {
+     "ticker": "ST",
+     "name": "Sensata Technologies",
+     "mcap_busd": 5.47,
+     "vs_50d_pct": -3.3
+    }
+   ]
+  },
+  {
+   "group": "Steel",
+   "members": 5,
+   "rel_1m_pct": 5.44,
+   "rel_2m_pct": 1.7,
+   "rel_1m_month_ago_pct": -3.01,
+   "pct_above_50d": 80.0,
+   "pct_above_50d_month_ago": 40.0,
+   "rank_now": 11,
+   "rank_month_ago": 71,
+   "rank_change": 60,
+   "breadth_change": 40.0,
+   "candidates": [
+    {
+     "ticker": "STLD",
+     "name": "Steel Dynamics",
+     "mcap_busd": 32.68,
+     "vs_50d_pct": 1.0
+    },
+    {
+     "ticker": "CMC",
+     "name": "Commercial Metals",
+     "mcap_busd": 6.68,
+     "vs_50d_pct": 0.5
+    },
+    {
+     "ticker": "RS",
+     "name": "Reliance, Inc.",
+     "mcap_busd": 21.17,
+     "vs_50d_pct": -0.4
+    }
+   ]
+  },
+  {
+   "group": "Life Sciences Tools & Services",
+   "members": 11,
+   "rel_1m_pct": 3.64,
+   "rel_2m_pct": 0.56,
+   "rel_1m_month_ago_pct": -2.53,
+   "pct_above_50d": 72.7,
+   "pct_above_50d_month_ago": 54.5,
+   "rank_now": 13,
+   "rank_month_ago": 70,
+   "rank_change": 57,
+   "breadth_change": 18.200000000000003,
+   "candidates": [
+    {
+     "ticker": "A",
+     "name": "Agilent Technologies",
+     "mcap_busd": 52.18,
+     "vs_50d_pct": 3.7
+    },
+    {
+     "ticker": "CRL",
+     "name": "Charles River Laboratories",
+     "mcap_busd": 17.33,
+     "vs_50d_pct": 5.7
+    },
+    {
+     "ticker": "DHR",
+     "name": "Danaher Corporation",
+     "mcap_busd": 168.62,
+     "vs_50d_pct": 3.9
+    },
+    {
+     "ticker": "ILMN",
+     "name": "Illumina, Inc.",
+     "mcap_busd": 35.46,
+     "vs_50d_pct": 3.5
+    },
+    {
+     "ticker": "IQV",
+     "name": "IQVIA",
+     "mcap_busd": 45.54,
+     "vs_50d_pct": 4.2
+    },
+    {
+     "ticker": "MTD",
+     "name": "Mettler Toledo",
+     "mcap_busd": 33.56,
+     "vs_50d_pct": -0.3
+    },
+    {
+     "ticker": "TMO",
+     "name": "Thermo Fisher Scientific",
+     "mcap_busd": 270.35,
+     "vs_50d_pct": 4.7
+    },
+    {
+     "ticker": "WAT",
+     "name": "Waters Corporation",
+     "mcap_busd": 47.71,
+     "vs_50d_pct": 4.0
+    },
+    {
+     "ticker": "AVTR",
+     "name": "Avantor",
+     "mcap_busd": 9.57,
+     "vs_50d_pct": -6.5
+    },
+    {
+     "ticker": "BIO",
+     "name": "Bio-Rad Laboratories",
+     "mcap_busd": 9.39,
+     "vs_50d_pct": -4.3
+    },
+    {
+     "ticker": "MEDP",
+     "name": "Medpace",
+     "mcap_busd": 18.09,
+     "vs_50d_pct": 1.1
     }
    ]
   }
