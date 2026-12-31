@@ -1,30 +1,30 @@
 {
- "n_events": 345,
- "n_discovery": 157,
+ "n_events": 341,
+ "n_discovery": 153,
  "n_confirmation": 188,
- "all_events_mean_6m_vs_spy": 1.95,
+ "all_events_mean_6m_vs_spy": 2.0,
  "conditions": {
   "held5": {
    "label": "reaction held: close 5 sessions later at or above the reaction-day close",
    "full": {
-    "gap": -1.22,
-    "t": -0.39,
-    "n_yes": 206,
-    "n_no": 139,
-    "yes_mean": 1.58,
-    "no_mean": 2.8,
+    "gap": -1.74,
+    "t": -0.56,
+    "n_yes": 203,
+    "n_no": 138,
+    "yes_mean": 1.51,
+    "no_mean": 3.25,
     "yes_beat": 47,
-    "no_beat": 47
+    "no_beat": 48
    },
    "discovery": {
-    "gap": -4.49,
-    "t": -1.16,
-    "n_yes": 93,
-    "n_no": 64,
-    "yes_mean": -2.54,
-    "no_mean": 1.94,
+    "gap": -5.76,
+    "t": -1.49,
+    "n_yes": 90,
+    "n_no": 63,
+    "yes_mean": -2.84,
+    "no_mean": 2.92,
     "yes_beat": 42,
-    "no_beat": 47
+    "no_beat": 49
    },
    "confirmation": {
     "gap": 1.44,
@@ -41,22 +41,22 @@
   "big_reaction": {
    "label": "reaction day up 10% or more (vs 5 to 10%)",
    "full": {
-    "gap": 0.4,
-    "t": 0.13,
-    "n_yes": 196,
-    "n_no": 149,
-    "yes_mean": 2.12,
-    "no_mean": 1.72,
+    "gap": -0.04,
+    "t": -0.01,
+    "n_yes": 193,
+    "n_no": 148,
+    "yes_mean": 1.98,
+    "no_mean": 2.02,
     "yes_beat": 49,
-    "no_beat": 46
+    "no_beat": 47
    },
    "discovery": {
-    "gap": 3.29,
-    "t": 0.89,
-    "n_yes": 80,
-    "n_no": 77,
-    "yes_mean": 0.94,
-    "no_mean": -2.35,
+    "gap": 2.38,
+    "t": 0.64,
+    "n_yes": 77,
+    "n_no": 76,
+    "yes_mean": 0.56,
+    "no_mean": -1.82,
     "yes_beat": 48,
     "no_beat": 39
    },
@@ -75,27 +75,27 @@
   "heavy_volume": {
    "label": "reaction volume 4x or more (vs 2 to 4x)",
    "full": {
-    "gap": 1.04,
-    "t": 0.32,
-    "n_yes": 110,
-    "n_no": 235,
-    "yes_mean": 2.65,
-    "no_mean": 1.62,
-    "yes_beat": 46,
-    "no_beat": 49
+    "gap": 1.44,
+    "t": 0.44,
+    "n_yes": 108,
+    "n_no": 233,
+    "yes_mean": 2.98,
+    "no_mean": 1.55,
+    "yes_beat": 47,
+    "no_beat": 48
    },
    "discovery": {
-    "gap": 2.5,
-    "t": 0.64,
-    "n_yes": 57,
-    "n_no": 100,
-    "yes_mean": 0.92,
-    "no_mean": -1.58,
-    "yes_beat": 44,
+    "gap": 3.31,
+    "t": 0.84,
+    "n_yes": 55,
+    "n_no": 98,
+    "yes_mean": 1.5,
+    "no_mean": -1.81,
+    "yes_beat": 45,
     "no_beat": 43
    },
    "confirmation": {
-    "gap": 0.53,
+    "gap": 0.54,
     "t": 0.1,
     "n_yes": 53,
     "n_no": 135,
@@ -109,22 +109,22 @@
   "small_cap": {
    "label": "market value under $10B at the reaction",
    "full": {
-    "gap": 6.55,
-    "t": 2.2,
-    "n_yes": 150,
-    "n_no": 195,
-    "yes_mean": 5.65,
-    "no_mean": -0.9,
+    "gap": 6.69,
+    "t": 2.23,
+    "n_yes": 149,
+    "n_no": 192,
+    "yes_mean": 5.77,
+    "no_mean": -0.92,
     "yes_beat": 57,
     "no_beat": 41
    },
    "discovery": {
-    "gap": 6.99,
-    "t": 1.91,
-    "n_yes": 79,
-    "n_no": 78,
-    "yes_mean": 2.8,
-    "no_mean": -4.19,
+    "gap": 7.38,
+    "t": 2.02,
+    "n_yes": 78,
+    "n_no": 75,
+    "yes_mean": 3.0,
+    "no_mean": -4.39,
     "yes_beat": 51,
     "no_beat": 36
    },
@@ -143,31 +143,31 @@
   "market_up": {
    "label": "SPY above its 200-day at entry",
    "full": {
-    "gap": -1.69,
-    "t": -0.51,
-    "n_yes": 267,
+    "gap": -1.63,
+    "t": -0.49,
+    "n_yes": 263,
     "n_no": 78,
-    "yes_mean": 1.56,
+    "yes_mean": 1.63,
     "no_mean": 3.26,
     "yes_beat": 47,
     "no_beat": 51
    },
    "discovery": {
-    "gap": 0.45,
-    "t": 0.09,
-    "n_yes": 142,
+    "gap": 0.5,
+    "t": 0.1,
+    "n_yes": 138,
     "n_no": 15,
-    "yes_mean": -0.63,
+    "yes_mean": -0.57,
     "no_mean": -1.08,
     "yes_beat": 44,
     "no_beat": 40
    },
    "confirmation": {
-    "gap": -0.24,
+    "gap": -0.23,
     "t": -0.05,
     "n_yes": 125,
     "n_no": 63,
-    "yes_mean": 4.05,
+    "yes_mean": 4.06,
     "no_mean": 4.29,
     "yes_beat": 50,
     "no_beat": 54
@@ -177,24 +177,24 @@
   "ran_up_before": {
    "label": "3-month return before the print above the median event",
    "full": {
-    "gap": -0.58,
-    "t": -0.2,
-    "n_yes": 172,
-    "n_no": 173,
-    "yes_mean": 1.66,
-    "no_mean": 2.24,
-    "yes_beat": 48,
-    "no_beat": 48
+    "gap": -0.94,
+    "t": -0.32,
+    "n_yes": 170,
+    "n_no": 171,
+    "yes_mean": 1.53,
+    "no_mean": 2.47,
+    "yes_beat": 47,
+    "no_beat": 49
    },
    "discovery": {
-    "gap": -1.85,
-    "t": -0.5,
-    "n_yes": 77,
-    "n_no": 80,
-    "yes_mean": -1.61,
-    "no_mean": 0.24,
-    "yes_beat": 44,
-    "no_beat": 42
+    "gap": -2.68,
+    "t": -0.73,
+    "n_yes": 75,
+    "n_no": 78,
+    "yes_mean": -1.99,
+    "no_mean": 0.69,
+    "yes_beat": 43,
+    "no_beat": 45
    },
    "confirmation": {
     "gap": 0.35,
@@ -211,24 +211,24 @@
   "near_high": {
    "label": "within 10% of the 52-week high after the reaction",
    "full": {
-    "gap": -1.07,
-    "t": -0.29,
-    "n_yes": 256,
-    "n_no": 89,
-    "yes_mean": 1.67,
-    "no_mean": 2.74,
+    "gap": -1.23,
+    "t": -0.33,
+    "n_yes": 253,
+    "n_no": 88,
+    "yes_mean": 1.68,
+    "no_mean": 2.91,
     "yes_beat": 48,
-    "no_beat": 48
+    "no_beat": 49
    },
    "discovery": {
-    "gap": 5.03,
-    "t": 0.7,
-    "n_yes": 133,
-    "n_no": 24,
-    "yes_mean": 0.1,
-    "no_mean": -4.93,
+    "gap": 4.68,
+    "t": 0.62,
+    "n_yes": 130,
+    "n_no": 23,
+    "yes_mean": 0.08,
+    "no_mean": -4.6,
     "yes_beat": 46,
-    "no_beat": 29
+    "no_beat": 30
    },
    "confirmation": {
     "gap": -2.2,
@@ -245,22 +245,22 @@
   "cheap_sales": {
    "label": "price-to-sales below the median event",
    "full": {
-    "gap": 6.56,
-    "t": 2.2,
+    "gap": 6.66,
+    "t": 2.23,
     "n_yes": 121,
-    "n_no": 224,
-    "yes_mean": 6.21,
+    "n_no": 220,
+    "yes_mean": 6.3,
     "no_mean": -0.36,
     "yes_beat": 54,
     "no_beat": 45
    },
    "discovery": {
-    "gap": 9.66,
-    "t": 2.56,
+    "gap": 10.05,
+    "t": 2.67,
     "n_yes": 69,
-    "n_no": 88,
-    "yes_mean": 4.74,
-    "no_mean": -4.92,
+    "n_no": 84,
+    "yes_mean": 4.9,
+    "no_mean": -5.15,
     "yes_beat": 48,
     "no_beat": 40
    },
@@ -279,31 +279,31 @@
   "accelerating": {
    "label": "revenue growth faster than the prior quarter's",
    "full": {
-    "gap": 5.55,
-    "t": 1.54,
-    "n_yes": 189,
-    "n_no": 72,
-    "yes_mean": 4.34,
-    "no_mean": -1.21,
-    "yes_beat": 52,
-    "no_beat": 46
+    "gap": 3.98,
+    "t": 1.07,
+    "n_yes": 177,
+    "n_no": 67,
+    "yes_mean": 4.02,
+    "no_mean": 0.04,
+    "yes_beat": 51,
+    "no_beat": 48
    },
    "discovery": {
-    "gap": 9.3,
-    "t": 2.27,
-    "n_yes": 102,
-    "n_no": 42,
-    "yes_mean": 2.42,
-    "no_mean": -6.88,
-    "yes_beat": 49,
-    "no_beat": 36
+    "gap": 6.92,
+    "t": 1.62,
+    "n_yes": 90,
+    "n_no": 37,
+    "yes_mean": 1.53,
+    "no_mean": -5.39,
+    "yes_beat": 48,
+    "no_beat": 38
    },
    "confirmation": {
     "gap": -0.14,
     "t": -0.02,
     "n_yes": 87,
     "n_no": 30,
-    "yes_mean": 6.59,
+    "yes_mean": 6.6,
     "no_mean": 6.74,
     "yes_beat": 55,
     "no_beat": 60
@@ -313,31 +313,31 @@
   "margin_up": {
    "label": "gross margin above the same quarter last year",
    "full": {
-    "gap": -1.85,
-    "t": -0.38,
-    "n_yes": 165,
-    "n_no": 55,
-    "yes_mean": 2.77,
-    "no_mean": 4.62,
+    "gap": -0.87,
+    "t": -0.18,
+    "n_yes": 163,
+    "n_no": 54,
+    "yes_mean": 2.98,
+    "no_mean": 3.85,
     "yes_beat": 52,
-    "no_beat": 53
+    "no_beat": 52
    },
    "discovery": {
-    "gap": 0.13,
-    "t": 0.02,
-    "n_yes": 83,
-    "n_no": 21,
-    "yes_mean": 1.01,
-    "no_mean": 0.88,
-    "yes_beat": 48,
-    "no_beat": 43
+    "gap": 2.77,
+    "t": 0.41,
+    "n_yes": 81,
+    "n_no": 20,
+    "yes_mean": 1.38,
+    "no_mean": -1.39,
+    "yes_beat": 49,
+    "no_beat": 40
    },
    "confirmation": {
     "gap": -2.38,
     "t": -0.35,
     "n_yes": 82,
     "n_no": 34,
-    "yes_mean": 4.55,
+    "yes_mean": 4.56,
     "no_mean": 6.93,
     "yes_beat": 55,
     "no_beat": 59

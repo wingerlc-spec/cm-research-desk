@@ -1,22 +1,22 @@
 {
  "meta": {
-  "asof": "2026-12-29",
-  "generated_utc": "2026-12-30 04:00",
+  "asof": "2026-12-30",
+  "generated_utc": "2026-12-31 04:08",
   "events_rule": "one-day drop of 10%+ on 2.5x+ the prior 20-day volume, at least 20 sessions apart per stock, with 60 sessions after",
   "survivorship": "Universe = today's S&P 500 and 400 plus former S&P 500 members Yahoo still has prices for; a point-in-time S&P 500 line is shown. It cannot fix: former members Yahoo no longer carries (disproportionately failures, so recovery rates are flattered) and former S&P 400 members."
  },
  "all": {
-  "n": 2359,
+  "n": 2360,
   "stocks": 687,
   "median_gap_recovered_5d": 0.004,
   "mean_gap_recovered_5d": 0.004,
-  "median_gap_recovered_10d": 0.03,
+  "median_gap_recovered_10d": 0.029,
   "mean_gap_recovered_10d": 0.025,
   "median_gap_recovered_20d": 0.075,
   "mean_gap_recovered_20d": 0.088,
   "median_gap_recovered_40d": 0.098,
   "mean_gap_recovered_40d": 0.149,
-  "median_gap_recovered_60d": 0.232,
+  "median_gap_recovered_60d": 0.234,
   "mean_gap_recovered_60d": 0.32,
   "pct_fully_closed_60d": 39.0,
   "fast": {
@@ -24,11 +24,11 @@
    "pct_closed_60d": 73.8
   },
   "not_fast": {
-   "n": 1787,
+   "n": 1788,
    "pct_closed_60d": 27.9
   },
   "fast_minus_not_pts": 45.9,
-  "t_clustered": 15.71,
+  "t_clustered": 15.72,
   "verdict": "WORKS",
   "volume_control": {
    "n": 625,
@@ -45,6 +45,6 @@
   }
  },
  "verdict": "WORKS",
- "summary": "2359 drops: 39.0% closed the gap within 60 sessions; fast recoveries on volume closed 73.8% vs 27.9% (difference 45.9 pts, clustered t 15.71): WORKS. Caution: an event that has already recovered a third of the gap has less distance left, so it closes more often even in a random walk (synthetic random-walk prices in the offline test gave a similar gap); the volume_control line, 0.2 pts with t 0.03, is the cleaner test of the volume part.",
+ "summary": "2360 drops: 39.0% closed the gap within 60 sessions; fast recoveries on volume closed 73.8% vs 27.9% (difference 45.9 pts, clustered t 15.72): WORKS. Caution: an event that has already recovered a third of the gap has less distance left, so it closes more often even in a random walk (synthetic random-walk prices in the offline test gave a similar gap); the volume_control line, 0.2 pts with t 0.03, is the cleaner test of the volume part.",
  "verdict_convention": "screen.py's WORKS / NOT SHOWN / HURTS (the spec's UNCLEAR = NOT SHOWN, FAILS = HURTS)"
 }

@@ -2,54 +2,54 @@
  "_note": "Fundamental signals from SEC XBRL frames, entered when the data was public (quarter end + 45 days, or the day after a detected earnings reaction). Each lens is scored on all stocks and on the point-in-time S&P 500 subset. WORKS needs a clustered t of 2+ on the 6-month edge. Survivorship: former S&P 500 members are included where Yahoo has prices and SEC maps their ticker; former mid caps are not, so the all-stocks line is flattered. Trust a lens only if the S&P 500 point-in-time line agrees.",
  "_membership_error": "HTTP Error 404: Not Found",
  "_coverage": {
-  "rev": 3650,
-  "ni": 4850,
-  "gp": 1981,
-  "oi": 3890,
-  "shares": 3391,
-  "inv": 2443,
-  "cwl": 1304,
-  "cwln": 579,
-  "ltd": 2498,
-  "assets": 6020,
-  "ni_fy": 5807,
-  "cfo_fy": 5877
+  "rev": 3611,
+  "ni": 4787,
+  "gp": 1936,
+  "oi": 3846,
+  "shares": 3424,
+  "inv": 2418,
+  "cwl": 1433,
+  "cwln": 636,
+  "ltd": 2487,
+  "assets": 5972,
+  "ni_fy": 5743,
+  "cfo_fy": 5875
  },
  "_drift_dates": "8-K Item 2.02 dates found for 898 companies",
  "_drift_stats": {
-  "qualified": 1948,
-  "no_date": 67,
-  "failed_reaction": 1415,
-  "events": 463
+  "qualified": 1776,
+  "no_date": 60,
+  "failed_reaction": 1288,
+  "events": 426
  },
  "EARNINGS_DRIFT": {
   "all": {
-   "n": 384,
-   "stocks": 228,
-   "months": 80,
+   "n": 349,
+   "stocks": 214,
+   "months": 72,
    "e60": {
-    "edge": 0.52,
-    "t_clustered": 1.3,
-    "median": 1.52,
-    "baseline_median": 0.37,
-    "pct_beat_spy": 54.0,
+    "edge": 0.18,
+    "t_clustered": 1.1,
+    "median": 0.92,
+    "baseline_median": 0.36,
+    "pct_beat_spy": 53.0,
     "baseline_pct_beat_spy": 51.0
    },
    "e120": {
-    "edge": -0.56,
-    "t_clustered": 0.4,
-    "median": -0.83,
-    "baseline_median": 0.35,
-    "pct_beat_spy": 49.0,
+    "edge": -1.56,
+    "t_clustered": 0.3,
+    "median": -1.89,
+    "baseline_median": 0.4,
+    "pct_beat_spy": 48.0,
     "baseline_pct_beat_spy": 51.0
    },
    "e120_high_accrual": {
-    "n": 73,
-    "mean": 5.63
+    "n": 67,
+    "mean": 3.91
    },
    "e120_clean_earnings": {
-    "n": 291,
-    "mean": -1.39
+    "n": 264,
+    "mean": -2.25
    },
    "verdict": "NOT SHOWN"
   },
@@ -57,32 +57,32 @@
  },
  "SHARE_SHRINK": {
   "all": {
-   "n": 2998,
-   "stocks": 579,
-   "months": 37,
+   "n": 2768,
+   "stocks": 568,
+   "months": 33,
    "e60": {
-    "edge": 1.34,
+    "edge": 1.46,
     "t_clustered": 2.0,
-    "median": 0.3,
-    "baseline_median": -0.72,
-    "pct_beat_spy": 51.0,
+    "median": 0.15,
+    "baseline_median": -0.78,
+    "pct_beat_spy": 50.0,
     "baseline_pct_beat_spy": 48.0
    },
    "e120": {
-    "edge": 1.22,
-    "t_clustered": 2.1,
-    "median": 0.27,
-    "baseline_median": -1.65,
+    "edge": 1.33,
+    "t_clustered": 2.2,
+    "median": 0.07,
+    "baseline_median": -1.74,
     "pct_beat_spy": 50.0,
     "baseline_pct_beat_spy": 46.0
    },
    "e120_high_accrual": {
-    "n": 702,
-    "mean": 0.95
+    "n": 646,
+    "mean": 1.29
    },
    "e120_clean_earnings": {
-    "n": 2070,
-    "mean": 1.38
+    "n": 1926,
+    "mean": 1.41
    },
    "verdict": "WORKS"
   },
@@ -90,39 +90,39 @@
  },
  "BILLINGS_AHEAD": {
   "all": {
-   "n": 26,
+   "n": 25,
    "note": "too few events"
   },
   "sp500_point_in_time": null
  },
  "INVENTORY_REVERSAL": {
   "all": {
-   "n": 288,
-   "stocks": 187,
-   "months": 36,
+   "n": 268,
+   "stocks": 177,
+   "months": 32,
    "e60": {
-    "edge": 2.13,
-    "t_clustered": 1.7,
-    "median": 0.61,
-    "baseline_median": -0.18,
-    "pct_beat_spy": 51.0,
-    "baseline_pct_beat_spy": 49.0
-   },
-   "e120": {
-    "edge": 1.84,
-    "t_clustered": 1.3,
-    "median": -0.26,
-    "baseline_median": -0.73,
+    "edge": 2.15,
+    "t_clustered": 1.5,
+    "median": 0.06,
+    "baseline_median": -0.22,
     "pct_beat_spy": 50.0,
     "baseline_pct_beat_spy": 49.0
    },
+   "e120": {
+    "edge": 1.49,
+    "t_clustered": 0.7,
+    "median": -0.81,
+    "baseline_median": -0.57,
+    "pct_beat_spy": 48.0,
+    "baseline_pct_beat_spy": 49.0
+   },
    "e120_high_accrual": {
-    "n": 44,
-    "mean": 7.32
+    "n": 42,
+    "mean": 9.01
    },
    "e120_clean_earnings": {
-    "n": 216,
-    "mean": 1.15
+    "n": 202,
+    "mean": 0.53
    },
    "verdict": "NOT SHOWN"
   },

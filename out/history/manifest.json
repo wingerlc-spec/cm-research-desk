@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-30 04:00",
+ "generated_utc": "2026-12-31 04:08",
  "datasets": {
   "estimates": {
    "rows": 8495,
@@ -16,7 +16,7 @@
    "files": 2
   },
   "earnings_dates_seen.csv": {
-   "rows": 1396,
+   "rows": 1397,
    "tickers": 836
   },
   "earnings_reactions.csv": {

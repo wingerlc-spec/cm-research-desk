@@ -1395,3 +1395,4 @@ date,ticker,earnings_date,source
 2026-12-30,BKR,2027-01-27,yahoo info
 2026-12-30,IBKR,2027-01-19,yahoo info
 2026-12-30,NOV,2027-02-04,yahoo info
+2026-12-31,SYF,2027-01-27,earnings_dates.json
