@@ -6,14 +6,14 @@
   "ni": 4787,
   "gp": 1936,
   "oi": 3846,
-  "shares": 3424,
+  "shares": 3425,
   "inv": 2418,
   "cwl": 1433,
   "cwln": 636,
   "ltd": 2487,
   "assets": 5972,
   "ni_fy": 5743,
-  "cfo_fy": 5875
+  "cfo_fy": 5876
  },
  "_drift_dates": "8-K Item 2.02 dates found for 898 companies",
  "_drift_stats": {
@@ -28,10 +28,10 @@
    "stocks": 214,
    "months": 72,
    "e60": {
-    "edge": 0.18,
+    "edge": 0.19,
     "t_clustered": 1.1,
     "median": 0.92,
-    "baseline_median": 0.36,
+    "baseline_median": 0.34,
     "pct_beat_spy": 53.0,
     "baseline_pct_beat_spy": 51.0
    },
@@ -45,11 +45,11 @@
    },
    "e120_high_accrual": {
     "n": 67,
-    "mean": 3.91
+    "mean": 3.92
    },
    "e120_clean_earnings": {
     "n": 264,
-    "mean": -2.25
+    "mean": -2.24
    },
    "verdict": "NOT SHOWN"
   },
@@ -61,24 +61,24 @@
    "stocks": 568,
    "months": 33,
    "e60": {
-    "edge": 1.46,
+    "edge": 1.49,
     "t_clustered": 2.0,
     "median": 0.15,
-    "baseline_median": -0.78,
+    "baseline_median": -0.8,
     "pct_beat_spy": 50.0,
     "baseline_pct_beat_spy": 48.0
    },
    "e120": {
-    "edge": 1.33,
+    "edge": 1.32,
     "t_clustered": 2.2,
     "median": 0.07,
-    "baseline_median": -1.74,
+    "baseline_median": -1.73,
     "pct_beat_spy": 50.0,
     "baseline_pct_beat_spy": 46.0
    },
    "e120_high_accrual": {
     "n": 646,
-    "mean": 1.29
+    "mean": 1.28
    },
    "e120_clean_earnings": {
     "n": 1926,
@@ -101,28 +101,28 @@
    "stocks": 177,
    "months": 32,
    "e60": {
-    "edge": 2.15,
+    "edge": 2.17,
     "t_clustered": 1.5,
     "median": 0.06,
-    "baseline_median": -0.22,
+    "baseline_median": -0.24,
     "pct_beat_spy": 50.0,
     "baseline_pct_beat_spy": 49.0
    },
    "e120": {
-    "edge": 1.49,
+    "edge": 1.51,
     "t_clustered": 0.7,
     "median": -0.81,
-    "baseline_median": -0.57,
+    "baseline_median": -0.58,
     "pct_beat_spy": 48.0,
     "baseline_pct_beat_spy": 49.0
    },
    "e120_high_accrual": {
     "n": 42,
-    "mean": 9.01
+    "mean": 9.02
    },
    "e120_clean_earnings": {
     "n": 202,
-    "mean": 0.53
+    "mean": 0.55
    },
    "verdict": "NOT SHOWN"
   },
