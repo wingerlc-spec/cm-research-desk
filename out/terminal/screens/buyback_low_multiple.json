@@ -2,13 +2,13 @@
  "meta": {
   "rule": "Market cap $5B or more; cash spent on repurchases over the last four quarters (XBRL PaymentsForRepurchaseOfCommonStock) at least 5 percent of market cap; shares outstanding (XBRL dei cover page, else us-gaap) down 4 percent or more year over year; forward P/E between 0 and 12.",
   "asof": "2026-12-31",
-  "generated_utc": "2027-01-01 04:13",
+  "generated_utc": "2027-01-02 03:59",
   "caveats": [
    "SEC data is refreshed for about a fifth of the universe per night plus the ranked names, so a name can lag its latest filing by up to a week.",
    "Repurchase cash includes shares withheld for taxes at some companies.",
    "851 of 818 $5B+ names have SEC data cached so far."
   ],
-  "xbrl_refreshed_this_run": 143
+  "xbrl_refreshed_this_run": 116
  },
  "rows": [
   {
@@ -22,6 +22,18 @@
    "last": 152.53,
    "pct_from_52w_high": -42.7,
    "next_earnings": "2027-02-24"
+  },
+  {
+   "ticker": "FICO",
+   "name": "Fair Isaac",
+   "sector": "Information Technology",
+   "mcap_busd": 12.81,
+   "buyback_yield_pct": 23.77,
+   "share_change_yoy_pct": -9.82,
+   "fwd_pe": 11.76,
+   "last": 599.32,
+   "pct_from_52w_high": -64.6,
+   "next_earnings": "2027-01-27"
   },
   {
    "ticker": "PINS",
@@ -126,7 +138,7 @@
    "mcap_busd": 5.18,
    "buyback_yield_pct": 13.85,
    "share_change_yoy_pct": -11.08,
-   "fwd_pe": 7.71,
+   "fwd_pe": 7.55,
    "last": 26.06,
    "pct_from_52w_high": -17.2,
    "next_earnings": "2027-02-08"
@@ -186,7 +198,7 @@
    "mcap_busd": 13.38,
    "buyback_yield_pct": 12.5,
    "share_change_yoy_pct": -12.36,
-   "fwd_pe": 7.79,
+   "fwd_pe": 7.81,
    "last": 331.05,
    "pct_from_52w_high": -8.7,
    "next_earnings": "2027-02-02"
@@ -222,7 +234,7 @@
    "mcap_busd": 9.15,
    "buyback_yield_pct": 12.25,
    "share_change_yoy_pct": -12.23,
-   "fwd_pe": 8.37,
+   "fwd_pe": 8.08,
    "last": 370.61,
    "pct_from_52w_high": -10.4,
    "next_earnings": "2027-02-11"
@@ -258,7 +270,7 @@
    "mcap_busd": 6.23,
    "buyback_yield_pct": 11.02,
    "share_change_yoy_pct": -11.92,
-   "fwd_pe": 8.83,
+   "fwd_pe": 8.46,
    "last": 136.17,
    "pct_from_52w_high": -17.3,
    "next_earnings": "2027-02-11"
@@ -306,7 +318,7 @@
    "mcap_busd": 76.18,
    "buyback_yield_pct": 10.24,
    "share_change_yoy_pct": -9.57,
-   "fwd_pe": 6.11,
+   "fwd_pe": 6.07,
    "last": 90.31,
    "pct_from_52w_high": -2.3,
    "next_earnings": "2027-01-27"
@@ -342,7 +354,7 @@
    "mcap_busd": 6.5,
    "buyback_yield_pct": 9.3,
    "share_change_yoy_pct": -5.31,
-   "fwd_pe": 7.65,
+   "fwd_pe": 7.37,
    "last": 18.45,
    "pct_from_52w_high": -36.7,
    "next_earnings": "2027-03-04"
@@ -366,7 +378,7 @@
    "mcap_busd": 10.63,
    "buyback_yield_pct": 8.71,
    "share_change_yoy_pct": -5.23,
-   "fwd_pe": 8.72,
+   "fwd_pe": 8.6,
    "last": 140.89,
    "pct_from_52w_high": -24.3,
    "next_earnings": "2027-02-03"
@@ -378,7 +390,7 @@
    "mcap_busd": 50.05,
    "buyback_yield_pct": 8.56,
    "share_change_yoy_pct": -6.31,
-   "fwd_pe": 8.77,
+   "fwd_pe": 8.54,
    "last": 41.76,
    "pct_from_52w_high": -25.2,
    "next_earnings": "2027-01-20"
@@ -402,7 +414,7 @@
    "mcap_busd": 72.45,
    "buyback_yield_pct": 8.32,
    "share_change_yoy_pct": -5.17,
-   "fwd_pe": 10.62,
+   "fwd_pe": 10.63,
    "last": 274.99,
    "pct_from_52w_high": -58.5,
    "next_earnings": "2027-02-25"
@@ -414,7 +426,7 @@
    "mcap_busd": 27.52,
    "buyback_yield_pct": 8.05,
    "share_change_yoy_pct": -7.38,
-   "fwd_pe": 9.66,
+   "fwd_pe": 9.82,
    "last": 61.56,
    "pct_from_52w_high": -29.0,
    "next_earnings": "2027-02-03"
@@ -462,7 +474,7 @@
    "mcap_busd": 9.84,
    "buyback_yield_pct": 7.35,
    "share_change_yoy_pct": -6.13,
-   "fwd_pe": 8.62,
+   "fwd_pe": 8.44,
    "last": 48.99,
    "pct_from_52w_high": -36.4,
    "next_earnings": "2027-02-10"
@@ -474,7 +486,7 @@
    "mcap_busd": 10.13,
    "buyback_yield_pct": 7.16,
    "share_change_yoy_pct": -10.91,
-   "fwd_pe": 9.76,
+   "fwd_pe": 9.51,
    "last": 160.98,
    "pct_from_52w_high": -33.2,
    "next_earnings": "2027-02-01"
@@ -510,7 +522,7 @@
    "mcap_busd": 105.57,
    "buyback_yield_pct": 6.88,
    "share_change_yoy_pct": -8.57,
-   "fwd_pe": 8.58,
+   "fwd_pe": 7.39,
    "last": 378.55,
    "pct_from_52w_high": -17.7,
    "next_earnings": "2027-01-28"
@@ -522,7 +534,7 @@
    "mcap_busd": 178.82,
    "buyback_yield_pct": 6.72,
    "share_change_yoy_pct": -5.3,
-   "fwd_pe": 11.86,
+   "fwd_pe": 11.87,
    "last": 168.82,
    "pct_from_52w_high": -23.9,
    "next_earnings": "2027-01-28"
@@ -582,7 +594,7 @@
    "mcap_busd": 234.32,
    "buyback_yield_pct": 6.19,
    "share_change_yoy_pct": -4.37,
-   "fwd_pe": 9.77,
+   "fwd_pe": 9.76,
    "last": 78.06,
    "pct_from_52w_high": -19.0,
    "next_earnings": "2027-01-14"
@@ -606,7 +618,7 @@
    "mcap_busd": 16.1,
    "buyback_yield_pct": 5.93,
    "share_change_yoy_pct": -6.21,
-   "fwd_pe": 9.19,
+   "fwd_pe": 9.13,
    "last": 110.03,
    "pct_from_52w_high": -21.0,
    "next_earnings": "2027-02-17"
@@ -618,7 +630,7 @@
    "mcap_busd": 7.86,
    "buyback_yield_pct": 5.93,
    "share_change_yoy_pct": -4.92,
-   "fwd_pe": 9.59,
+   "fwd_pe": 9.5,
    "last": 258.98,
    "pct_from_52w_high": -20.7,
    "next_earnings": "2027-02-10"
@@ -690,7 +702,7 @@
    "mcap_busd": 27.74,
    "buyback_yield_pct": 5.16,
    "share_change_yoy_pct": -4.23,
-   "fwd_pe": 11.79,
+   "fwd_pe": 11.78,
    "last": 153.14,
    "pct_from_52w_high": -20.0,
    "next_earnings": "2027-01-21"
@@ -714,7 +726,7 @@
    "mcap_busd": 5.49,
    "buyback_yield_pct": 5.15,
    "share_change_yoy_pct": -4.21,
-   "fwd_pe": 10.42,
+   "fwd_pe": 10.2,
    "last": 40.79,
    "pct_from_52w_high": -17.4,
    "next_earnings": "2027-01-21"
